@@ -1,8 +1,8 @@
 # Disguise Kit
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
-Disguise Kit, kimliğinizi bir süreliğine tamamen gizlemenizi sağlayan tek kullanımlık bir kılık değiştirme setidir. \
+Disguise Kit, kimliğinizi bir süreliğine tamamen gizlemenizi sağlayan tek kullanımlık bir kılık değiştirme setidir.\
 Kiti kullandığınızda yeni bir isimle ve baştan seçtiğiniz bir görünüşle dolaşırsınız; çevrenizdeki oyuncular karşılarında kimin durduğunu anlayamaz.
 
 İster bir hırsızlık planı için ister sadece rol yapmak için olsun, birkaç saatliğine başka biri olmak hiç bu kadar kolay olmamıştı.
@@ -15,7 +15,7 @@ Disguise Kit, şehirlerdeki <mark style="color:red;">**Provisioner**</mark> NPC'
 
 ### Kullanım <a href="#user-content-kullanim" id="user-content-kullanim"></a>
 
-Kiti kullanmak için çantanızın <mark style="color:red;">**üst kısmında**</mark> olması gerekir (çanta içindeki başka bir çantada ya da bankada kullanılamaz). \
+Kiti kullanmak için çantanızın <mark style="color:red;">**üst kısmında**</mark> olması gerekir (çanta içindeki başka bir çantada ya da bankada kullanılamaz).\
 Kite çift tıkladığınızda kılık ekranı açılır. Ekran, şu anki görünüşünüzle başlar ve yaptığınız her seçim soldaki önizlemede anında görünür.
 
 ### Disguise Kit Ekranı
@@ -46,8 +46,6 @@ Süre dolduğunda eski isminiz, saçınız, sakalınız ve ten renginiz kendili�
 Kılıktayken tanındıysanız yeni bir Disguise Kit ile **t**<mark style="color:red;">**ekrar kılık değiştirebilirsiniz**</mark>. Yeni kılıkta rastgele yeni bir isim alırsınız, görünüşünüzü baştan seçersiniz ve <mark style="color:red;">**2 saatlik süre yeniden başlar**</mark>.
 
 Gerçek kimliğiniz kaybolmaz: kaç kez kılık değiştirirseniz değiştirin, süre dolduğunda ilk kılığınıza değil, <mark style="color:red;">**kendi isminize ve görünüşünüze**</mark> dönersiniz.
-
-
 
 • Ölüyseniz\
 • Polymorph gibi bir büyüyle farklı bir görünüşteyseniz\

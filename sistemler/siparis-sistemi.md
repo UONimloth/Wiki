@@ -6,13 +6,13 @@ Bir eşya arıyorsanız istediğiniz özellikleri ve ödemek istediğiniz tutar�
 
 Sisteme bankalarda bulunan <mark style="color:red;">**Sipariş Panoları**</mark> üzerinden ulaşabilirsiniz. Panoda <mark style="color:red;">**Siparişler**</mark>, <mark style="color:red;">**Oluştur**</mark> ve <mark style="color:red;">**Siparişlerim**</mark> olmak üzere üç sekme bulunur.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Siparişler
 
 Siparişler sekmesinde diğer oyuncuların açık siparişlerini görüntüleyebilirsiniz. Listede istenen eşyanın adı, siparişin toplam fiyatı, adet, oluşturulma tarihi ve sipariş sahibinin adı yer alır.
 
-<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Sipariş Detayları
 
@@ -44,9 +44,9 @@ Satış tamamlandığında eşya otomatik olarak <mark style="color:red;">**sipa
 
 Silah kategorisinde Archery, Fencing, Mace Fighting ve Swordsmanship silahlarının yanı sıra <mark style="color:red;">**Gatherer aletleri**</mark> de bulunur.
 
-Büyülü bir silah sipariş ederken <mark style="color:red;">**Power**</mark> veya <mark style="color:red;">**Vanq**</mark> seviyesini seçebilirsiniz. Dilerseniz silahın <mark style="color:red;">**hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**tamir edilmemiş**</mark> veya <mark style="color:red;">**Item ID yapılmamış**</mark> olmasını da isteyebilirsiniz.
+Büyülü bir silah sipariş ederken <mark style="color:red;">**Power**</mark> veya <mark style="color:red;">**Vanq**</mark> seviyesini seçebilirsiniz. Dilerseniz silahın <mark style="color:red;">**hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**tamir edilmemiş**</mark> veya <mark style="color:red;">**Item ID yapılmamış**</mark> olmasını da isteyebilirsiniz.
 
-<mark style="color:red;">**Elven Bow, Yew Bow ve Gatherer aletlerinde**</mark> büyü seviyesi seçimi bulunmaz. Bu eşyalar için <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterlerini kullanabilirsiniz.
+<mark style="color:red;">**Elven Bow, Yew Bow ve Gatherer aletlerinde**</mark> büyü seviyesi seçimi bulunmaz. Bu eşyalar için <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterlerini kullanabilirsiniz.
 
 <figure><img src="../.gitbook/assets/sipariş 2.gif" alt=""><figcaption></figcaption></figure>
 
@@ -60,7 +60,7 @@ Girdiğiniz fiyat <mark style="color:red;">**tüm sipariş için**</mark> geçer
 
 ### Zırh
 
-Zırh kategorisinde tek parça zırhlar, kalkanlar ve zırh paketleri için sipariş oluşturabilirsiniz. Tek parça eşyalarda <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterleri seçilebilir. Zırh paketlerinde ise <mark style="color:red;">**Superior**</mark> kriteri kullanılabilir.
+Zırh kategorisinde tek parça zırhlar, kalkanlar ve zırh paketleri için sipariş oluşturabilirsiniz. Tek parça eşyalarda <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterleri seçilebilir. Zırh paketlerinde ise <mark style="color:red;">**Superior**</mark> kriteri kullanılabilir.
 
 <figure><img src="../.gitbook/assets/image (454).png" alt=""><figcaption></figcaption></figure>
 

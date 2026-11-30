@@ -15,9 +15,9 @@ Ekranda iki sekme bulunur:
 
 Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> koşabilir. Başka bir oyuncu koşu yaparken Başla butonuna basarsanız, mevcut koşunun tamamlanmasını beklemeniz gerekir.
 
-<figure><img src="../../.gitbook/assets/image (477).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (478).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
 ### Katılım Şartları
 
@@ -100,6 +100,8 @@ Bu ekranda bulduğunuz çıkışlar, bulma sıranıza göre listelenir.
 
 Ekranın altında toplam koşu süreniz yeşil renkte gösterilir. Koşu sırasında **Merkeze Dön** özelliğini kullandıysanız bu bilgi de sonuç ekranında belirtilir.
 
+<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+
 ### Sıralama ve Ödüller
 
 **Sıralama** sekmesinde ilgili ayın en iyi 10 oyuncusu listelenir.
@@ -127,4 +129,4 @@ Tamamlanmış bir koşunun solundaki butona basarak koşu detaylarını görünt
 
 Detay ekranında hangi çıkışı hangi sırada bulduğunuzu, her çıkış için geçen süreyi ve toplam koşu sürenizi görebilirsiniz. Sol üst köşedeki ok ile tekrar koşu listesine dönebilirsiniz.
 
-{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FRytMW6zdL0MqzrV6tYrD%2Fmaze%20runner.mp4?alt=media&token=b5f33f5b-63b9-474c-80f1-de5462464bb4" %}
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FLoQV6s5OUllTHpk1RShI%2Fmaze%20runner.mp4?alt=media&token=75d04b5c-a58e-4f7d-93ec-f86446f36775" %}
