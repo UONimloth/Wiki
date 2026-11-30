@@ -14338,7 +14338,7 @@ Fenerci Jack için <mark style="color:red;">**Lantern Snuffer**</mark>, Killer P
 
 # Labirent Yarışı
 
-Labirent Yarışı, tek kişilik ve süreye karşı oynanan bir etkinliktir. Her koşuda yeniden oluşturulan labirentte dört farklı çıkışı bulmanız gerekir. Ay sonunda en kısa sürede tamamlayan oyuncu ödül kazanır.
+Labirent Yarışı, tek kişilik ve süreye karşı oynanan bir etkinliktir. Her koşuda yeniden oluşturulan labirentte dört farklı çıkışı bulmanız gerekir. Haftanın sonunda en kısa sürede tamamlayan oyuncular ödül kazanır.
 
 ## Etkinliğe Katılım
 
