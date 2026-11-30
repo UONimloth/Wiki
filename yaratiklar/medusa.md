@@ -1,6 +1,6 @@
 # Medusa
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/RtQZxOhlkS0zD2bKhu5uQ7lVhSGs7YaKp6i4ws3y.png)
+<figure><img src="../.gitbook/assets/RtQZxOhlkS0zD2bKhu5uQ7lVhSGs7YaKp6i4ws3y.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

@@ -1,6 +1,6 @@
 # Slasher of Veils
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EFpC9NPizuvVENvngGlm6PIgEviBbBH5w5QYwPWX.png)
+<figure><img src="../.gitbook/assets/EFpC9NPizuvVENvngGlm6PIgEviBbBH5w5QYwPWX.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

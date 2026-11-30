@@ -1,6 +1,6 @@
 # Chief Paroxysmus
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0vS78dQEuz2XqT2a4JseQFhU5fJqsQpGdmVYdlNT.png)
+<figure><img src="../.gitbook/assets/0vS78dQEuz2XqT2a4JseQFhU5fJqsQpGdmVYdlNT.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

@@ -1,6 +1,6 @@
 # Balron
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/POAbuvJnAyawmLX0ijWzHKcFI78wSSw7MsBZORdP.png)
+<figure><img src="../.gitbook/assets/POAbuvJnAyawmLX0ijWzHKcFI78wSSw7MsBZORdP.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

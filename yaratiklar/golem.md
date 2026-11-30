@@ -1,6 +1,6 @@
 # Golem
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/9j9qj1SBEjil0KgB60EmOmdOhZG6nRvhpM6IMhTb.png)
+<figure><img src="../.gitbook/assets/9j9qj1SBEjil0KgB60EmOmdOhZG6nRvhpM6IMhTb.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

@@ -1,6 +1,6 @@
 # Exodus Demon
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sKXUITuaI1ThgZSiFE0Nu3iZSc4YOuEY7qPZ9lkT.png)
+<figure><img src="../.gitbook/assets/sKXUITuaI1ThgZSiFE0Nu3iZSc4YOuEY7qPZ9lkT.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

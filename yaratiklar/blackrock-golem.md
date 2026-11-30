@@ -1,6 +1,6 @@
 # Blackrock Golem
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vD2O7zRnAHU1ZxxoHzQr2jtq5WCvBs4n7PmvQjKS.png)
+<figure><img src="../.gitbook/assets/MTRRRERVMvcCQLgNqwcHngPQgBAF1xc43k09RUgk.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

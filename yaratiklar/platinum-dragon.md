@@ -1,6 +1,6 @@
 # Platinum Dragon
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VtEFJZ6jGrD2XsYmfiUhW7ywvkqlIxSseLnM86Bx.png)
+<figure><img src="../.gitbook/assets/VtEFJZ6jGrD2XsYmfiUhW7ywvkqlIxSseLnM86Bx.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

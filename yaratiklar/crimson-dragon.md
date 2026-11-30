@@ -1,6 +1,6 @@
 # Crimson Dragon
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/v12ctupN3FoEA767bcI0oSc3uUUkEiPKuNcdcaIY.png)
+<figure><img src="../.gitbook/assets/v12ctupN3FoEA767bcI0oSc3uUUkEiPKuNcdcaIY.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 

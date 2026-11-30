@@ -1,6 +1,6 @@
 # Shadow Lord
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/93xmqDsNaEILkTozzUCjDBrdAM08WRCzsvSMcrbN.png)
+<figure><img src="../.gitbook/assets/93xmqDsNaEILkTozzUCjDBrdAM08WRCzsvSMcrbN.png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 
