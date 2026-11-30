@@ -2,11 +2,11 @@
 
 Labirent Yarışı, tek kişilik ve süreye karşı oynanan bir etkinliktir. Her koşuda yeniden oluşturulan labirentte dört farklı çıkışı bulmanız gerekir. Ay sonunda en kısa sürede tamamlayan oyuncu ödül kazanır.
 
-### Etkinliğe Katılım
+## Etkinliğe Katılım
 
 Etkinliğe <mark style="color:red;">**Maze Guide**</mark> üzerinden katılabilirsiniz. Rehbere çift tıkladığınızda Labirent Yarışı ekranı açılır.
 
-<figure><img src="../../.gitbook/assets/image (473).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (475).png" alt=""><figcaption></figcaption></figure>
 
 Ekranda iki sekme bulunur:
 
@@ -19,7 +19,7 @@ Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> k
 
 <figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-### Katılım Şartları
+## Katılım Şartları
 
 Koşuya başlayabilmek için aşağıdaki şartları sağlamalısınız:
 
@@ -30,7 +30,7 @@ Koşuya başlayabilmek için aşağıdaki şartları sağlamalısınız:
 
 Her hesabın <mark style="color:red;">**günde 3 koşu hakkı**</mark> bulunur. Hakkınız koşuya başladığınız anda düşer. Yarıda bırakılan veya iptal edilen koşular da koşu hakkından sayılır.
 
-### Koşu Nasıl Oynanır?
+## Koşu Nasıl Oynanır?
 
 Maze Guide ekranındaki <mark style="color:red;">**Başla**</mark> butonuna basın.
 
@@ -49,7 +49,7 @@ Labirent, her koşuda <mark style="color:red;">**50 farklı yerleşimden biriyle
 
 Daha önce bulduğunuz bir çıkışa tekrar girerseniz merkeze dönersiniz ancak bu geçiş yeni bir çıkış olarak sayılmaz.
 
-#### Merkeze Dön
+### Merkeze Dön
 
 Koşu sırasında sayacın altında bulunan <mark style="color:red;">**Merkeze Dön**</mark> butonunu kullanarak merkeze ışınlanabilirsiniz.
 
@@ -57,9 +57,7 @@ Bu özellik her koşuda yalnızca bir kez kullanılabilir. Merkeze döndüğün�
 
 <figure><img src="../../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
 
-#### Labirentte Kullanılamayan Özellikler
-
-Koşu sırasında aşağıdaki işlemleri gerçekleştiremezsiniz:
+### Koşu sırasında
 
 * Büyü veya yetenek kullanamazsınız
 * Saldırı gerçekleştiremezsiniz
@@ -68,13 +66,13 @@ Koşu sırasında aşağıdaki işlemleri gerçekleştiremezsiniz:
 * Stuck özelliğini kullanamazsınız
 * Yere eşya bırakamazsınız
 
-#### Koşunun İptal Edilmesi
-
-Aşağıdaki durumlarda koşunuz iptal edilir ve başlangıç noktanıza geri gönderilirsiniz:
+### Koşunun İptal Edilmesi
 
 * Oyundan çıkmanız
 * Labirentin dışına çıkmanız
 * Binek kullanmanız
+
+durumlarında koşunuz iptal edilir ve başlangıç noktanıza geri gönderilirsiniz.
 
 Koşuyu kendiniz sonlandırmak isterseniz sohbet ekranına <mark style="color:red;">**iptal**</mark> yazabilirsiniz.
 
@@ -102,20 +100,20 @@ Ekranın altında toplam koşu süreniz yeşil renkte gösterilir. Koşu sıras�
 
 <figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
-### Sıralama ve Ödüller
+## Sıralama
 
-**Sıralama** sekmesinde ilgili ayın en iyi 10 oyuncusu listelenir.
+<mark style="color:red;">**Sıralama**</mark> sekmesinde ilgili haftanın en iyi 10 oyuncusu listelenir.
 
 * Her oyuncunun yalnızca en iyi süresi sıralamaya dahil edilir.
 * Eşit süreye sahip oyuncular aynı sırayı paylaşır.
-* Koşunuz, tamamlandığı günün ait olduğu aya dahil edilir.
+* Koşunuz, tamamlandığı günün ait olduğu haftaya dahil edilir.
 * Kendi karakterinizin sıralamadaki satırı yeşil renkte gösterilir.
 
-Listenin altında bu ay elde ettiğiniz en iyi süreyi ve mevcut sıranızı görebilirsiniz.
+Listenin altında bu hafta elde ettiğiniz en iyi süreyi ve mevcut sıranızı görebilirsiniz.
 
-Ay sonunda labirenti en kısa sürede tamamlayan oyuncu ödül kazanır.
+Pazar gecesi sonunda labirenti en kısa sürede tamamlayan 10 oyuncu ödül kazanır.
 
-#### Sürelerim
+### Sürelerim
 
 Sıralama sekmesinin altındaki <mark style="color:red;">**Sürelerim**</mark> butonundan son 10 koşunuzun kayıtlarına ulaşabilirsiniz.
 
@@ -123,10 +121,12 @@ Bu ekranda koşularınızın tarihi, durumu ve süresi listelenir. Koşular aşa
 
 * Tamamlandı
 * İptal Edildi
-* Devam Ediyor
 
 Tamamlanmış bir koşunun solundaki butona basarak koşu detaylarını görüntüleyebilirsiniz.
 
 Detay ekranında hangi çıkışı hangi sırada bulduğunuzu, her çıkış için geçen süreyi ve toplam koşu sürenizi görebilirsiniz. Sol üst köşedeki ok ile tekrar koşu listesine dönebilirsiniz.
 
 {% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FLoQV6s5OUllTHpk1RShI%2Fmaze%20runner.mp4?alt=media&token=75d04b5c-a58e-4f7d-93ec-f86446f36775" %}
+
+## Ödüller
+
