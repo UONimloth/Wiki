@@ -209,7 +209,7 @@
 
 # Horse
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ###
 
@@ -234,7 +234,7 @@
 
 # Llama
 
-<h3 align="center"><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1).png" alt=""></h3>
+<h3 align="center"><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1).png" alt=""></h3>
 
 ### Stat ve Yetenekler
 
@@ -257,7 +257,7 @@
 
 # Desert Ostard
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Stat ve Yetenekler
 
@@ -459,7 +459,7 @@ Gatherer Mastery seviyesi 20 yi tamamlayan oyuncular tarafından binilebilir
 
 # Frenzied Ostard
 
-<figure><img src="../.gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Stat ve Yetenekler
 
@@ -673,7 +673,7 @@ Bu nedenle, tüm renk varyasyonlarını toplamak isteyen oyuncuların random spa
 
 # Mid Ostard
 
-<figure><img src="../.gitbook/assets/image (5) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (5) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Stat ve Yetenekler
 
@@ -3687,7 +3687,7 @@ Günlük görevlerinizin yanı sıra mevcut sıralamayı da arayüzde bulunan <m
 
 Bu menü üzerinden toplam puanınızı ve güncel sıralamayı takip edebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Günlük Görev Yaratıkları
 
@@ -5658,13 +5658,13 @@ Bir eşya arıyorsanız istediğiniz özellikleri ve ödemek istediğiniz tutar�
 
 Sisteme bankalarda bulunan <mark style="color:red;">**Sipariş Panoları**</mark> üzerinden ulaşabilirsiniz. Panoda <mark style="color:red;">**Siparişler**</mark>, <mark style="color:red;">**Oluştur**</mark> ve <mark style="color:red;">**Siparişlerim**</mark> olmak üzere üç sekme bulunur.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Siparişler
 
 Siparişler sekmesinde diğer oyuncuların açık siparişlerini görüntüleyebilirsiniz. Listede istenen eşyanın adı, siparişin toplam fiyatı, adet, oluşturulma tarihi ve sipariş sahibinin adı yer alır.
 
-<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Sipariş Detayları
 
@@ -5696,9 +5696,9 @@ Satış tamamlandığında eşya otomatik olarak <mark style="color:red;">**sipa
 
 Silah kategorisinde Archery, Fencing, Mace Fighting ve Swordsmanship silahlarının yanı sıra <mark style="color:red;">**Gatherer aletleri**</mark> de bulunur.
 
-Büyülü bir silah sipariş ederken <mark style="color:red;">**Power**</mark> veya <mark style="color:red;">**Vanq**</mark> seviyesini seçebilirsiniz. Dilerseniz silahın <mark style="color:red;">**hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**tamir edilmemiş**</mark> veya <mark style="color:red;">**Item ID yapılmamış**</mark> olmasını da isteyebilirsiniz.
+Büyülü bir silah sipariş ederken <mark style="color:red;">**Power**</mark> veya <mark style="color:red;">**Vanq**</mark> seviyesini seçebilirsiniz. Dilerseniz silahın <mark style="color:red;">**hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**tamir edilmemiş**</mark> veya <mark style="color:red;">**Item ID yapılmamış**</mark> olmasını da isteyebilirsiniz.
 
-<mark style="color:red;">**Elven Bow, Yew Bow ve Gatherer aletlerinde**</mark> büyü seviyesi seçimi bulunmaz. Bu eşyalar için <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterlerini kullanabilirsiniz.
+<mark style="color:red;">**Elven Bow, Yew Bow ve Gatherer aletlerinde**</mark> büyü seviyesi seçimi bulunmaz. Bu eşyalar için <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterlerini kullanabilirsiniz.
 
 <figure><img src="../.gitbook/assets/sipariş 2.gif" alt=""><figcaption></figcaption></figure>
 
@@ -5712,7 +5712,7 @@ Girdiğiniz fiyat <mark style="color:red;">**tüm sipariş için**</mark> geçer
 
 ### Zırh
 
-Zırh kategorisinde tek parça zırhlar, kalkanlar ve zırh paketleri için sipariş oluşturabilirsiniz. Tek parça eşyalarda <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterleri seçilebilir. Zırh paketlerinde ise <mark style="color:red;">**Superior**</mark> kriteri kullanılabilir.
+Zırh kategorisinde tek parça zırhlar, kalkanlar ve zırh paketleri için sipariş oluşturabilirsiniz. Tek parça eşyalarda <mark style="color:red;">**Hasarsız**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Tamir edilmemiş**</mark> ve <mark style="color:red;">**Superior**</mark> kriterleri seçilebilir. Zırh paketlerinde ise <mark style="color:red;">**Superior**</mark> kriteri kullanılabilir.
 
 <figure><img src="../.gitbook/assets/image (454).png" alt=""><figcaption></figcaption></figure>
 
@@ -8905,11 +8905,11 @@ Bir mini oyun veya turnuva başlayacağı zaman sunucu genelinde duyuru yapılı
 
 Katılmak için `.etkinlik` komutunu yazın ve açılan ekranda <mark style="color:red;">**Katıl**</mark> butonuna tıklayın. Bu ekranda etkinliğin adını, o ana kadarki katılımcı sayısını, kalan süreyi ve katılım ücretini görebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Mini oyunlara katılım ücreti <mark style="color:red;">**25.000 GP**</mark>, PvP Turnuvası’na katılım ücreti ise <mark style="color:red;">**250.000 GP**</mark>’dir. Katılım ücreti bankanızdan tahsil edilir.
 
-Mini oyunların ve PvP Turnuvasının başlayabilmesi için en az <mark style="color:red;">**4 oyuncunun**</mark> katılması gerekir. Yeterli katılım sağlanamazsa etkinlik iptal edilir ve katılım ücreti bankanıza iade edilir.&#x20;
+Mini oyunların ve PvP Turnuvasının başlayabilmesi için en az <mark style="color:red;">**4 oyuncunun**</mark> katılması gerekir. Yeterli katılım sağlanamazsa etkinlik iptal edilir ve katılım ücreti bankanıza iade edilir.
 
 Etkinlik en fazla oyuncu sayısına ulaşırsa süre beklenmeden hemen başlar.
 
@@ -9484,7 +9484,7 @@ Bu sistem sayesinde <mark style="color:red;">**hem başka oyuncuların profiller
 
 Karakterinize ait detaylı bilgilere erişmek ve çok daha fazlası için Paperdoll da bulunan <mark style="color:red;">**Profile**</mark> <mark style="color:red;">**butonuna**</mark> veya solda yer alan <mark style="color:red;">**Profil parşomenine**</mark> tıklayabilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Başka Oyuncuların Profili
 
@@ -12183,7 +12183,7 @@ World Map ayrıca <mark style="color:red;">**oda (room) oluşturma**</mark> öze
 
 World Map'e oyun içerisindeki <mark style="color:red;">**Task Bar**</mark> üzerinde bulunan <mark style="color:red;">**World Map**</mark> butonuna tıklayarak veya oyun içi sohbete `-worldmap` yazarak ulaşabilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 World Map ilk açıldığında <mark style="color:red;">**Serbest Görünüm**</mark> modunda açılır. Bu modda harita üzerinde serbestçe hareket edebilir ve farklı bölgeleri inceleyebilirsiniz.
 
@@ -12195,7 +12195,7 @@ Takip modu aktif olduğunda harita, karakterinizin anlık konumunu takip eder ve
 
 Takip modu aktifken sağ üstte bulunan <mark style="color:red;">**Map0**</mark> yazısı <mark style="color:red;">**Follow**</mark> olarak değişir.
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/worldmap 1.gif" alt=""><figcaption></figcaption></figure>
 
@@ -12207,7 +12207,7 @@ World Map üzerinde sağ tıklayarak açılan ayarlar penceresindeki Map Marker 
 
 Harita üzerindeki tüm işaretleyicileri yeniden yükler. Marker bilgilerinde yapılan değişikliklerin haritaya yansıtılması için kullanılabilir.
 
-<figure><img src="../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (5) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Font Style**
 
@@ -12751,7 +12751,7 @@ Eşyaları taşıma ve bırakma işlemleri sırasında oluşan eşya bırakma se
 
 Tooltip sekmesi, oyun içerisinde bir eşyanın veya nesnenin üzerine geldiğinizde görüntülenen bilgi pencerelerinin davranışını ve görünümünü düzenlemenizi sağlar. Tooltiplerin gösterilme süresini, boyutunu, arka plan saydamlığını ve yazı tipini bu bölümden değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Use Tooltip**
 
@@ -12783,7 +12783,7 @@ Tooltiplerde kullanılacak yazı tipini seçmenizi sağlar. Listede bulunan fark
 
 ## Fonts
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **Fonts** sekmesi, oyun içerisinde kullanılan bazı yazı tiplerini değiştirmeye yönelik seçenekleri içerir.
 
@@ -12805,7 +12805,7 @@ Oyunda kullanılan yazı tipinin stilini değiştirmeyi sağlar.
 
 Speech sekmesi, oyun içerisindeki konuşma ve mesajlaşma özelliklerini yönetmenizi sağlar. Konuşma gecikmesi, Journal kayıtları, sohbet penceresinin kullanımı ve farklı mesaj türlerinin renkleri gibi ayarları bu bölümden değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Scale Speech Delay**
 
@@ -12874,7 +12874,7 @@ Alt bölümde ise farklı konuşma ve mesaj türlerinde kullanılacak renkleri a
 
 Renk kutularına tıklayarak ilgili mesaj türünde kullanılmasını istediğiniz rengi değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Macro Ayarları
 
@@ -13274,7 +13274,7 @@ General sekmesi, oyunun genel kullanım davranışlarını düzenleyebileceğini
 
 > <mark style="color:red;">**Not:**</mark> <mark style="color:red;">Kırmızı renkle gösterilen ayarlar UO:Nimloth tarafından belirlenmektedir ve oyuncular tarafından değiştirilemez.</mark>
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Options Menu Font Hue**
 
@@ -13763,7 +13763,7 @@ Bilgi alanında hangi verinin görüntüleneceğini belirler. Açılır menü ü
 
 Containers sekmesi, oyun içerisindeki çanta ve konteynerlerin görünümünü ve kullanım davranışlarını özelleştirmenizi sağlar. Konteyner boyutlarını, eşya görünümlerini, sürükle-bırak işlemlerini ve pencere konumlarını bu bölümden düzenleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Select Character Backpack Style
 
@@ -14353,9 +14353,9 @@ Ekranda iki sekme bulunur:
 
 Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> koşabilir. Başka bir oyuncu koşu yaparken Başla butonuna basarsanız, mevcut koşunun tamamlanmasını beklemeniz gerekir.
 
-<figure><img src="../../.gitbook/assets/image (477).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (478).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
 ### Katılım Şartları
 
@@ -14438,6 +14438,8 @@ Bu ekranda bulduğunuz çıkışlar, bulma sıranıza göre listelenir.
 
 Ekranın altında toplam koşu süreniz yeşil renkte gösterilir. Koşu sırasında **Merkeze Dön** özelliğini kullandıysanız bu bilgi de sonuç ekranında belirtilir.
 
+<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+
 ### Sıralama ve Ödüller
 
 **Sıralama** sekmesinde ilgili ayın en iyi 10 oyuncusu listelenir.
@@ -14465,7 +14467,7 @@ Tamamlanmış bir koşunun solundaki butona basarak koşu detaylarını görünt
 
 Detay ekranında hangi çıkışı hangi sırada bulduğunuzu, her çıkış için geçen süreyi ve toplam koşu sürenizi görebilirsiniz. Sol üst köşedeki ok ile tekrar koşu listesine dönebilirsiniz.
 
-{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FRytMW6zdL0MqzrV6tYrD%2Fmaze%20runner.mp4?alt=media&token=b5f33f5b-63b9-474c-80f1-de5462464bb4" %}
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FLoQV6s5OUllTHpk1RShI%2Fmaze%20runner.mp4?alt=media&token=75d04b5c-a58e-4f7d-93ec-f86446f36775" %}
 
 
 --- Dosya: ./genel-bilgi/build-onerileri.md ---
@@ -16259,7 +16261,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Small Sloop
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -16769,7 +16771,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Paintable Small Dragon Ship
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -16915,7 +16917,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Paintable Small Ship
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -20906,9 +20908,9 @@ Bu ayarlar sayesinde Item Storage'dan çıkarttığınız eşyaların hem <mark 
 
 # Disguise Kit
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
-Disguise Kit, kimliğinizi bir süreliğine tamamen gizlemenizi sağlayan tek kullanımlık bir kılık değiştirme setidir. \
+Disguise Kit, kimliğinizi bir süreliğine tamamen gizlemenizi sağlayan tek kullanımlık bir kılık değiştirme setidir.\
 Kiti kullandığınızda yeni bir isimle ve baştan seçtiğiniz bir görünüşle dolaşırsınız; çevrenizdeki oyuncular karşılarında kimin durduğunu anlayamaz.
 
 İster bir hırsızlık planı için ister sadece rol yapmak için olsun, birkaç saatliğine başka biri olmak hiç bu kadar kolay olmamıştı.
@@ -20921,7 +20923,7 @@ Disguise Kit, şehirlerdeki <mark style="color:red;">**Provisioner**</mark> NPC'
 
 ### Kullanım <a href="#user-content-kullanim" id="user-content-kullanim"></a>
 
-Kiti kullanmak için çantanızın <mark style="color:red;">**üst kısmında**</mark> olması gerekir (çanta içindeki başka bir çantada ya da bankada kullanılamaz). \
+Kiti kullanmak için çantanızın <mark style="color:red;">**üst kısmında**</mark> olması gerekir (çanta içindeki başka bir çantada ya da bankada kullanılamaz).\
 Kite çift tıkladığınızda kılık ekranı açılır. Ekran, şu anki görünüşünüzle başlar ve yaptığınız her seçim soldaki önizlemede anında görünür.
 
 ### Disguise Kit Ekranı
@@ -20952,8 +20954,6 @@ Süre dolduğunda eski isminiz, saçınız, sakalınız ve ten renginiz kendili�
 Kılıktayken tanındıysanız yeni bir Disguise Kit ile **t**<mark style="color:red;">**ekrar kılık değiştirebilirsiniz**</mark>. Yeni kılıkta rastgele yeni bir isim alırsınız, görünüşünüzü baştan seçersiniz ve <mark style="color:red;">**2 saatlik süre yeniden başlar**</mark>.
 
 Gerçek kimliğiniz kaybolmaz: kaç kez kılık değiştirirseniz değiştirin, süre dolduğunda ilk kılığınıza değil, <mark style="color:red;">**kendi isminize ve görünüşünüze**</mark> dönersiniz.
-
-
 
 • Ölüyseniz\
 • Polymorph gibi bir büyüyle farklı bir görünüşteyseniz\
