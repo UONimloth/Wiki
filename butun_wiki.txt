@@ -14338,7 +14338,7 @@ Fenerci Jack için <mark style="color:red;">**Lantern Snuffer**</mark>, Killer P
 
 # Labirent Yarışı
 
-Labirent Yarışı, tek kişilik ve süreye karşı oynanan bir etkinliktir. Her koşuda yeniden oluşturulan labirentte dört farklı çıkışı bulmanız gerekir. Haftanın sonunda en kısa sürede tamamlayan oyuncular ödül kazanır.
+Labirent Yarışı, tek kişilik ve süreye karşı oynanan bir etkinliktir. Her koşuda yeniden kurulan labirentin dört köşesindeki çıkışları bulmanız gerekir. Her hafta en kısa sürede bitiren 10 oyuncu ödül kazanır.
 
 ## Etkinliğe Katılım
 
@@ -14346,10 +14346,10 @@ Etkinliğe <mark style="color:red;">**Maze Guide**</mark> üzerinden katılabili
 
 <figure><img src="../../.gitbook/assets/image (475).png" alt=""><figcaption></figcaption></figure>
 
-Ekranda iki sekme bulunur:
+Ekranın sol tarafında iki sekme bulunur:
 
-* <mark style="color:red;">**Kurallar**</mark>**:** Etkinlik kurallarını, günlük kalan deneme hakkınızı ve Başla butonunu gösterir.
-* <mark style="color:red;">**Sıralama**</mark>**:** Ayın en iyi 10 oyuncusunu, kendi en iyi sürenizi ve sıralamadaki yerinizi gösterir.
+* <mark style="color:red;">**Kurallar**</mark>**:** Etkinlik kurallarını, günlük kalan deneme hakkınızı ve <mark style="color:red;">**Başla**</mark> butonunu gösterir.
+* <mark style="color:red;">**Sıralama**</mark>**:** Haftanın en iyi 10 oyuncusunu ve sizin bu haftaki en iyi sürenizle sıranızı gösterir
 
 Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> koşabilir. Başka bir oyuncu koşu yaparken Başla butonuna basarsanız, mevcut koşunun tamamlanmasını beklemeniz gerekir.
 
@@ -14359,33 +14359,31 @@ Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> k
 
 ## Katılım Şartları
 
-Koşuya başlayabilmek için aşağıdaki şartları sağlamalısınız:
+Koşuya başlayabilmek için:
 
 * Canınız tam olmalı; zehirli veya yaralı (kanamalı) olmamalısınız.
 * Binek üzerinde olmamalısınız ve ekranınızda size ait bir canlı bulunmamalıdır.
 * Çantanızda ticaret kontratı olmamalı ve trade ekranınız açık olmamalıdır.
 * Başka bir etkinlikte, düelloda, War Zone'da veya hapiste olmamalısınız.
 
-Her hesabın <mark style="color:red;">**günde 3 koşu hakkı**</mark> bulunur. Hakkınız koşuya başladığınız anda düşer. Yarıda bırakılan veya iptal edilen koşular da koşu hakkından sayılır.
+Her hesabın <mark style="color:red;">**günde 3 deneme hakkı**</mark> vardır. Hak, koşuya başladığınız anda düşer. Bu yüzden yarıda bırakılan veya iptal olan koşular da haktan sayılır.
 
 ## Koşu Nasıl Oynanır?
 
-Maze Guide ekranındaki <mark style="color:red;">**Başla**</mark> butonuna basın.
+Maze Guide'ın ekranında <mark style="color:red;">**Başla**</mark> butonuna bastığınızda labirentin merkezine ışınlanırsınız ve süreniz başlar.&#x20;
 
-Labirentin merkezine ışınlanırsınız ve süre sayacı çalışmaya başlar.
-
-Labirentin dört köşesindeki çıkışları bulmanız gerekir:
+Ekranda geçen süreyi gösteren bir sayaç açılır. Dört köşedeki çıkışları dilediğiniz sırayla bulmanız gerekir:
 
 * Kuzeybatı
 * Kuzeydoğu
 * Güneydoğu
 * Güneybatı
 
-İlk üç çıkışı bulduğunuzda tekrar merkeze dönersiniz. Dördüncü çıkışı bulduğunuzda koşu tamamlanır.
+İlk üç çıkış sizi merkeze geri gönderir. Dördüncü çıkışı bulduğunuzda koşunuz biter.
 
-Labirent, her koşuda <mark style="color:red;">**50 farklı yerleşimden biriyle**</mark> yeniden oluşturulur. Bu nedenle önceki koşularda öğrendiğiniz yolları kullanamazsınız.
+Labirent her Başla'da <mark style="color:red;">**50 farklı yerleşimden biriyle sıfırdan kurulur**</mark>, bu yüzden yolu ezberlemek mümkün değildir.
 
-Daha önce bulduğunuz bir çıkışa tekrar girerseniz merkeze dönersiniz ancak bu geçiş yeni bir çıkış olarak sayılmaz.
+Daha önce bulduğunuz bir çıkışa tekrar girerseniz merkeze dönersiniz ama o çıkış ikinci kez sayılmaz.
 
 ### Merkeze Dön
 
@@ -14410,7 +14408,7 @@ Bu özellik her koşuda yalnızca bir kez kullanılabilir. Merkeze döndüğün�
 * Labirentin dışına çıkmanız
 * Binek kullanmanız
 
-durumlarında koşunuz iptal edilir ve başlangıç noktanıza geri gönderilirsiniz.
+durumlarında koşunuz <mark style="color:red;">**iptal edilir**</mark> ve başlangıç noktanıza geri gönderilirsiniz.
 
 Koşuyu kendiniz sonlandırmak isterseniz sohbet ekranına <mark style="color:red;">**iptal**</mark> yazabilirsiniz.
 
@@ -14440,34 +14438,47 @@ Ekranın altında toplam koşu süreniz yeşil renkte gösterilir. Koşu sıras�
 
 ## Sıralama
 
-<mark style="color:red;">**Sıralama**</mark> sekmesinde ilgili haftanın en iyi 10 oyuncusu listelenir.
+Sıralama sekmesinde ilgili <mark style="color:red;">**haftanın en iyi 10 oyuncusu**</mark> listelenir.
 
-* Her oyuncunun yalnızca en iyi süresi sıralamaya dahil edilir.
-* Eşit süreye sahip oyuncular aynı sırayı paylaşır.
+* Her hesabın yalnızca o haftaki en iyi süresi sayılır. Bir hesap listede tek bir satırla yer alır. Satırda o süreyi yapan karakter görünür
+* Eşit sürelerde o süreyi daha önce yapan oyuncu öne geçer.
 * Koşunuz, tamamlandığı günün ait olduğu haftaya dahil edilir.
 * Kendi karakterinizin sıralamadaki satırı yeşil renkte gösterilir.
 
-Listenin altında bu hafta elde ettiğiniz en iyi süreyi ve mevcut sıranızı görebilirsiniz.
-
-Pazar gecesi sonunda labirenti en kısa sürede tamamlayan 10 oyuncu ödül kazanır.
+Listenin altında bu haftaki en iyi süreniz ve sıranız yazar. Pazartesi 00:00'da sıralama sıfırlanır ve yeni hafta başlar.
 
 ### Sürelerim
 
-Sıralama sekmesinin altındaki <mark style="color:red;">**Sürelerim**</mark> butonundan son 10 koşunuzun kayıtlarına ulaşabilirsiniz.
+Sıralama sekmesinin altındaki <mark style="color:red;">**Sürelerim**</mark> butonu son 10 koşunuzu listeler. Her koşunun tarihi, durumu (Tamamlandı, İptal Edildi) ve süresi görünür.
 
-Bu ekranda koşularınızın tarihi, durumu ve süresi listelenir. Koşular aşağıdaki durumlarla gösterilir:
+Tamamlanmış bir koşunun solundaki butona bastığınızda o koşunun detayı açılır. Detayda sonuç ekranındaki gibi şunlar yer alır:
 
-* Tamamlandı
-* İptal Edildi
+* Hangi çıkışı kaçıncı bulduğunuz
+* Her çıkışın geçiş süresi
+* Toplam süreniz
 
-Tamamlanmış bir koşunun solundaki butona basarak koşu detaylarını görüntüleyebilirsiniz.
-
-Detay ekranında hangi çıkışı hangi sırada bulduğunuzu, her çıkış için geçen süreyi ve toplam koşu sürenizi görebilirsiniz. Sol üst köşedeki ok ile tekrar koşu listesine dönebilirsiniz.
+Sol üstteki ok sizi tekrar listeye döndürür.
 
 {% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FLoQV6s5OUllTHpk1RShI%2Fmaze%20runner.mp4?alt=media&token=75d04b5c-a58e-4f7d-93ec-f86446f36775" %}
 
 ## Ödüller
 
+Her <mark style="color:red;">**Pazar gecesi**</mark> haftanın ilk 10 oyuncusu ödül kazanır. Ödülü, sıralamada görünen karakter alır.
+
+Ödüller şöyle verilir:
+
+* Ödül, karakterin çantasına <mark style="color:red;">**Maze Runner Reward**</mark> adında bir paket olarak konur. Karakter o sırada oyunda olmasa da paket çantasına gider.
+* Paket newbie'dir ve yalnızca sahibi açabilir. Üzerine tıkladığınızda hangi haftanın kaçıncısı olduğunuz yazar.
+* Pakete çift tıkladığınızda ödüller renkli bir kutunun içinde çantanıza düşer.
+
+| Sıra     | Ödül                                                                                                                         |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 1.       | <mark style="color:red;">**the Maze Runner**</mark> ünvanı, 3 kullanımlık Cloth Dye, Emerald Steed deed, Maze Runner's Cloak |
+| 2. - 3.  | 3 kullanımlık Cloth Dye, Maze Runner's Cloak                                                                                 |
+| 4. - 5.  | 1 kullanımlık Cloth Dye                                                                                                      |
+| 6. - 10. | Mustang, 1 adet Wizard Robe veya Faster Robe, 3 adet rastgele Vanquishing silah                                              |
+
+<figure><img src="../../.gitbook/assets/image (476).png" alt=""><figcaption></figcaption></figure>
 
 
 --- Dosya: ./genel-bilgi/build-onerileri.md ---
