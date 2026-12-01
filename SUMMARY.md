@@ -393,6 +393,7 @@
   * [Silver Steed](binekler/silver-steed.md)
   * [Fire Steed](binekler/fire-steed.md)
   * [Kii Rin](binekler/kii-rin.md)
+  * [Emerald Steed](binekler/emerald-steed.md)
   * [Wine Steed](binekler/wine-steed.md)
   * [Unicorn](binekler/unicorn.md)
   * [Nightmare](binekler/nightmare.md)
