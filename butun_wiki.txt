@@ -7479,8 +7479,6 @@ Bir blueprint üzerine tek tıkladığınızda, bu Blueprint'in hangi eşyaya ai
 
 Onayı verdiğinizde blueprint’i kalıcı olarak öğrenmiş olursunuz ve artık o eşyayı dilediğiniz zaman üretebilirsiniz.
 
-
-
 <figure><img src="../.gitbook/assets/yUSHzayKLteZrusiocVkwEGzRkBF2kzaWiSJuBUc.png" alt=""><figcaption></figcaption></figure>
 
 Blueprint’i öğrendikten sonra, artık o tasarıma ait kilit ortadan kalkar..
@@ -7571,7 +7569,7 @@ Bu eşya sayesinde, elinizde biriken fazla blueprintleri bir araya getirerek yen
 
 Sistemin amacı, değer kazandırmakta zorlanan düşük seviye blueprintlerin anlamlı bir şekilde değerlendirilmesini sağlamaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3OPdA3rhnJ008q5QZWdfJZPoTUYIk2WHpmPUKXGQ.png)
+<figure><img src="../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9.png" alt=""><figcaption></figcaption></figure>
 
 ### Nasıl Çalışır?
 
@@ -7579,13 +7577,15 @@ Yeni bir blueprint üretmek için <mark style="color:red;">**6 adet blueprint**<
 
 Blueprint eklemek için <mark style="color:red;">**"+"**</mark> butonuna tıklayarak Blueprintleri tek tek ekleyebilir veya <mark style="color:red;">**"Çantadan Al"**</mark> butonuna basarak çantanızda bulunan 6 adet Blueprinti otomatik olarak ekleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4.png)
+<figure><img src="../.gitbook/assets/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa.png)
+<figure><img src="../.gitbook/assets/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou.png)
+<figure><img src="../.gitbook/assets/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd.png)
+<figure><img src="../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd.png" alt=""><figcaption></figcaption></figure>
+
+
 
 ### Blueprint Çıkartma
 
