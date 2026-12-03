@@ -16,19 +16,21 @@ Bir eşya üretmek istediğinizde, eğer o eşya bir blueprint gerektiriyorsa, �
 
 Bu, o eşyayı üretebilmek için ilgili blueprinti öğrenmeniz gerektiği anlamına gelir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/2zF9xtltunGyxEg47DwHM0dYFL96ywVK60OYNggS.png)
+<figure><img src="../.gitbook/assets/2zF9xtltunGyxEg47DwHM0dYFL96ywVK60OYNggS.png" alt=""><figcaption></figcaption></figure>
 
 ### Blueprint Kullanımı
 
 Bir blueprint üzerine tek tıkladığınızda, bu Blueprint'in hangi eşyaya ait olduğunu görebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/e6XCKK8l1ZoCnqBhi8ua1JLQojvycrOWLZ7mh24p.png)
+<figure><img src="../.gitbook/assets/e6XCKK8l1ZoCnqBhi8ua1JLQojvycrOWLZ7mh24p.png" alt=""><figcaption></figcaption></figure>
 
 Çift tıkladığınızda ise bir dialog açılır. Bu pencerede Blueprint'in hangi eşyaya ait olduğunu görüntüleyebilir ve Blueprint'i öğrenebilirsiniz.
 
 Onayı verdiğinizde blueprint’i kalıcı olarak öğrenmiş olursunuz ve artık o eşyayı dilediğiniz zaman üretebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/yUSHzayKLteZrusiocVkwEGzRkBF2kzaWiSJuBUc.png)
+
+
+<figure><img src="../.gitbook/assets/yUSHzayKLteZrusiocVkwEGzRkBF2kzaWiSJuBUc.png" alt=""><figcaption></figcaption></figure>
 
 Blueprint’i öğrendikten sonra, artık o tasarıma ait kilit ortadan kalkar..
 
@@ -36,7 +38,7 @@ Blueprint’i öğrendikten sonra, artık o tasarıma ait kilit ortadan kalkar..
 
 Blueprint öğrenildiğinde eşya tüketilir ve tasarım, öğrenen karaktere kalıcı olarak kaydedilir. Aynı hesaptaki diğer karakterler bu tasarımı ayrıca öğrenmelidir. Blueprint’i öğrenmek, eşyanın diğer yetenek, malzeme ve üretim koşullarını kaldırmaz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ncIoFUyysVBAnEOs2ou2tb29Is6UP4jtZM9ca078.png)
+<figure><img src="../.gitbook/assets/ncIoFUyysVBAnEOs2ou2tb29Is6UP4jtZM9ca078.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/blueprint 1.gif" alt=""><figcaption></figcaption></figure>
 
@@ -76,9 +78,9 @@ Ayrıca blueprintleri yetenek türlerine göre filtreleyebilir, böylece koleksi
 
 Bu özel sekmeye yalnızca [<mark style="color:red;">**premium üyeler**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi) erişebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/yS2GPFDUXbmT5L60lOiaQF1q9PtWA5D07sy0EXjI.png)
+<figure><img src="../.gitbook/assets/cIW1HxhKHz0axfw4YcutEL58EJdZJIH57HacHA7L.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/cIW1HxhKHz0axfw4YcutEL58EJdZJIH57HacHA7L.png)
+<figure><img src="../.gitbook/assets/yS2GPFDUXbmT5L60lOiaQF1q9PtWA5D07sy0EXjI.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/blueprint 2.gif" alt=""><figcaption></figcaption></figure>
 
@@ -88,7 +90,7 @@ Britain ve Minoc şehirlerinde bulunan Blueprint Vendor üzerinden blueprint tak
 
 <figure><img src="../.gitbook/assets/image (435).png" alt=""><figcaption></figcaption></figure>
 
-### Trade - Blueprint Takası&#x20;
+### Trade - Blueprint Takası
 
 <mark style="color:red;">**5 adet Blueprint ve 50.000 gold**</mark> karşılığında, takas listesindeki <mark style="color:red;">**20 tasarımdan birine ait rastgele bir Blueprint**</mark> elde edebilirsiniz. Elde edilebilecek tasarımlar Trade ekranında listelenir.
 
