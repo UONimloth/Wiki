@@ -71,6 +71,7 @@
     * [02.03.2026 Güncellemeleri](guncelleme-notlari/mart-2026/02.03.2026-guncellemeleri.md)
     * [01.03.2026 Güncellemeleri](guncelleme-notlari/mart-2026/01.03.2026-guncellemeleri.md)
 * [Sistemler](sistemler/README.md)
+  * [Emote](sistemler/emote.md)
   * [Oto Etkinlik Sistemi](sistemler/oto-etkinlik-sistemi.md)
   * [Sipariş Sistemi](sistemler/siparis-sistemi.md)
   * [Günlük Görev Sistemi](sistemler/gunluk-gorev-sistemi.md)
