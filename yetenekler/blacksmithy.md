@@ -28,13 +28,15 @@ Bir eşya üretebilmek için oyuncuların envanterlerinde bir Hammer Smith bulun
 
 Buradan istediğiniz eşyayı seçerek gerekli malzeme miktarlarını görüntüleyebilir ve üretim işlemini başlatabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Ktb5OjSvqFmiqQVMXIjGj9MwKlop2Zybo0gGBbhI.png)
+<figure><img src="../.gitbook/assets/Ktb5OjSvqFmiqQVMXIjGj9MwKlop2Zybo0gGBbhI.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vk3vyS76daTa4AcdtNp4WWutULWjOlyz9sXGUX0z.png)
+<figure><img src="../.gitbook/assets/gqrLeY4hhEe32sIXm95ZR4sH35vuhZPUG1VyYwgC.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fI814qFOmNIrEZ56ytj7onJ0IeEEzXgQNGmMmobm.png)
+<figure><img src="../.gitbook/assets/vk3vyS76daTa4AcdtNp4WWutULWjOlyz9sXGUX0z.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/yF85eU9PBCU6Bi7giZBTYnrOvh9Tl2o6GYSnpi9b.png)
+<figure><img src="../.gitbook/assets/fI814qFOmNIrEZ56ytj7onJ0IeEEzXgQNGmMmobm.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/yF85eU9PBCU6Bi7giZBTYnrOvh9Tl2o6GYSnpi9b.png" alt=""><figcaption></figcaption></figure>
 
 ## Yetenek Gelişimi
 

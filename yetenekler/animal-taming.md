@@ -42,6 +42,6 @@ Bu kontratlar, evcilleştirdiğiniz yaratığı güvenli bir şekilde saklamanı
 
 ## Evcilleştirme Bilgisi
 
-Evcilleştirmek istediğiniz hayvanın hangi yetenek seviyesinde evcilleştirilebileceğini [Animal Lore](https://nimloth-uo.gitbook.io/wiki/yetenekler/animal-lore) yeteneğiyle inceleyebilirsiniz.
+Evcilleştirmek istediğiniz hayvanın hangi yetenek seviyesinde evcilleştirilebileceğini [<mark style="color:red;">**Animal Lore**</mark>](https://nimloth-uo.gitbook.io/wiki/yetenekler/animal-lore) yeteneğiyle inceleyebilirsiniz.
 
 Bu sayede hangi canlılara yaklaşabileceğinizi, hangilerinin ise henüz fazla vahşi olduğunu kolayca öğrenebilirsiniz.

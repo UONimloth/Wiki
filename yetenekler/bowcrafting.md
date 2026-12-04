@@ -32,13 +32,13 @@ Ağaçlardan ve [<mark style="color:red;">Tree Grove</mark>](https://nimloth-uo.
 
 Bu eşyayı Tinker Vendorlardan satın alabilir veya Tinkering yeteneği ile kendiniz üretebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4DrwsXiB4LXMJAvCtcrkdwaNMFUtTZwWroyaE8xC.png)
+<figure><img src="../.gitbook/assets/4DrwsXiB4LXMJAvCtcrkdwaNMFUtTZwWroyaE8xC.png" alt=""><figcaption></figcaption></figure>
 
 Toolcase’e çift tıkladığınızda üretim menüsü açılır. Bu menü üzerinden istediğiniz eşyayı seçerek gerekli malzeme miktarlarını görüntüleyebilir ve üretime başlayabilirsiniz.
 
 <figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qRSZUktjhyQlOQEDIAXAgNSC9x1EQ4el1XQbwRL8.png)
+<figure><img src="../.gitbook/assets/qRSZUktjhyQlOQEDIAXAgNSC9x1EQ4el1XQbwRL8.png" alt=""><figcaption></figcaption></figure>
 
 ## Yetenek Gelişimi
 

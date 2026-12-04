@@ -30,7 +30,7 @@ Bir hayvanı veya binek yaratığı incelediğinizde, Animal Lore sayesinde onun
 
 • Tokluk seviyesi bilgileri yer alır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/HHApfmmJz1vIDYDIkttgHjKPSBNGlv7kG8F8aP3w.png)
+<figure><img src="../.gitbook/assets/HHApfmmJz1vIDYDIkttgHjKPSBNGlv7kG8F8aP3w.png" alt=""><figcaption></figcaption></figure>
 
 ## Yetenek Kazanımı
 

@@ -8,7 +8,7 @@ Bu yetenek sayesinde silah ve zırhlar hakkında detaylı bilgi edinebilir ve ö
 
 Armslore, silahlara zehir sürmek isteyen oyuncular için vazgeçilmez bir yetenektir. Magical silahlar üzerinde zehir kullanabilmek için Poisoning yeteneğinin yanı sıra belirli bir Armslore seviyesine sahip olmak gerekir:
 
-• +6 silahlar için <mark style="color:red;">**30 ArmsLore**</mark>
+• +6 silahlar için <mark style="color:red;">**20 ArmsLore**</mark>
 
 • +9 silahlar için <mark style="color:red;">**40 ArmsLore**</mark>
 
@@ -56,9 +56,11 @@ Bu yeteneği seçtikten sonra bir silah veya zırh üzerine tıkladığınızda,
 
 • Bonus bilgisi
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/DVYEJl9xToNCoEfIEJYwHnvr7st3wlIvxaEQbyFP.png)
+<figure><img src="../.gitbook/assets/image (486).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/MXrcNClpjKZGUn4HpgcfO7f9VaT6gbwEG6Ee3dvQ.png)
+<figure><img src="../.gitbook/assets/image (485).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (487).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Not: Silahların verdiği hasar, hedefin zırh değerine, Reactive Armor büyüsünün etkisine ve Parrying becerisine göre farklılık gösterebilir. Bu nedenle her vuruşta oluşan hasar miktarı sabit değildir.**</mark>
 
@@ -76,9 +78,9 @@ Bu yeteneği seçtikten sonra bir silah veya zırh üzerine tıkladığınızda,
 
 • Sağlamlık bilgisi
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Csog3JYHGRJOA0fyFlS3rccDw1JXPKbLRw7axnqU.png)
+<figure><img src="../.gitbook/assets/wWHKlPiM2OZ40khz2e0f3at0qRwpBabdy0XPFVxi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wWHKlPiM2OZ40khz2e0f3at0qRwpBabdy0XPFVxi.png)
+<figure><img src="../.gitbook/assets/Csog3JYHGRJOA0fyFlS3rccDw1JXPKbLRw7axnqU.png" alt=""><figcaption></figcaption></figure>
 
 Sağlamlık, zırhın eskime dayanıklılığını gösterir. Sağlamlık değeri ne kadar yüksekse, zırh o kadar uzun süre hasarı absorbe edebilir ve oyuncuyu korumaya devam eder.
 

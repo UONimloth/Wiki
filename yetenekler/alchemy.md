@@ -10,7 +10,7 @@ Bu eşyayı, şehirlerdeki Alchemist Vendor’lardan <mark style="color:red;">**
 
 Mortar and Pestle’a çift tıkladığında, karşınıza Alchemy Üretim Menüsü çıkar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/d7iAn1c0yjlqlyrg05EQEb0gLKEaMeJcDLPTpZ5f.png)
+<figure><img src="../.gitbook/assets/image (483).png" alt=""><figcaption></figcaption></figure>
 
 ## Alchemy Üretim Menüsü
 
@@ -34,9 +34,9 @@ Others
 
 Her sekmede o kategoriye ait iksirlerin listesi yer alır.
 
-Dilediğiniz iksiri seçerek, iksirin üretimi için gereken malzemeleri görüntüleyebilirsiniz.
+Dilediğiniz iksiri seçerek veya iksirin üzerine gelerek, iksirin üretimi için gereken malzemeleri görüntüleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3kGC9UDKUGOJ0TNZJj1zUAwzaL74UFNWZ2RlUHWI.png)
+<figure><img src="../.gitbook/assets/image (484).png" alt=""><figcaption></figcaption></figure>
 
 ## Others Sekmesi
 
@@ -48,8 +48,8 @@ Nightsight Potion
 
 Bleed Potion
 
-[<mark style="color:red;">Salve Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/salve-potion)&#x20;
+[<mark style="color:red;">Salve Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/salve-potion)
 
-[<mark style="color:red;">Vaccine Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/vaccine-potion) &#x20;
+[<mark style="color:red;">Vaccine Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/vaccine-potion)
 
 <figure><img src="../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
