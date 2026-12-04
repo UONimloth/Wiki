@@ -955,13 +955,15 @@ Bir eşya üretebilmek için oyuncuların envanterlerinde bir Hammer Smith bulun
 
 Buradan istediğiniz eşyayı seçerek gerekli malzeme miktarlarını görüntüleyebilir ve üretim işlemini başlatabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Ktb5OjSvqFmiqQVMXIjGj9MwKlop2Zybo0gGBbhI.png)
+<figure><img src="../.gitbook/assets/Ktb5OjSvqFmiqQVMXIjGj9MwKlop2Zybo0gGBbhI.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vk3vyS76daTa4AcdtNp4WWutULWjOlyz9sXGUX0z.png)
+<figure><img src="../.gitbook/assets/gqrLeY4hhEe32sIXm95ZR4sH35vuhZPUG1VyYwgC.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fI814qFOmNIrEZ56ytj7onJ0IeEEzXgQNGmMmobm.png)
+<figure><img src="../.gitbook/assets/vk3vyS76daTa4AcdtNp4WWutULWjOlyz9sXGUX0z.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/yF85eU9PBCU6Bi7giZBTYnrOvh9Tl2o6GYSnpi9b.png)
+<figure><img src="../.gitbook/assets/fI814qFOmNIrEZ56ytj7onJ0IeEEzXgQNGmMmobm.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/yF85eU9PBCU6Bi7giZBTYnrOvh9Tl2o6GYSnpi9b.png" alt=""><figcaption></figcaption></figure>
 
 ## Yetenek Gelişimi
 
@@ -1196,7 +1198,7 @@ Bir hayvanı veya binek yaratığı incelediğinizde, Animal Lore sayesinde onun
 
 • Tokluk seviyesi bilgileri yer alır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/HHApfmmJz1vIDYDIkttgHjKPSBNGlv7kG8F8aP3w.png)
+<figure><img src="../.gitbook/assets/HHApfmmJz1vIDYDIkttgHjKPSBNGlv7kG8F8aP3w.png" alt=""><figcaption></figcaption></figure>
 
 ## Yetenek Kazanımı
 
@@ -1475,13 +1477,13 @@ Ağaçlardan ve [<mark style="color:red;">Tree Grove</mark>](https://nimloth-uo.
 
 Bu eşyayı Tinker Vendorlardan satın alabilir veya Tinkering yeteneği ile kendiniz üretebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4DrwsXiB4LXMJAvCtcrkdwaNMFUtTZwWroyaE8xC.png)
+<figure><img src="../.gitbook/assets/4DrwsXiB4LXMJAvCtcrkdwaNMFUtTZwWroyaE8xC.png" alt=""><figcaption></figcaption></figure>
 
 Toolcase’e çift tıkladığınızda üretim menüsü açılır. Bu menü üzerinden istediğiniz eşyayı seçerek gerekli malzeme miktarlarını görüntüleyebilir ve üretime başlayabilirsiniz.
 
 <figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qRSZUktjhyQlOQEDIAXAgNSC9x1EQ4el1XQbwRL8.png)
+<figure><img src="../.gitbook/assets/qRSZUktjhyQlOQEDIAXAgNSC9x1EQ4el1XQbwRL8.png" alt=""><figcaption></figcaption></figure>
 
 ## Yetenek Gelişimi
 
@@ -1718,7 +1720,7 @@ Bu kontratlar, evcilleştirdiğiniz yaratığı güvenli bir şekilde saklamanı
 
 ## Evcilleştirme Bilgisi
 
-Evcilleştirmek istediğiniz hayvanın hangi yetenek seviyesinde evcilleştirilebileceğini [Animal Lore](https://nimloth-uo.gitbook.io/wiki/yetenekler/animal-lore) yeteneğiyle inceleyebilirsiniz.
+Evcilleştirmek istediğiniz hayvanın hangi yetenek seviyesinde evcilleştirilebileceğini [<mark style="color:red;">**Animal Lore**</mark>](https://nimloth-uo.gitbook.io/wiki/yetenekler/animal-lore) yeteneğiyle inceleyebilirsiniz.
 
 Bu sayede hangi canlılara yaklaşabileceğinizi, hangilerinin ise henüz fazla vahşi olduğunu kolayca öğrenebilirsiniz.
 
@@ -2448,7 +2450,7 @@ Bu yetenek sayesinde silah ve zırhlar hakkında detaylı bilgi edinebilir ve ö
 
 Armslore, silahlara zehir sürmek isteyen oyuncular için vazgeçilmez bir yetenektir. Magical silahlar üzerinde zehir kullanabilmek için Poisoning yeteneğinin yanı sıra belirli bir Armslore seviyesine sahip olmak gerekir:
 
-• +6 silahlar için <mark style="color:red;">**30 ArmsLore**</mark>
+• +6 silahlar için <mark style="color:red;">**20 ArmsLore**</mark>
 
 • +9 silahlar için <mark style="color:red;">**40 ArmsLore**</mark>
 
@@ -2496,9 +2498,11 @@ Bu yeteneği seçtikten sonra bir silah veya zırh üzerine tıkladığınızda,
 
 • Bonus bilgisi
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/DVYEJl9xToNCoEfIEJYwHnvr7st3wlIvxaEQbyFP.png)
+<figure><img src="../.gitbook/assets/image (486).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/MXrcNClpjKZGUn4HpgcfO7f9VaT6gbwEG6Ee3dvQ.png)
+<figure><img src="../.gitbook/assets/image (485).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (487).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Not: Silahların verdiği hasar, hedefin zırh değerine, Reactive Armor büyüsünün etkisine ve Parrying becerisine göre farklılık gösterebilir. Bu nedenle her vuruşta oluşan hasar miktarı sabit değildir.**</mark>
 
@@ -2516,9 +2520,9 @@ Bu yeteneği seçtikten sonra bir silah veya zırh üzerine tıkladığınızda,
 
 • Sağlamlık bilgisi
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Csog3JYHGRJOA0fyFlS3rccDw1JXPKbLRw7axnqU.png)
+<figure><img src="../.gitbook/assets/wWHKlPiM2OZ40khz2e0f3at0qRwpBabdy0XPFVxi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wWHKlPiM2OZ40khz2e0f3at0qRwpBabdy0XPFVxi.png)
+<figure><img src="../.gitbook/assets/Csog3JYHGRJOA0fyFlS3rccDw1JXPKbLRw7axnqU.png" alt=""><figcaption></figcaption></figure>
 
 Sağlamlık, zırhın eskime dayanıklılığını gösterir. Sağlamlık değeri ne kadar yüksekse, zırh o kadar uzun süre hasarı absorbe edebilir ve oyuncuyu korumaya devam eder.
 
@@ -2803,7 +2807,7 @@ Bu eşyayı, şehirlerdeki Alchemist Vendor’lardan <mark style="color:red;">**
 
 Mortar and Pestle’a çift tıkladığında, karşınıza Alchemy Üretim Menüsü çıkar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/d7iAn1c0yjlqlyrg05EQEb0gLKEaMeJcDLPTpZ5f.png)
+<figure><img src="../.gitbook/assets/image (483).png" alt=""><figcaption></figcaption></figure>
 
 ## Alchemy Üretim Menüsü
 
@@ -2827,9 +2831,9 @@ Others
 
 Her sekmede o kategoriye ait iksirlerin listesi yer alır.
 
-Dilediğiniz iksiri seçerek, iksirin üretimi için gereken malzemeleri görüntüleyebilirsiniz.
+Dilediğiniz iksiri seçerek veya iksirin üzerine gelerek, iksirin üretimi için gereken malzemeleri görüntüleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3kGC9UDKUGOJ0TNZJj1zUAwzaL74UFNWZ2RlUHWI.png)
+<figure><img src="../.gitbook/assets/image (484).png" alt=""><figcaption></figcaption></figure>
 
 ## Others Sekmesi
 
@@ -2841,9 +2845,9 @@ Nightsight Potion
 
 Bleed Potion
 
-[<mark style="color:red;">Salve Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/salve-potion)&#x20;
+[<mark style="color:red;">Salve Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/salve-potion)
 
-[<mark style="color:red;">Vaccine Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/vaccine-potion) &#x20;
+[<mark style="color:red;">Vaccine Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/vaccine-potion)
 
 <figure><img src="../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
 
