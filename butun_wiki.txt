@@ -1804,7 +1804,7 @@ Farming yeteneğini öğrendikten sonra, şehirlerde yer alan Farmer vendorları
 
 Vendor’a çift tıkladığınızda, ekebileceğiniz farklı türde tohumların listelendiği bir alış menüsü açılacaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/13UUub8U3IGGARmzSuU0eQZfIRXF4Vv9QBknnIeR.png)
+<figure><img src="../.gitbook/assets/13UUub8U3IGGARmzSuU0eQZfIRXF4Vv9QBknnIeR.png" alt=""><figcaption></figcaption></figure>
 
 ## Tohum Ekim Kuralları
 
@@ -1858,13 +1858,13 @@ Her sulama işlemi:
 
 Bu sayede düzenli olarak suladığınız bitkiler daha kısa sürede olgunlaşır, ağaçlarınız ise daha verimli hale gelir.
 
-> **Not:** Ağacın büyüme aşamasında yapılan sulamalar yalnızca büyüme süresini etkiler, ağacın sağlığını artırmaz. Ağaç tamamen büyüdükten sonra ise tekrar **5 defa** sulanabilir.
+> **Not:** Ağacın büyüme aşamasında yapılan sulamalar yalnızca büyüme süresini etkiler, ağacın sağlığını artırmaz. Ağaç tamamen büyüdükten sonra ise tekrar <mark style="color:red;">**5 defa**</mark> sulanabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CYId9yGN0AEi91nYHmjt89x6yOhLnYqfDDzwEOo1.png)
+<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9 (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9.png)
+<figure><img src="../.gitbook/assets/xTGzHwAHpE0UNRQsNRknlbQXR51uV3YuLa8fcQxv (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Gi848blDP4fdr13XqMRJrEhNG4GZnTmrmtJ2QwNg.gif)
+<figure><img src="../.gitbook/assets/TcZKww2hvgHbt5THmuFW7xFmraDWbhfWXzxhXe6K.png" alt=""><figcaption></figcaption></figure>
 
 Sulama işlemlerini daha verimli hale getirmek isteyen oyuncular, [<mark style="color:red;">**Watering Can**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/watering-can) kullanabilirler. Bu özel eşya, sulama işlemi sırasında yalnızca hedefteki bitkiyi değil, oyuncunun <mark style="color:red;">**2 kare**</mark> çevresindeki diğer bitki ve ağaçları da otomatik olarak sular.
 
@@ -1878,11 +1878,11 @@ Bitkiler ve ağaçlar, farklı büyüme aşamalarına sahiptir:
 
 2\. Sulama işlemi sonrasında bitki çiçek verir. Bu aşamada ektiğiniz bitkinin görüntüsü değişecektir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EvhD9ONatvxYmfUNoj2eRKQz7FsL4wtgO07CcjlW.gif)
+<figure><img src="../.gitbook/assets/F3BTiapAfHCR2XfsMb89PVxsrA4Y3NX71PhaNU0w.png" alt=""><figcaption></figcaption></figure>
 
 Olgunlaştığında ise son görünümüne kavuşur ve mamülleri belirgin hale gelir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/rXaQzaRhOYbNPtLTyHzJ3GIHvaZDUhN7EdRsFLyT.gif)
+<figure><img src="../.gitbook/assets/fTOyMIvYo0IN7w8RwHGtFDEcrK0v1Kk9JBbcVklv.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Ağaçlar**</mark> ise iki aşamalı bir büyüme sürecine sahiptir:
 
@@ -1890,21 +1890,21 @@ Olgunlaştığında ise son görünümüne kavuşur ve mamülleri belirgin hale 
 
 Bu aşamada gübreleme yapılması önerilmez.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Gdvq6nfaub1yyb2gTAkz0MJAqtdPgTTPa42p7Jpr.png)
+<figure><img src="../.gitbook/assets/Gdvq6nfaub1yyb2gTAkz0MJAqtdPgTTPa42p7Jpr.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Hasat Verme Aşaması (3 saat)**</mark>: Ağaç ürün oluşturmaya başlar ve olgunlaşır. Bu aşamada ağaç üzerindeki meyveler olgunlaşmamış halde belirmeye başlar
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Qt7M71IkpXK6Jn8lbrdCaXee3lqnEXIJDdJWt1C5.png)
+<figure><img src="../.gitbook/assets/Qt7M71IkpXK6Jn8lbrdCaXee3lqnEXIJDdJWt1C5.png" alt=""><figcaption></figcaption></figure>
 
 Olgunlaşma aşamasında ise ağacın üzerinde verdiği meyveler net bir şekilde belirir ve oyuncuya ürünün toplanması gerektiğine dair temel bir bilgi sağlar
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YLlgTmtfVmSPZSJkDzDwnoNFFmzSihJnyOMiuvtx.png)
+<figure><img src="../.gitbook/assets/YLlgTmtfVmSPZSJkDzDwnoNFFmzSihJnyOMiuvtx.png" alt=""><figcaption></figcaption></figure>
 
 ## Gübreleme
 
 Gübreleme yapabilmek için Farmer vendorlarda yer alan Fertilizer Pouch isimli eşyayı satın alıp bitki ve ağaçlarınız üzerinde kullanmanız gerekmektedir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7OvYhCmkxtDksYOAcDWbfBmVreHfxIrk5btAUuFA.png)
+<figure><img src="../.gitbook/assets/iD64e5BK5I4BkEtqRnvbV9hn44NAb3vzJOUIwMTG.png" alt=""><figcaption></figcaption></figure>
 
 Bitki ve ağaçlar yalnızca <mark style="color:red;">**1 defa**</mark> gübrelenebilir.
 
@@ -1912,7 +1912,7 @@ Gübreleme işlemi büyüme süresini etkilemez, ancak bitki ve ağacın sağlı
 
 Ağaçlar için büyüme aşamasında gübreleme yapılması önerilmez, çünkü bu dönemde ağaç henüz ürün oluşturma evresine geçmemiştir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0k9j97pUBtLCFN3nzYoP2m8VlgC0gRYhTecNEaoP.gif)
+<figure><img src="../.gitbook/assets/Vj967Ae7HLU24i1IlCk3DDrxkcNMUO7WNJ8Aikrd.png" alt=""><figcaption></figcaption></figure>
 
 ## Hastalık
 
@@ -1920,15 +1920,11 @@ Yetiştirdiğiniz bitkiler, büyüme süreci boyunca belirli bir şansla <mark s
 
 Hastalığa yakalanan bitkiler yine olgunlaşır ancak verdikleri mamül miktarı yaklaşık <mark style="color:red;">**%25 daha düşük**</mark> olur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jAY96z0VwowZFXC7pCcswxzEJYYPX6pPpm6V2PPl.gif)
-
 Bitkilerin hastalanmasını önlemek için [<mark style="color:red;">Vaccine Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/vaccine-potion) kullanabilirsiniz.
 
 Vaccine Potion'u Alchemy yeteneğiniz ile üretebilirsiniz. Üretimi için 6 Deadwood ve 2 Daemon Bone gereklidir.
 
 Vaccine Potion uygulanan bitkiler, tüm büyüme süreci boyunca hastalığa karşı korunur.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/B4s1wXtxLoUeru5DYkF0d7GtSubbEw2x7GPk8Vvc.gif)
 
 Bir bitkinin hastalıklı olup olmadığını farklı yollarla takip edebilirsiniz:
 
@@ -1936,9 +1932,7 @@ Bir bitkinin hastalıklı olup olmadığını farklı yollarla takip edebilirsin
 
 • <mark style="color:red;">**Farmer’s Handbook**</mark> üzerinden ilgili bitkinin sağlık bilgisi detaylı olarak görülebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xIg2tlcU2NWQNS8giTbzvBq7P0PThOd83G5iI66E.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vOnKSqyiGuG1CiRCK9hlTQDcCWx2vIFPhwO1H6Tu.png)
+<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU.png" alt=""><figcaption></figcaption></figure>
 
 Bu nedenle özellikle nadir bitkilerde veya geniş çaplı üretimlerde hastalık riskine karşı önlem almak büyük önem taşır.
 
@@ -1982,9 +1976,9 @@ Zamanında yapılan hasat, emeğinizin boşa gitmemesi için kritik öneme sahip
 
 Ürünler olgunlaştığında ve çürüdğünde size bunla ilgili bilgilendirme mesajları gelecektir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wiCY4XyygAaSrIBZD59FVz0X9HLX8fl417dyVvjv.png)
+<figure><img src="../.gitbook/assets/QOw8voU1w5TUd9Xvs4qNL3NlVPZLtP2Q3PMG62if.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/y6uxBkofgU5YQcyQvfVegc65eXDo4Fs1aZ3yFE9j.png)
+<figure><img src="../.gitbook/assets/kNDFu5xW9C7qVVNhSYwCAK1wE9FFZsBL0QM9d0Xa.png" alt=""><figcaption></figcaption></figure>
 
 ## Hasat Ekipmanı: Sickle
 
@@ -1994,15 +1988,15 @@ Farklı kalite seviyelerinde sickle’lar bulunur:
 
 <mark style="color:red;">**Normal Sickle**</mark>**:** Standart hasat verimi sağlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/d6RdWeuwiXsT9GO4V1XJrX3a6n4IRVNnC7Ut3AiU.png)
+<figure><img src="../.gitbook/assets/d6RdWeuwiXsT9GO4V1XJrX3a6n4IRVNnC7Ut3AiU.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Silver Sickle**</mark>**:** Hasat sırasında ek mamül **(**<mark style="color:red;">**%5-10**</mark>**)** kazandırır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ZiXPztdzf4gb7F9WFkUkOYhQ9BzE4eaebMF2fMj6.png)
+<figure><img src="../.gitbook/assets/ZiXPztdzf4gb7F9WFkUkOYhQ9BzE4eaebMF2fMj6.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Gold Sickle**</mark>**:** En yüksek verimi sunar, daha fazla ek mamül **(**<mark style="color:red;">**%10-20**</mark>**)** elde etmenizi sağlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Iq06sLp0npuodtTZHe43xCMjd3WhoTE5ZO7onI8D.png)
+<figure><img src="../.gitbook/assets/Iq06sLp0npuodtTZHe43xCMjd3WhoTE5ZO7onI8D.png" alt=""><figcaption></figcaption></figure>
 
 Ek ürün kazandığınızda, bu bilgi hasat anında size bildirilir.
 
@@ -2044,7 +2038,7 @@ Farmers Handbook, Provisoner Vendor tarafından 50.000 altın karşılığında 
 
 Ancak bu özel eşya yalnızca [<mark style="color:red;">Premium üyeler</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi) tarafından kullanılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU.png)
+<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU (1).png" alt=""><figcaption></figcaption></figure>
 
 
 --- Dosya: ./yetenekler/inscription.md ---
