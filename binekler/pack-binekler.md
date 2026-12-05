@@ -2,11 +2,7 @@
 
 <figure><img src="../.gitbook/assets/image (472).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SqZSMATv3YtHDzmNipQIOE9FcYUaKWWk8UMWSIfL.png)
-
 Gatherer Mastery seviyesi 20 yi tamamlayan oyuncular tarafından binilebilir
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/s6aemf5LYlrpSDnBWO6hFouohYiDIr2EK7y2ToS9.png)
 
 ### Stat ve Yetenekle&#x72;**(Pack Horse ve Pack Llama)**
 
@@ -19,6 +15,8 @@ Gatherer Mastery seviyesi 20 yi tamamlayan oyuncular tarafından binilebilir
 | Animal Taming | Tamelenemez |
 
 ### Stat ve Yetenekle&#x72;**(Pack Ore Llama)**
+
+<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 | Str           | 225-250   |
 | ------------- | --------- |

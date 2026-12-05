@@ -1,6 +1,6 @@
 # Shire
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Gy3hvcgg6IJGIJHHpgy3jHyxhDTKrDSk6Os1tAkj.png)
+<figure><img src="../.gitbook/assets/image (488).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
 

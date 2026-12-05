@@ -15,7 +15,7 @@ Ekranın sol tarafında iki sekme bulunur:
 
 Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> koşabilir. Başka bir oyuncu koşu yaparken Başla butonuna basarsanız, mevcut koşunun tamamlanmasını beklemeniz gerekir.
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
@@ -96,7 +96,7 @@ Bu ekranda bulduğunuz çıkışlar, bulma sıranıza göre listelenir.
 
 Ekranın altında toplam koşu süreniz yeşil renkte gösterilir. Koşu sırasında **Merkeze Dön** özelliğini kullandıysanız bu bilgi de sonuç ekranında belirtilir.
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Sıralama
 
