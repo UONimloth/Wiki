@@ -6,11 +6,11 @@ Bu yetenek, denizlerde daha etkili bir şekilde hareket etmenizi, geminizin sund
 
 Sailormanship yeteneğiniz 100'den düşükken Tillerman'e çift tıkladığınızda açılan menüde bulunan bonus simgesi gri olarak görünür. Bu durum, geminizin özel bonuslarını kullanamayacağınız anlamına gelir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/oGNtNpUlqj1typkR59lmxbtvaUW5SvPF51FTxtoM.png)
+<figure><img src="../.gitbook/assets/oGNtNpUlqj1typkR59lmxbtvaUW5SvPF51FTxtoM.png" alt=""><figcaption></figcaption></figure>
 
 Ancak yeteneğiniz 100 seviyeye ulaştığında, bu simge aktif hale gelir ve geminizin sunduğu bonusları kullanabilir hale gelirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/amxVVtQDH7NMusRJrddZjOU6DB1CEZbzacXgzwJr.png)
+<figure><img src="../.gitbook/assets/amxVVtQDH7NMusRJrddZjOU6DB1CEZbzacXgzwJr.png" alt=""><figcaption></figcaption></figure>
 
 ## Gemi Bonusları
 
@@ -68,13 +68,11 @@ Kullanabilmek için <mark style="color:red;">**100 Sailormanship**</mark> yetene
 
 Kullanıldığında <mark style="color:red;">**200 karelik**</mark> bir alanı tarar ve görünür durumdaki gemilerin konumlarını ve size olan uzaklıklarını ekranda gösterir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Xaol8Jk4ildrQmHaNefHI7ZdEZTCa9viCewBfohL.png)
+<figure><img src="../.gitbook/assets/11XAjjC2t9TYAaEU3K0EPLm3WZrsfW9D7mM9FMaR.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/AcGZIuhm4qCZQ5BMkRIx7Xek0dIbbWQ8xGpAaQNP.png" alt=""><figcaption></figcaption></figure>
 
 Ancak dikkat edin: Eğer taranan gemi <mark style="color:red;">**Cloak bonusunu aktif olarak kullanıyorsa, bu gemi Sailor’s Spyglass tarafından tespit edilemez.**</mark>
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/AcGZIuhm4qCZQ5BMkRIx7Xek0dIbbWQ8xGpAaQNP.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/11XAjjC2t9TYAaEU3K0EPLm3WZrsfW9D7mM9FMaR.png)
 
 ## Üretim
 

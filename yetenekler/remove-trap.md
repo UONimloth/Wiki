@@ -31,6 +31,8 @@ Remove Trap yeteneğinizi geliştirmek için şehirlerdeki bankalarda bulunan <m
 
 Training Chest'ler her zaman <mark style="color:red;">**Kolay**</mark> zorluk seviyesinde tuzak içerir ve yeteneğinizi güvenli şekilde geliştirmeniz için tasarlanmıştır.
 
+<figure><img src="../.gitbook/assets/U6HoGpC6C5rA36VtFezERim4HjZTZunfDrX0CdIQ.png" alt=""><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/removetrap.gif" alt=""><figcaption></figcaption></figure>
 
 ## Deneme Hakları
@@ -110,67 +112,67 @@ Hamle miktarlarına göre çözüm kombinasyonları şu şekildedir;
 
 ### **Kombinasyon 2**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CeX73836LxdAkRieHRmi0ZwQh1Xy9VnrdPwRtVTz.png)
+<figure><img src="../.gitbook/assets/AQf0GrNvkZOrxwLY0WO5SG8na3WZ1Zhao9SNs096.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap2.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 3**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Lh5WFYo11J2FfT55ztsG9lCm7YYJMOQtdCtMkxaS.png)
+<figure><img src="../.gitbook/assets/Lh5WFYo11J2FfT55ztsG9lCm7YYJMOQtdCtMkxaS.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap3.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 4**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/GbQlO6sPp7vxjxbm27yCeBiODFZwjd1spUiJckaU.png)
+<figure><img src="../.gitbook/assets/GbQlO6sPp7vxjxbm27yCeBiODFZwjd1spUiJckaU.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap4.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 5**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YeKYrENi0P0M7Vzghnwl5vG3qJ5Q92988i64pBfv.png)
+<figure><img src="../.gitbook/assets/YeKYrENi0P0M7Vzghnwl5vG3qJ5Q92988i64pBfv.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap5.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 6**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/d5yYwtJ2nC0kIDzBFCsZY7rnLSlxLpNyq0sRB7CX.png)
+<figure><img src="../.gitbook/assets/d5yYwtJ2nC0kIDzBFCsZY7rnLSlxLpNyq0sRB7CX.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap6.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 7**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nYY1WZiU6uoXAa7I9NF6kFpiCdlh0RPu2orz7EFf.png)
+<figure><img src="../.gitbook/assets/5QqmMFBJnUYRVhOmuzCzUuzdswQaje08gBYy03KV.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap7.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 8**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/A1R3lm4DJEImYyIWdUciqhUCua1EqEgr6KZRsmc7.png)
+<figure><img src="../.gitbook/assets/FvpmIIGLBsJ5YfjptSATCT10KE0xCXd781JGzcCH.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap8.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 9**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/oUnxEcwfbb063C9xney6kXGKosTcmfLPNJwPhnNI.png)
+<figure><img src="../.gitbook/assets/oUnxEcwfbb063C9xney6kXGKosTcmfLPNJwPhnNI.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap9.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 10**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nqFJ7D5BQiHLUayPe3scu3DOMmPhYhjhxWNxqjBe.png)
+<figure><img src="../.gitbook/assets/nqFJ7D5BQiHLUayPe3scu3DOMmPhYhjhxWNxqjBe.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap10.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 11**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lsH6n3sMeXcR9pTSQHES5NMffPSVpPt1flg5rR01.png)
+<figure><img src="../.gitbook/assets/lsH6n3sMeXcR9pTSQHES5NMffPSVpPt1flg5rR01.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap11.gif" alt=""><figcaption></figcaption></figure>
 
 ### **Kombinasyon 12**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0mjkUHbwv0pFhdm8tlD1UIOweTolIVqJRAGILAwl.png)
+<figure><img src="../.gitbook/assets/0mjkUHbwv0pFhdm8tlD1UIOweTolIVqJRAGILAwl.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap12.gif" alt=""><figcaption></figcaption></figure>
 
