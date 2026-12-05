@@ -8,7 +8,7 @@ Magery seviyeniz arttıkça büyüleri daha başarılı şekilde kullanabilir ve
 
 Magery, büyü kitabında bulunan tüm büyülerin kullanılmasını sağlayan temel yetenektir.
 
-Ayrıca, büyücülere özel bazı **Robe**'ları giyebilmek için de belirli bir Magery seviyesine sahip olmanız gerekmektedir.
+Ayrıca, büyücülere özel bazı <mark style="color:red;">**Robe**</mark>'ları giyebilmek için de belirli bir Magery seviyesine sahip olmanız gerekmektedir.
 
 ### Yetenek Gelişimi
 

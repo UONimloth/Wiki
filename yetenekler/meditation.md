@@ -34,4 +34,4 @@ Her tick’te 3 mana yenilenir
 
 ### **98+ (Grandmaster ve üzeri)**
 
-Her tick’te 5 – 6 mana yenilenir
+Her tick’te 5 - 6 mana yenilenir

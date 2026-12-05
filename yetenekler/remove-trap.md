@@ -104,7 +104,7 @@ Hamle miktarlarına göre çözüm kombinasyonları şu şekildedir;
 
 ### **Kombinasyon 1**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/gD4LKVzK4XrDUxdFmxf3qmhw8v7VpyQNsLWw9doQ.png)
+<figure><img src="../.gitbook/assets/gD4LKVzK4XrDUxdFmxf3qmhw8v7VpyQNsLWw9doQ.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap1.gif" alt=""><figcaption></figcaption></figure>
 
