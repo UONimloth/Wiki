@@ -1313,7 +1313,7 @@ Hamle miktarlarına göre çözüm kombinasyonları şu şekildedir;
 
 ### **Kombinasyon 1**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/gD4LKVzK4XrDUxdFmxf3qmhw8v7VpyQNsLWw9doQ.png)
+<figure><img src="../.gitbook/assets/gD4LKVzK4XrDUxdFmxf3qmhw8v7VpyQNsLWw9doQ.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/removetrap1.gif" alt=""><figcaption></figcaption></figure>
 
@@ -1849,6 +1849,8 @@ Sulama işlemi için <mark style="color:red;">**Farmer Vendor**</mark>'larda sat
 
 Eşya su ile doldurulduğunda toplam <mark style="color:red;">**50 kullanım**</mark> hakkı kazanır.
 
+<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9 (1).png" alt=""><figcaption></figcaption></figure>
+
 Ekilen tohumlar toplamda <mark style="color:red;">**5 defa**</mark> sulanabilir.
 
 Her sulama işlemi:
@@ -1860,11 +1862,7 @@ Bu sayede düzenli olarak suladığınız bitkiler daha kısa sürede olgunlaş�
 
 > **Not:** Ağacın büyüme aşamasında yapılan sulamalar yalnızca büyüme süresini etkiler, ağacın sağlığını artırmaz. Ağaç tamamen büyüdükten sonra ise tekrar <mark style="color:red;">**5 defa**</mark> sulanabilir.
 
-<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9 (1).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/xTGzHwAHpE0UNRQsNRknlbQXR51uV3YuLa8fcQxv (1).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/TcZKww2hvgHbt5THmuFW7xFmraDWbhfWXzxhXe6K.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Gi848blDP4fdr13XqMRJrEhNG4GZnTmrmtJ2QwNg.gif" alt=""><figcaption></figcaption></figure>
 
 Sulama işlemlerini daha verimli hale getirmek isteyen oyuncular, [<mark style="color:red;">**Watering Can**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/watering-can) kullanabilirler. Bu özel eşya, sulama işlemi sırasında yalnızca hedefteki bitkiyi değil, oyuncunun <mark style="color:red;">**2 kare**</mark> çevresindeki diğer bitki ve ağaçları da otomatik olarak sular.
 
@@ -1878,11 +1876,13 @@ Bitkiler ve ağaçlar, farklı büyüme aşamalarına sahiptir:
 
 2\. Sulama işlemi sonrasında bitki çiçek verir. Bu aşamada ektiğiniz bitkinin görüntüsü değişecektir
 
-<figure><img src="../.gitbook/assets/F3BTiapAfHCR2XfsMb89PVxsrA4Y3NX71PhaNU0w.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/EvhD9ONatvxYmfUNoj2eRKQz7FsL4wtgO07CcjlW.gif" alt=""><figcaption></figcaption></figure>
 
 Olgunlaştığında ise son görünümüne kavuşur ve mamülleri belirgin hale gelir
 
 <figure><img src="../.gitbook/assets/fTOyMIvYo0IN7w8RwHGtFDEcrK0v1Kk9JBbcVklv.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/rXaQzaRhOYbNPtLTyHzJ3GIHvaZDUhN7EdRsFLyT.gif" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Ağaçlar**</mark> ise iki aşamalı bir büyüme sürecine sahiptir:
 
@@ -1912,15 +1912,19 @@ Gübreleme işlemi büyüme süresini etkilemez, ancak bitki ve ağacın sağlı
 
 Ağaçlar için büyüme aşamasında gübreleme yapılması önerilmez, çünkü bu dönemde ağaç henüz ürün oluşturma evresine geçmemiştir.
 
-<figure><img src="../.gitbook/assets/Vj967Ae7HLU24i1IlCk3DDrxkcNMUO7WNJ8Aikrd.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/0k9j97pUBtLCFN3nzYoP2m8VlgC0gRYhTecNEaoP.gif" alt=""><figcaption></figcaption></figure>
 
 ## Hastalık
 
 Yetiştirdiğiniz bitkiler, büyüme süreci boyunca belirli bir şansla <mark style="color:red;">**hastalanabilir**</mark>**.**
 
+<figure><img src="../.gitbook/assets/jAY96z0VwowZFXC7pCcswxzEJYYPX6pPpm6V2PPl.gif" alt=""><figcaption></figcaption></figure>
+
 Hastalığa yakalanan bitkiler yine olgunlaşır ancak verdikleri mamül miktarı yaklaşık <mark style="color:red;">**%25 daha düşük**</mark> olur.
 
 Bitkilerin hastalanmasını önlemek için [<mark style="color:red;">Vaccine Potion</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/iksirler/vaccine-potion) kullanabilirsiniz.
+
+<figure><img src="../.gitbook/assets/B4s1wXtxLoUeru5DYkF0d7GtSubbEw2x7GPk8Vvc.gif" alt=""><figcaption></figcaption></figure>
 
 Vaccine Potion'u Alchemy yeteneğiniz ile üretebilirsiniz. Üretimi için 6 Deadwood ve 2 Daemon Bone gereklidir.
 
@@ -1932,7 +1936,9 @@ Bir bitkinin hastalıklı olup olmadığını farklı yollarla takip edebilirsin
 
 • <mark style="color:red;">**Farmer’s Handbook**</mark> üzerinden ilgili bitkinin sağlık bilgisi detaylı olarak görülebilir.
 
-<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/xIg2tlcU2NWQNS8giTbzvBq7P0PThOd83G5iI66E.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/vOnKSqyiGuG1CiRCK9hlTQDcCWx2vIFPhwO1H6Tu.png" alt=""><figcaption></figcaption></figure>
 
 Bu nedenle özellikle nadir bitkilerde veya geniş çaplı üretimlerde hastalık riskine karşı önlem almak büyük önem taşır.
 
@@ -2246,7 +2252,7 @@ Her tick’te 3 mana yenilenir
 
 ### **98+ (Grandmaster ve üzeri)**
 
-Her tick’te 5 – 6 mana yenilenir
+Her tick’te 5 - 6 mana yenilenir
 
 
 --- Dosya: ./yetenekler/macing.md ---
@@ -2753,7 +2759,7 @@ Magery seviyeniz arttıkça büyüleri daha başarılı şekilde kullanabilir ve
 
 Magery, büyü kitabında bulunan tüm büyülerin kullanılmasını sağlayan temel yetenektir.
 
-Ayrıca, büyücülere özel bazı **Robe**'ları giyebilmek için de belirli bir Magery seviyesine sahip olmanız gerekmektedir.
+Ayrıca, büyücülere özel bazı <mark style="color:red;">**Robe**</mark>'ları giyebilmek için de belirli bir Magery seviyesine sahip olmanız gerekmektedir.
 
 ### Yetenek Gelişimi
 
