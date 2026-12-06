@@ -6,7 +6,10 @@ Earrings of Warding, yaratıkların kullandığı düşük seviye zararlı büy�
 
 Tüm oyuncular tarafından kullanılabilen bu eşya, takılı olduğu sürece <mark style="color:red;">**NPC’lerden gelen birinci seviye zararlı büyüleri engeller**</mark>:
 
-<mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Clumsy**</mark>\ <mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Feeblemind**</mark>\ <mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Magic Arrow**</mark>\ <mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Weaken**</mark>
+• <mark style="color:red;">**Clumsy**</mark>\
+• <mark style="color:red;">**Feeblemind**</mark>\
+• <mark style="color:red;">**Magic Arrow**</mark>\
+• <mark style="color:red;">**Weaken**</mark>
 
 Bu koruma, oyuncuların kullandığı büyülerde veya daha yüksek seviyeli büyülerde geçerli değildir.
 
@@ -16,7 +19,7 @@ Earrings of Warding, büyüleri engelledikçe zamanla eskir. <mark style="color:
 
 Earrings of Warding, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
-• 5 Bloodrock Ingot
+• 5 Blackrock Ingot
 
 • 5 Shadow Ingot
 

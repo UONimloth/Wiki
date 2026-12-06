@@ -59,7 +59,7 @@ Sulama işlemi için <mark style="color:red;">**Farmer Vendor**</mark>'larda sat
 
 Eşya su ile doldurulduğunda toplam <mark style="color:red;">**50 kullanım**</mark> hakkı kazanır.
 
-<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9.png" alt=""><figcaption></figcaption></figure>
 
 Ekilen tohumlar toplamda <mark style="color:red;">**5 defa**</mark> sulanabilir.
 
@@ -254,4 +254,4 @@ Farmers Handbook, Provisoner Vendor tarafından 50.000 altın karşılığında 
 
 Ancak bu özel eşya yalnızca [<mark style="color:red;">Premium üyeler</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi) tarafından kullanılabilir.
 
-<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU.png" alt=""><figcaption></figcaption></figure>

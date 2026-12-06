@@ -1,6 +1,6 @@
 # Night Eye
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pL63lvMn35aZqcwtPRCQx7BicQGo3HheykOSu0Bv.png)
+<figure><img src="../../.gitbook/assets/pL63lvMn35aZqcwtPRCQx7BicQGo3HheykOSu0Bv.png" alt=""><figcaption></figcaption></figure>
 
 Night Eye, karanlık ortamlarda görüşünüzü artırmak için tasarlanmış özel bir takıdır.
 
@@ -24,7 +24,7 @@ Night Eye, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir
 
 • 10 [<mark style="color:red;">**Virtue Stone**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/virtue-stone)
 
-• 98.0 Tinkering
+• 99.0 Tinkering
 
 • 25 Craft Mastery XP
 

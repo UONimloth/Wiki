@@ -1,6 +1,6 @@
 # Bracelet of Endurance
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WfmAQuLUurimndzn12uP8Qz4dJZPDTPahRHUMxWv.png)
+<figure><img src="../../.gitbook/assets/WfmAQuLUurimndzn12uP8Qz4dJZPDTPahRHUMxWv.png" alt=""><figcaption></figcaption></figure>
 
 Bracelet of Endurance, stamina yenilenmesini destekleyen özel bir takıdır.
 

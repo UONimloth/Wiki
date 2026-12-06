@@ -1,6 +1,6 @@
 # Gemstonelar
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SaRj9qQf38CoRu0OiegN2jldtUORBJ5blIhLMdkT.png)
+<figure><img src="../.gitbook/assets/SaRj9qQf38CoRu0OiegN2jldtUORBJ5blIhLMdkT.png" alt=""><figcaption></figcaption></figure>
 
 Gemstone’lar, Nimloth dünyasında çeşitli özel üretimlerde kullanılan değerli taşlardır.
 

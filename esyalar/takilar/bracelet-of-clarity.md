@@ -1,6 +1,6 @@
 # Bracelet of Clarity
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/s70D1dZTGX7l6YN3YbzaorEz4hqMPJ0b16ECqAb2.png)
+<figure><img src="../../.gitbook/assets/s70D1dZTGX7l6YN3YbzaorEz4hqMPJ0b16ECqAb2.png" alt=""><figcaption></figcaption></figure>
 
 Bracelet of Clarity, mana yenilenmesini destekleyen özel bir takıdır.
 

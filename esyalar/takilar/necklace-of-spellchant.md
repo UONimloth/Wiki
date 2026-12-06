@@ -1,12 +1,12 @@
 # Necklace of Spellchant
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WlxI9YSX4Rwi9GcoLupDOYww1fEHo803uv6xEWa3.png)
+<figure><img src="../../.gitbook/assets/WlxI9YSX4Rwi9GcoLupDOYww1fEHo803uv6xEWa3.png" alt=""><figcaption></figcaption></figure>
 
 Necklace of Spellchant, büyü kullanımınıza daha mistik bir görünüm kazandıran özel bir takıdır.
 
 Bu eşya yalnızca <mark style="color:red;">**Pure Mage**</mark> karakterler tarafından kullanılabilir. Takılı olduğu sürece karakteriniz büyü sözlerini standart şekilde telaffuz etmek yerine <mark style="color:red;">**Runik alfabe**</mark> ile söyler.
 
-Bu özellik tamamen görsel ve atmosferik bir deneyim sunmak amacıyla tasarlanmıştır. Büyülerin gücü, süresi veya oyun dengesi üzerinde herhangi bir etkisi bulunmaz.
+Bu özellik tamamen görsel ve atmosferik bir deneyim sunmak amacıyla tasarlanmıştır. Büyülerin gücü ve süresi üzerinde herhangi bir etkisi bulunmaz. Takıldığında kullanan oyuncuya <mark style="color:red;">**5 armor**</mark> verir.
 
 Necklace of Spellchant, kullanım sürecinde zamanla eskir. Kullanım sonrasında <mark style="color:red;">**dayanıklılığı azalır ve kırılarak yok olur**</mark>. Bu nedenle düzenli kullanımda yeniden üretilmesi gerekebilir.
 
