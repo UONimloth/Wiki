@@ -6,7 +6,7 @@ Bu eşya sayesinde, elinizde biriken fazla [<mark style="color:red;">**Blueprint
 
 Sistemin amacı, değer kazandırmakta zorlanan düşük seviye blueprintlerin anlamlı bir şekilde değerlendirilmesini sağlamaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3OPdA3rhnJ008q5QZWdfJZPoTUYIk2WHpmPUKXGQ.png)
+<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Çalışır?
 
@@ -14,13 +14,13 @@ Yeni bir blueprint üretmek için 6 adet blueprint eklemeniz gerekmektedir.
 
 Blueprint eklemek için <mark style="color:red;">**"+"**</mark> butonuna tıklayarak Blueprintleri tek tek ekleyebilir veya <mark style="color:red;">**"Çantadan Al"**</mark> butonuna basarak çantanızda bulunan tüm Blueprintleri otomatik olarak ekleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4.png)
+<figure><img src="../../.gitbook/assets/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4 (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa.png)
+<figure><img src="../../.gitbook/assets/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou.png)
+<figure><img src="../../.gitbook/assets/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd.png)
+<figure><img src="../../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Blueprint Çıkartma
 
@@ -117,3 +117,5 @@ Bu işlem Blueprintlerin geri dönüşümünü sağlar ve oyuncuların farklı �
 • Round Arcane Table
 
 • Small Arcane Table
+
+• Arcane Table
