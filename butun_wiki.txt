@@ -1843,7 +1843,7 @@ Sulama işlemi için <mark style="color:red;">**Farmer Vendor**</mark>'larda sat
 
 Eşya su ile doldurulduğunda toplam <mark style="color:red;">**50 kullanım**</mark> hakkı kazanır.
 
-<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9.png" alt=""><figcaption></figcaption></figure>
 
 Ekilen tohumlar toplamda <mark style="color:red;">**5 defa**</mark> sulanabilir.
 
@@ -2038,7 +2038,7 @@ Farmers Handbook, Provisoner Vendor tarafından 50.000 altın karşılığında 
 
 Ancak bu özel eşya yalnızca [<mark style="color:red;">Premium üyeler</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi) tarafından kullanılabilir.
 
-<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DPXY9VqtLbFxypBqN8YfNUXXDllT0OjJAE7XZvkU.png" alt=""><figcaption></figcaption></figure>
 
 
 --- Dosya: ./yetenekler/inscription.md ---
@@ -19609,7 +19609,7 @@ Büyücülerin kimliğini ve güç dengesini yansıtan Wizard Robe, hem ışığ
 
 # Night Eye
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pL63lvMn35aZqcwtPRCQx7BicQGo3HheykOSu0Bv.png)
+<figure><img src="../../.gitbook/assets/pL63lvMn35aZqcwtPRCQx7BicQGo3HheykOSu0Bv.png" alt=""><figcaption></figcaption></figure>
 
 Night Eye, karanlık ortamlarda görüşünüzü artırmak için tasarlanmış özel bir takıdır.
 
@@ -19633,7 +19633,7 @@ Night Eye, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir
 
 • 10 [<mark style="color:red;">**Virtue Stone**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/virtue-stone)
 
-• 98.0 Tinkering
+• 99.0 Tinkering
 
 • 25 Craft Mastery XP
 
@@ -19654,7 +19654,10 @@ Earrings of Warding, yaratıkların kullandığı düşük seviye zararlı büy�
 
 Tüm oyuncular tarafından kullanılabilen bu eşya, takılı olduğu sürece <mark style="color:red;">**NPC’lerden gelen birinci seviye zararlı büyüleri engeller**</mark>:
 
-<mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Clumsy**</mark>\ <mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Feeblemind**</mark>\ <mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Magic Arrow**</mark>\ <mark style="color:red;">•</mark> <mark style="color:red;"></mark><mark style="color:red;">**Weaken**</mark>
+• <mark style="color:red;">**Clumsy**</mark>\
+• <mark style="color:red;">**Feeblemind**</mark>\
+• <mark style="color:red;">**Magic Arrow**</mark>\
+• <mark style="color:red;">**Weaken**</mark>
 
 Bu koruma, oyuncuların kullandığı büyülerde veya daha yüksek seviyeli büyülerde geçerli değildir.
 
@@ -19664,7 +19667,7 @@ Earrings of Warding, büyüleri engelledikçe zamanla eskir. <mark style="color:
 
 Earrings of Warding, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
-• 5 Bloodrock Ingot
+• 5 Blackrock Ingot
 
 • 5 Shadow Ingot
 
@@ -19687,7 +19690,7 @@ Earrings of Warding üretimi için gereken Blueprint'i Tinker vendorlardan alabi
 
 # Bracelet of Endurance
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WfmAQuLUurimndzn12uP8Qz4dJZPDTPahRHUMxWv.png)
+<figure><img src="../../.gitbook/assets/WfmAQuLUurimndzn12uP8Qz4dJZPDTPahRHUMxWv.png" alt=""><figcaption></figcaption></figure>
 
 Bracelet of Endurance, stamina yenilenmesini destekleyen özel bir takıdır.
 
@@ -19767,7 +19770,7 @@ Bracelet of Vitality üretimi için gereken Blueprint'i Tinker vendorlardan alab
 
 # Bracelet of Clarity
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/s70D1dZTGX7l6YN3YbzaorEz4hqMPJ0b16ECqAb2.png)
+<figure><img src="../../.gitbook/assets/s70D1dZTGX7l6YN3YbzaorEz4hqMPJ0b16ECqAb2.png" alt=""><figcaption></figcaption></figure>
 
 Bracelet of Clarity, mana yenilenmesini destekleyen özel bir takıdır.
 
@@ -19804,13 +19807,13 @@ Bracelet of Clarity üretimi için gereken Blueprint'i Tinker vendorlardan alabi
 
 # Necklace of Spellchant
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WlxI9YSX4Rwi9GcoLupDOYww1fEHo803uv6xEWa3.png)
+<figure><img src="../../.gitbook/assets/WlxI9YSX4Rwi9GcoLupDOYww1fEHo803uv6xEWa3.png" alt=""><figcaption></figcaption></figure>
 
 Necklace of Spellchant, büyü kullanımınıza daha mistik bir görünüm kazandıran özel bir takıdır.
 
 Bu eşya yalnızca <mark style="color:red;">**Pure Mage**</mark> karakterler tarafından kullanılabilir. Takılı olduğu sürece karakteriniz büyü sözlerini standart şekilde telaffuz etmek yerine <mark style="color:red;">**Runik alfabe**</mark> ile söyler.
 
-Bu özellik tamamen görsel ve atmosferik bir deneyim sunmak amacıyla tasarlanmıştır. Büyülerin gücü, süresi veya oyun dengesi üzerinde herhangi bir etkisi bulunmaz.
+Bu özellik tamamen görsel ve atmosferik bir deneyim sunmak amacıyla tasarlanmıştır. Büyülerin gücü ve süresi üzerinde herhangi bir etkisi bulunmaz. Takıldığında kullanan oyuncuya <mark style="color:red;">**5 armor**</mark> verir.
 
 Necklace of Spellchant, kullanım sürecinde zamanla eskir. Kullanım sonrasında <mark style="color:red;">**dayanıklılığı azalır ve kırılarak yok olur**</mark>. Bu nedenle düzenli kullanımda yeniden üretilmesi gerekebilir.
 
@@ -21470,7 +21473,7 @@ Yew Bow <mark style="color:red;">**Newbified değildir**</mark> ve kullanım sı
 
 # Gemstonelar
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SaRj9qQf38CoRu0OiegN2jldtUORBJ5blIhLMdkT.png)
+<figure><img src="../.gitbook/assets/SaRj9qQf38CoRu0OiegN2jldtUORBJ5blIhLMdkT.png" alt=""><figcaption></figcaption></figure>
 
 Gemstone’lar, Nimloth dünyasında çeşitli özel üretimlerde kullanılan değerli taşlardır.
 
