@@ -1,12 +1,12 @@
 # Discordance
 
-Discordance, oyuncuların yaratıkların stat ve skill değerlerini düşürmesini sağlayan güçlü bir destek yeteneğidir.&#x20;
+Discordance, oyuncuların yaratıkların stat ve skill değerlerini düşürmesini sağlayan güçlü bir destek yeteneğidir.
 
 Bu yetenek, özellikle grup savaşlarında veya güçlü yaratıklara karşı taktiksel avantaj sağlamak amacıyla kullanılır.
 
 ## Yetenek Mekaniği
 
-Discordance, oyuncunun yetenek seviyesi ile orantılı olarak hedef yaratığın tüm <mark style="color:red;">**Strength**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**Dexterity**</mark><mark style="color:red;">,</mark> <mark style="color:red;"></mark><mark style="color:red;">**Intelligence**</mark> ve <mark style="color:red;">**Skill**</mark> değerlerini azaltır.
+Discordance, oyuncunun yetenek seviyesi ile orantılı olarak hedef yaratığın tüm <mark style="color:red;">**Strength**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Dexterity**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Intelligence**</mark> ve <mark style="color:red;">**Skill**</mark> değerlerini azaltır.
 
 Yetenek seviyesi arttıkça etkisi de güçlenir:
 
@@ -25,7 +25,7 @@ Yetenek seviyesi arttıkça etkisi de güçlenir:
 
 ## Hunter Mastery Etkileşimi
 
-[<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) <mark style="color:red;">**Seviye 14**</mark>'e ulaştığınızda ve Discordance yeteneğini <mark style="color:red;">**Yew Lute**</mark> kullanarak uyguladığınızda ek avantajlar elde edersiniz.
+[<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) <mark style="color:red;">**Seviye 15**</mark>'e ulaştığınızda ve Discordance yeteneğini <mark style="color:red;">**Yew Lute**</mark> kullanarak uyguladığınızda ek avantajlar elde edersiniz.
 
 * Kullanım mesafesi <mark style="color:red;">**4 kareden 5 kareye**</mark> çıkar.
 * Başarılı olma şansınız artar.
@@ -38,7 +38,7 @@ Armor değerinin sıfırlanması, yaratığın her aldığı fiziksel saldırıd
 
 Discordance, yaratıklar üzerinde başarılı şekilde kullanıldığında gelişir.
 
-Yetenek kazanım oranı <mark style="color:red;">(</mark><mark style="color:red;">**Skill Gain Rate**</mark><mark style="color:red;">)</mark> <mark style="color:red;"></mark><mark style="color:red;">**%100**</mark>'dür.
+Yetenek kazanım oranı <mark style="color:red;">(</mark><mark style="color:red;">**Skill Gain Rate**</mark><mark style="color:red;">)</mark> <mark style="color:red;">**%100**</mark>'dür.
 
 <figure><img src="../.gitbook/assets/discordance.gif" alt=""><figcaption></figcaption></figure>
 

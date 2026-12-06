@@ -78,7 +78,7 @@ Ancak dikkat edin: Eğer taranan gemi <mark style="color:red;">**Cloak bonusunu 
 
 Sailorman’s Spyglass, Blacksmith yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
-• 1 [<mark style="color:red;">**Glass**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/glass)
+• 1 [<mark style="color:red;">**Sand**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/sand)
 
 • 40 Shadow Ingot
 

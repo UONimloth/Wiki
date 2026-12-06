@@ -34,4 +34,4 @@ Ağ kullanabilmek için <mark style="color:red;">**Fishing**</mark> yeteneğiniz
 
 ## Yetenek Gelişimi
 
-Fishing, orta zorlukta gelişen bir gathering yeteneğidir. Balık tuttukça yetenek deneyimi kazanabilir ve Fishing seviyenizi artırabilirsiniz.
+Fishing, kolay zorlukta gelişen bir gathering yeteneğidir. Balık tuttukça yetenek deneyimi kazanabilir ve Fishing seviyenizi artırabilirsiniz.

@@ -20,7 +20,7 @@ Başarılı bir Parry gerçekleştiğinde karakterinizin üzerinde _<mark style=
 
 Parrying sistemi yaratıklara karşı farklı bir şekilde çalışmaktadır.
 
-Elinizde bir <mark style="color:red;">**kalkan**</mark> bulunduğu ve <mark style="color:red;">**Parrying**</mark> yeteneğiniz <mark style="color:red;">**60.0**</mark> veya üzerinde olduğu sürece, yaratıklardan gelen <mark style="color:red;">**her fiziksel saldırıda**</mark> ek hasar azaltımı uygulanır.
+Elinizde bir <mark style="color:red;">**kalkan**</mark> bulunduğu ve <mark style="color:red;">**Parrying**</mark> yeteneğiniz <mark style="color:red;">**99.0**</mark> veya üzerinde olduğu sürece, yaratıklardan gelen <mark style="color:red;">**her fiziksel saldırıda**</mark> ek hasar azaltımı uygulanır.
 
 Bu hasar azaltımı, karakterinizin <mark style="color:red;">**Armor**</mark> değeri ile doğru orantılıdır. Daha yüksek Armor'a sahip karakterler, Parrying sayesinde çok daha fazla hasar engelleyebilir.
 
@@ -33,6 +33,3 @@ Bu sayede özellikle yüksek Armor değerine sahip karakterler, güçlü yaratı
 ## Yetenek Gelişimi
 
 Parrying, gelişimi kolay olan savaş yeteneklerinden biridir. Elinizde kalkan bulunduğu sürece savaşarak yetenek deneyimi kazanabilir ve Parrying seviyenizi artırabilirsiniz.
-
-
-

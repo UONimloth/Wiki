@@ -8,7 +8,7 @@ Nimloth'taki <mark style="color:red;">**Dungeon Chest**</mark> ve <mark style="c
 
 Bir sandığa tıkladığınızda üzerinde tuzak bulunup bulunmadığını görebilir, ardından <mark style="color:red;">**Remove Trap**</mark> yeteneğini kullanarak tuzağı etkisiz hale getirmeyi deneyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/U6HoGpC6C5rA36VtFezERim4HjZTZunfDrX0CdIQ.png)
+Dungeon ve Treasure Chest üzerinde bulunan tuzakları çözmek için <mark style="color:red;">**90.0 Remove Trap**</mark> yeteneği gerekmektedir.
 
 ## Tuzak Çözme Mekaniği
 
