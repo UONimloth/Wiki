@@ -4,7 +4,7 @@ Weapon Combiner, oyuncuların ellerindeki fazla magical silahları kullanarak be
 
 Çalışma mantığı genel olarak Blueprint Combiner ile benzerlik gösterir, ancak bu sistem tamamen silah seviyeleri ve olasılık mekanikleri üzerine kuruludur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/8c9PuSgQUAEgeedn6bjmvohYqxv8wCYhI3szDdjE.png)
+<figure><img src="../../.gitbook/assets/8c9PuSgQUAEgeedn6bjmvohYqxv8wCYhI3szDdjE.png" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Çalışır?
 
@@ -16,13 +16,13 @@ Eklenen her silah, kendi kalite seviyesine göre +15 silah üretim şansını ar
 
 Her silahın üretim şansı dialog üzerinden oyuncular tarafından görülebilir; böylece eklenen silahların toplam başarı oranı anlık olarak takip edilebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WIbwTmxxGS0k6czWSEHBuwOgCsp5h5byKoEenfd2.png)
+<figure><img src="../../.gitbook/assets/WIbwTmxxGS0k6czWSEHBuwOgCsp5h5byKoEenfd2.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EOZt5FvfRnPiZDnWPtS7W7K0U4IdpVvFz3HkQVuq.png)
+<figure><img src="../../.gitbook/assets/EOZt5FvfRnPiZDnWPtS7W7K0U4IdpVvFz3HkQVuq.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/twhV8vJnhOIMYMOpx92KXqXbKxwmQwTdebfLrDWV.png)
+<figure><img src="../../.gitbook/assets/twhV8vJnhOIMYMOpx92KXqXbKxwmQwTdebfLrDWV.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/XvKfNbub8STknqxLstMeXUsyWPUmHU6pwqOdu5Xi.png)
+<figure><img src="../../.gitbook/assets/XvKfNbub8STknqxLstMeXUsyWPUmHU6pwqOdu5Xi.png" alt=""><figcaption></figcaption></figure>
 
 ## Silah Çıkartma
 
@@ -74,6 +74,6 @@ Silahlar şu şekildedir:
 
 • Club
 
-• Maul
+• Hammer Pick
 
 • Mace
