@@ -28,7 +28,7 @@ Bu sayede hem üretim zinciriniz güçlenir, hem de tarım odaklı karakterler i
 
 ## Üretim
 
-Gold Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
+Gold Sickle , Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
 • 20 Iron Ingot
 
@@ -38,7 +38,7 @@ Gold Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmekte
 
 • 100 Tinkering
 
-• 10 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 

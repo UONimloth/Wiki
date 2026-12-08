@@ -26,7 +26,7 @@ Bu sayede hem üretim zinciriniz güçlenir, hem de tarım odaklı karakterler i
 
 ## Üretim
 
-Silver Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
+Silver Sickle, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
 • 20 Iron Ingot
 
@@ -34,16 +34,16 @@ Silver Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmek
 
 • 20 Silver Ingot
 
-• 95 Tinkering
+• 80 Tinkering
 
-• 6 Craft Mastery XP
+• 15 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
 ## Blueprint Elde Etme
 
-Silver Hatchet üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
+Silver Sickle üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
 
 ## Kullanım & Gereksinimler
 
-Silver Pickaxe kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.
+Silver Sickle kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.

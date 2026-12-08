@@ -54,8 +54,8 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https:
 
 ## Blueprint Elde Etme
 
-Light Cannon üretimi için gereken Blueprint'i Blacksmith vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
+Heavy Cannon üretimi için gereken Blueprint'i Blacksmith vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
 
 ## Kullanım & Gereksinimler
 
-Light Cannon kullanımı için herhangi bir yetenek gereksinimi <mark style="color:red;">**bulunmamaktadır**</mark>.
+Heavy Cannon kullanımı için herhangi bir yetenek gereksinimi <mark style="color:red;">**bulunmamaktadır**</mark>.

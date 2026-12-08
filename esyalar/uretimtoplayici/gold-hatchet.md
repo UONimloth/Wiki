@@ -30,7 +30,7 @@ Gold Hatchet, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmekte
 
 • 100 Tinkering
 
-• 10 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 

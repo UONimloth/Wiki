@@ -11,18 +11,18 @@
 | Bow                        | 8,12      | 36  | 2,10  | Çift El  | Perfect Shot |
 | Crossbow                   | 10,14     | 30  | 2,10  | Çift El  | Dismount     |
 | Heavy Crossbow             | 12,16     | 26  | 2,8   | Çift El  | Dismount     |
-| Elven Bow                  | 14,18     | 50  | 2,12  | Çift El  | Perfect Shot |
+| Elven Bow                  | 14,18     | 50  | 2,14  | Çift El  | Perfect Shot |
 | Exceptional Bow            | 10,14     | 36  | 2,10  | Çift El  | Perfect Shot |
-| Exceptional Crossbow       | 12,16     | 30  | 2,1   | Çift El  | Dismount     |
+| Exceptional Crossbow       | 12,16     | 30  | 2,8   | Çift El  | Dismount     |
 | Exceptional Heavy Crossbow | 14,18     | 26  | 2,8   | Çift El  | Dismount     |
-| Superior Bow               | 9,13      | 36  | 2,10  | Çift El  | Perfect Shot |
+| Superior Bow               | 9,13      | 30  | 2,10  | Çift El  | Perfect Shot |
 | Superior Crossbow          | 11,15     | 30  | 2,10  | Çift El  | Dismount     |
 | Superior Heavy Crossbow    | 13,17     | 26  | 2,8   | Çift El  | Dismount     |
 | Yew Bow                    | 16,20     | 50  | 2,15  | Çift El  | Perfect Shot |
 
 ## Fencing
 
-<table data-search="true"><thead><tr><th>Silah Adı</th><th>Baz Hasar</th><th>Hız</th><th>Range</th><th>Kullanım</th><th>Bonuslar</th></tr></thead><tbody><tr><td>Kryss</td><td>8,12</td><td>44</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr><tr><td>PitchFork</td><td>12,16</td><td>28</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>Short Spear</td><td>11,15</td><td>30</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>Spear</td><td>13,17</td><td>26</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>War Fork</td><td>11,15</td><td>32</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr></tbody></table>
+<table data-search="true"><thead><tr><th>Silah Adı</th><th>Baz Hasar</th><th>Hız</th><th>Range</th><th>Kullanım</th><th>Bonuslar</th></tr></thead><tbody><tr><td>Kryss</td><td>8,12</td><td>44</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr><tr><td>PitchFork</td><td>12,16</td><td>28</td><td>Çift Kare</td><td>Çift El</td><td>Dismount</td></tr><tr><td>Short Spear</td><td>11,15</td><td>30</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>Spear</td><td>13,17</td><td>26</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>War Fork</td><td>11,15</td><td>32</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr></tbody></table>
 
 ## Mace Fighting
 
@@ -53,7 +53,7 @@
 | Large Battle Axe  | 14,18     | 25  | Tek Kare  | Çift El  | -        |
 | Longsword         | 11,15     | 32  | Tek Kare  | Tek El   | Bleed    |
 | Scimitar          | 10,14     | 36  | Tek Kare  | Tek El   | Bleed    |
-| Two Handed Axe    | 15,19     | 26  | Tek Kare  | Çift El  | -        |
+| Two Handed Axe    | 15,19     | 25  | Tek Kare  | Çift El  | -        |
 | Viking Sword      | 12,16     | 30  | Tek Kare  | Tek El   | Bleed    |
 
 ## Yew Bow

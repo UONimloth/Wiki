@@ -22,9 +22,9 @@ Faster Casting Robe, giyen oyuncuya 7 armor sağlamaktadır.
 
 Wizard Robe, Tailoring yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
-• <mark style="color:red;">**2**</mark>  [<mark style="color:red;">**Magic Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
+• <mark style="color:red;">**2**</mark> [<mark style="color:red;">**Magic Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
 
-• <mark style="color:red;">**4**</mark> [<mark style="color:red;">**Magic Cloth**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
+• <mark style="color:red;">**4**</mark> [<mark style="color:red;">**Magic Cloth**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-cloth)
 
 • 40 Cloth
 
@@ -64,8 +64,6 @@ Saldırı büyülerine ait scroll'lar kırmızı, defans büyülerine ait scroll
 <figure><img src="../../.gitbook/assets/image (258).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/faster.gif" alt=""><figcaption></figcaption></figure>
-
-
 
 Aynı büyü Robe’a tekrar eklenemez, ancak farklı büyülerle toplamda en fazla 3 büyü ekleyebilirsiniz.
 

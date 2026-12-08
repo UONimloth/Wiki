@@ -28,7 +28,7 @@ Silver Hatchet, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmek
 
 • 95 Tinkering
 
-• 6 Craft Mastery XP
+• 15 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
@@ -38,4 +38,4 @@ Silver Hatchet üretimi için gereken Blueprint'i Tinker vendorlardan alabilece�
 
 ## Kullanım & Gereksinimler
 
-Silver Pickaxe kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.
+Silver Hatchet kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.

@@ -18,7 +18,7 @@ Gatherer's Apron, Tailoring yeteneğine sahip oyuncular tarafından üretilebilm
 
 • 20 Dragon Hides
 
-• 2 Magic Cloth
+• 1 Magic Cloth
 
 • 98.0 Tailoring
 
