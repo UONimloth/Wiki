@@ -19376,9 +19376,9 @@ Faster Casting Robe, giyen oyuncuya 7 armor sağlamaktadır.
 
 Wizard Robe, Tailoring yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
-• <mark style="color:red;">**2**</mark>  [<mark style="color:red;">**Magic Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
+• <mark style="color:red;">**2**</mark> [<mark style="color:red;">**Magic Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
 
-• <mark style="color:red;">**4**</mark> [<mark style="color:red;">**Magic Cloth**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
+• <mark style="color:red;">**4**</mark> [<mark style="color:red;">**Magic Cloth**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-cloth)
 
 • 40 Cloth
 
@@ -19418,8 +19418,6 @@ Saldırı büyülerine ait scroll'lar kırmızı, defans büyülerine ait scroll
 <figure><img src="../../.gitbook/assets/image (258).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/faster.gif" alt=""><figcaption></figcaption></figure>
-
-
 
 Aynı büyü Robe’a tekrar eklenemez, ancak farklı büyülerle toplamda en fazla 3 büyü ekleyebilirsiniz.
 
@@ -19894,7 +19892,7 @@ Silver Hatchet, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmek
 
 • 95 Tinkering
 
-• 6 Craft Mastery XP
+• 15 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
@@ -19904,7 +19902,7 @@ Silver Hatchet üretimi için gereken Blueprint'i Tinker vendorlardan alabilece�
 
 ## Kullanım & Gereksinimler
 
-Silver Pickaxe kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.
+Silver Hatchet kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.
 
 
 --- Dosya: ./esyalar/uretimtoplayici/sand.md ---
@@ -19973,7 +19971,7 @@ Bu sayede hem üretim zinciriniz güçlenir, hem de tarım odaklı karakterler i
 
 ## Üretim
 
-Silver Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
+Silver Sickle, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
 • 20 Iron Ingot
 
@@ -19981,19 +19979,19 @@ Silver Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmek
 
 • 20 Silver Ingot
 
-• 95 Tinkering
+• 80 Tinkering
 
-• 6 Craft Mastery XP
+• 15 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
 ## Blueprint Elde Etme
 
-Silver Hatchet üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
+Silver Sickle üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
 
 ## Kullanım & Gereksinimler
 
-Silver Pickaxe kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.
+Silver Sickle kullanımı için herhangi bir Gather Mastery gereksinimi bulunmamaktadır.
 
 
 --- Dosya: ./esyalar/uretimtoplayici/woodstone.md ---
@@ -20054,7 +20052,7 @@ Gold Hatchet, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmekte
 
 • 100 Tinkering
 
-• 10 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
@@ -20258,7 +20256,7 @@ Silver Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmek
 
 • 95 Tinkering
 
-• 6 Craft Mastery XP
+• 15 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
@@ -20398,7 +20396,7 @@ Gatherer's Apron, Tailoring yeteneğine sahip oyuncular tarafından üretilebilm
 
 • 20 Dragon Hides
 
-• 2 Magic Cloth
+• 1 Magic Cloth
 
 • 98.0 Tailoring
 
@@ -20451,7 +20449,7 @@ Gold Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmekte
 
 • 100 Tinkering
 
-• 10 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
@@ -20496,7 +20494,7 @@ Bu sayede hem üretim zinciriniz güçlenir, hem de tarım odaklı karakterler i
 
 ## Üretim
 
-Gold Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
+Gold Sickle , Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
 • 20 Iron Ingot
 
@@ -20506,7 +20504,7 @@ Gold Pickaxe, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmekte
 
 • 100 Tinkering
 
-• 10 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
@@ -21382,18 +21380,18 @@ Silahlar şu şekildedir:
 | Bow                        | 8,12      | 36  | 2,10  | Çift El  | Perfect Shot |
 | Crossbow                   | 10,14     | 30  | 2,10  | Çift El  | Dismount     |
 | Heavy Crossbow             | 12,16     | 26  | 2,8   | Çift El  | Dismount     |
-| Elven Bow                  | 14,18     | 50  | 2,12  | Çift El  | Perfect Shot |
+| Elven Bow                  | 14,18     | 50  | 2,14  | Çift El  | Perfect Shot |
 | Exceptional Bow            | 10,14     | 36  | 2,10  | Çift El  | Perfect Shot |
-| Exceptional Crossbow       | 12,16     | 30  | 2,1   | Çift El  | Dismount     |
+| Exceptional Crossbow       | 12,16     | 30  | 2,8   | Çift El  | Dismount     |
 | Exceptional Heavy Crossbow | 14,18     | 26  | 2,8   | Çift El  | Dismount     |
-| Superior Bow               | 9,13      | 36  | 2,10  | Çift El  | Perfect Shot |
+| Superior Bow               | 9,13      | 30  | 2,10  | Çift El  | Perfect Shot |
 | Superior Crossbow          | 11,15     | 30  | 2,10  | Çift El  | Dismount     |
 | Superior Heavy Crossbow    | 13,17     | 26  | 2,8   | Çift El  | Dismount     |
 | Yew Bow                    | 16,20     | 50  | 2,15  | Çift El  | Perfect Shot |
 
 ## Fencing
 
-<table data-search="true"><thead><tr><th>Silah Adı</th><th>Baz Hasar</th><th>Hız</th><th>Range</th><th>Kullanım</th><th>Bonuslar</th></tr></thead><tbody><tr><td>Kryss</td><td>8,12</td><td>44</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr><tr><td>PitchFork</td><td>12,16</td><td>28</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>Short Spear</td><td>11,15</td><td>30</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>Spear</td><td>13,17</td><td>26</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>War Fork</td><td>11,15</td><td>32</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr></tbody></table>
+<table data-search="true"><thead><tr><th>Silah Adı</th><th>Baz Hasar</th><th>Hız</th><th>Range</th><th>Kullanım</th><th>Bonuslar</th></tr></thead><tbody><tr><td>Kryss</td><td>8,12</td><td>44</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr><tr><td>PitchFork</td><td>12,16</td><td>28</td><td>Çift Kare</td><td>Çift El</td><td>Dismount</td></tr><tr><td>Short Spear</td><td>11,15</td><td>30</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>Spear</td><td>13,17</td><td>26</td><td>Çift Kare</td><td>Çift El</td><td>Paradarbe</td></tr><tr><td>War Fork</td><td>11,15</td><td>32</td><td>Tek Kare</td><td>Tek El</td><td>Armor Ignore</td></tr></tbody></table>
 
 ## Mace Fighting
 
@@ -21424,7 +21422,7 @@ Silahlar şu şekildedir:
 | Large Battle Axe  | 14,18     | 25  | Tek Kare  | Çift El  | -        |
 | Longsword         | 11,15     | 32  | Tek Kare  | Tek El   | Bleed    |
 | Scimitar          | 10,14     | 36  | Tek Kare  | Tek El   | Bleed    |
-| Two Handed Axe    | 15,19     | 26  | Tek Kare  | Çift El  | -        |
+| Two Handed Axe    | 15,19     | 25  | Tek Kare  | Çift El  | -        |
 | Viking Sword      | 12,16     | 30  | Tek Kare  | Tek El   | Bleed    |
 
 ## Yew Bow
@@ -22618,11 +22616,11 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https:
 
 ## Blueprint Elde Etme
 
-Light Cannon üretimi için gereken Blueprint'i Blacksmith vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
+Normal Cannon üretimi için gereken Blueprint'i Blacksmith vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
 
 ## Kullanım & Gereksinimler
 
-Light Cannon kullanımı için herhangi bir yetenek gereksinimi <mark style="color:red;">**bulunmamaktadır**</mark>.
+Normal Cannon kullanımı için herhangi bir yetenek gereksinimi <mark style="color:red;">**bulunmamaktadır**</mark>.
 
 
 --- Dosya: ./esyalar/cannonlar/README.md ---
@@ -22754,8 +22752,8 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https:
 
 ## Blueprint Elde Etme
 
-Light Cannon üretimi için gereken Blueprint'i Blacksmith vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
+Heavy Cannon üretimi için gereken Blueprint'i Blacksmith vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) ile elde edebilirsiniz.
 
 ## Kullanım & Gereksinimler
 
-Light Cannon kullanımı için herhangi bir yetenek gereksinimi <mark style="color:red;">**bulunmamaktadır**</mark>.
+Heavy Cannon kullanımı için herhangi bir yetenek gereksinimi <mark style="color:red;">**bulunmamaktadır**</mark>.
