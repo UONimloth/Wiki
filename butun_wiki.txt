@@ -209,7 +209,7 @@
 
 # Horse
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ###
 
@@ -3709,7 +3709,7 @@ Günlük görevlerinizin yanı sıra mevcut sıralamayı da arayüzde bulunan <m
 
 Bu menü üzerinden toplam puanınızı ve güncel sıralamayı takip edebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Günlük Görev Yaratıkları
 
@@ -5680,7 +5680,7 @@ Bir eşya arıyorsanız istediğiniz özellikleri ve ödemek istediğiniz tutar�
 
 Sisteme bankalarda bulunan <mark style="color:red;">**Sipariş Panoları**</mark> üzerinden ulaşabilirsiniz. Panoda <mark style="color:red;">**Siparişler**</mark>, <mark style="color:red;">**Oluştur**</mark> ve <mark style="color:red;">**Siparişlerim**</mark> olmak üzere üç sekme bulunur.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Siparişler
 
@@ -8998,7 +8998,7 @@ Bir mini oyun veya turnuva başlayacağı zaman sunucu genelinde duyuru yapılı
 
 Katılmak için `.etkinlik` komutunu yazın ve açılan ekranda <mark style="color:red;">**Katıl**</mark> butonuna tıklayın. Bu ekranda etkinliğin adını, o ana kadarki katılımcı sayısını, kalan süreyi ve katılım ücretini görebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Mini oyunlara katılım ücreti <mark style="color:red;">**25.000 GP**</mark>, PvP Turnuvası’na katılım ücreti ise <mark style="color:red;">**250.000 GP**</mark>’dir. Katılım ücreti bankanızdan tahsil edilir.
 
@@ -10651,6 +10651,12 @@ Dispel büyüsünün Cast süresi 2.5 saniyeden 2 saniyeye, Freeze süresi ise 2
 * Superior eşya üretebilen karakterlerin Fishing net üretimi sırasında yaşadığı problem düzeltildi
 
 
+--- Dosya: ./guncelleme-notlari/aralik-2026.md ---
+
+# Aralık 2026
+
+
+
 --- Dosya: ./guncelleme-notlari/ekim/04.10.2026-guncellemeleri.md ---
 
 # 04.10.2026 Güncellemeleri
@@ -11259,6 +11265,82 @@ Kill Sayısı Ölüm Sayısı Verilen Hasar Alınan Hasar Heal Miktarı Canland�
 
 
 
+--- Dosya: ./guncelleme-notlari/kasim-2026/30.11.2026-guncellemeleri.md ---
+
+# 30.11.2026 Güncellemeleri
+
+* Disguise Kit kullanımında yaşanan bir problem düzeltildi
+* Günlük görevlerden verilen ödül kutuları artık Newbified olacak
+* Ev yenileme işlemi sırasında eğer bankada yeterli altın yoksa artık banka hesabını kontrol etmekte ve hesapta yeterli altın varsa işlemi hesaptan gerçekleştirmekte
+* Sipariş oluşturma sırasında eğer bankada yeterli altın yoksa artık banka hesabını kontrol etmekte ve hesapta yeterli altın varsa işlemi hesaptan gerçekleştirmekte
+* Sipariş sistemine Binekler sekmesi eklendi
+
+Binek sekmesi Atlar, Lamalar, Ostardlar ve Özel binekler olmak üzere 4 alt kategoriye ayrılmakta \
+Atlar, Shire ve Mustang Atlar kategorisinde \
+Llama, Pack Llama, Ore Llama, Night Llama ve Fire Llama Lamalar kategorisinde \
+Desert Ostard, Forest Ostard, Frenzied Ostard, Mid Ostard, Ice Ostard ve Ascendant Ostardlar Ostard kategorisinde \
+Silver Steed, Fire Steed, Kiirin, Wine Steed, Unicorn, Nightmare ve Duskmare Özel binekler kategorisinde yer almakta \
+Eğer bineğe ait farklı renkler varsa renk seçimi kısmından renkleri seçebilirsiniz \
+Mustang ve Shire bineklerinde Random sisteme özel olan renkler alt satırda yer alacaklar
+
+<figure><img src="../../.gitbook/assets/image (492).png" alt=""><figcaption></figcaption></figure>
+
+* Sipariş sistemine Boyalar sekmesi eklendi
+
+Boya siparişi verirken Tier seviyesine göre renk seçimi yapabilirsiniz
+
+<figure><img src="../../.gitbook/assets/image (493).png" alt=""><figcaption></figcaption></figure>
+
+* Aralık ayı itibari ile Engelli Koşu etkinliği etkinlik havuzundan çıkartıldı. Yerine Kartopu etkinliği eklendi
+* 1 Aralık itibari ile Labirent Yarışı etkinliği aktif edilecek
+
+Bu etkinlik 1 ay boyunca sürecek ve hafta sonunda ilk 10'a giren oyunculara çeşitli ödüller verilecek\
+Dönem dönem buna benzer limitli süreli etkinlikler aktif edilecek \
+Ödül havuzu ve Etkinliğe ait detaylı bilgiye wiki sayfasından ulaşabilirsiniz \
+<a href="https://nimloth-uo.gitbook.io/wiki/genel-bilgi/donemsel-etkinlikler/labirent-yarisi" target="_blank">https://nimloth-uo.gitbook.io/wiki/genel-bilgi/donemsel-etkinlikler/labirent-yarisi</a>
+
+
+--- Dosya: ./guncelleme-notlari/kasim-2026/22.11.2026-guncellemeleri.md ---
+
+# 22.11.2026 Güncellemeleri
+
+* Düello sisteminde çeşitli hata düzeltmeleri ve güncellemeler yapıldı
+
+Artık düello alanına binekle girilebilmekte. Alana binekle giriş yaptığınızda binek deed haline getirilmekte ve çantanıza atılmakta \
+Lootlu düello bittiğinde öldüren oyuncunun canı artık doldurulmakta\
+Düelloya giriş yapıldığında artık Reg, potion gibi eşyalar silinmemekte, ayrı bir çantaya atılmakta. Düello sonunda oyuncuya eşyalar geri verilmekte
+
+* .stat komutunun kullanımına ek koşullar ve limitlemeler eklendi
+
+Komut artık 30 saniyede bir kullanılabilir, büyü atılırken kullanılamaz\
+Komut kullanıldığında karakter hareket edemez. Statlar onaylandığında veya dialog kapatıldığında hareket etmeye devam edebilirsiniz
+
+* Silah ve yumruk kullanımında Miss şansı aktif edildi
+
+Karakterin Tactics ve saldırı yeteneği arttıkça ıskalama şansı azalmakta \
+Tactics ve saldırı yeteneğiniz 100 ise karakter mevcutta olduğu gibi ıskalamayacak \
+Tactics 100, saldırı yeteneği 0 ise karakter %50 ihtimalle ıskalayacak \
+Tactics 100, saldırı yeteneği 30 ise %35 ihtimalle ıskalayacak \
+Tactics 100, saldırı yeteneği 50 ise %25 ihtimalle ıskalayacak
+
+* Reactive Armor büyüsünün Wrestlingden dönen hasarı 1-2 den 0-1 e düşürüldü
+* Evdeyken kullanılan Leave komutunun çalışma yapısı güncellendi
+
+Artık Leave komutu kullandığınızda eğer kombattaysanız veya bir oyuncudan 180 saniye içerisinde hasar yediyseniz logout olmanız durumunda evden atılma işlemi iptal edilmekte ve karakter oyundan düşmemekte \
+Herhangi bir hasar durumu yoksa Leave komutunu kullanıp oyundan çıktığınızda karakter oyundan düşmeye devam etmekte \
+Yaratıklardan alınan hasarlar bu kontrolü etkilememekte
+
+* Pure mage karakterlerin yaratıklara karşı Eva + Ins bonus rakamları arttırıldı
+
+Hunter Mastery seviyesi 17 den düşükse Stygian Dragon'a Energy Bolt büyüsü ile 30 hasar verilmekteydi. Güncelleme sonrası bu hasar 36 olacak \
+Hunter Mastery seviyesi 17 den yüksekse Stygian Dragon'a Energy Bolt büyüsü ile 52 hasar verilmekteydi. Güncelleme sonrası bu hasar 65 olacak
+
+* Energy Bolt büyüsünün Wand ile kullanımında yaşanan bir problem düzeltildi
+* War Zone sisteminde Victory ve Defeat ile alakalı bir problem düzeltildi, artık yakın geçen skorlarda hem Victory hem Defeat durumu yaşanmayacak
+* Sahibi olan eşyaların ( Günlük görev ödülü, Craft görevleri, Item Storage vs gibi ) Player vendorlarda satışı engellendi
+* Blueprint Trader stoğu yenilendiğinde artık Discord üzerinden de bildirim sağlanacak
+
+
 --- Dosya: ./guncelleme-notlari/kasim-2026/12.11.2026-guncellemeleri.md ---
 
 # 12.11.2026 Güncellemeleri
@@ -11468,6 +11550,82 @@ Gemstone düşme şansı %12,5 den %16 ya yükseltildi( 8 de 1 den 6 da 1 e )
 * Tier1 seviyesine 3 yeni Rare Dye eklendi. Üretimleri için Blueprint istemekte.
 
 Blueprint leri hazine sisteminden elde edebilirsiniz. Her üç boyaya ait Blueprintler Trader vendor satış listesinde yer <mark style="color:red;">**almamaktadır**</mark>.
+
+
+--- Dosya: ./guncelleme-notlari/kasim-2026/19.11.2026-guncellemeleri.md ---
+
+# 19.11.2026 Güncellemeleri
+
+* Kalkansız Superior Bundle açıldığında parçaların superior verilmemesi problemi düzeltildi
+* Chainmail, Platemail, Ringmail ve Shield set parçalarının(Iron) vendora satış fiyatları güncellendi
+
+Fiyat güncellemesi sonrasında Blacksmith görevlerinden alacağınız XP miktarları ve para kazancı da bir miktar artış gösterecek
+
+* Blacksmith craft görevlerine Verite set parçaları eklendi
+* Cooking yeteneği için Craft görevleri eklendi. Cook vendorlara gorev yazarak görev alabilirsiniz
+
+Cooking yeteneği için alınan görevler Gather görevleri ile aynı mantıkta çalışmaktadır \
+Deed'e tıkladığınızda bir Eşya Ekle butonu olmayacaktır. Üretilen eşya Premium şartı aranmaksızın görevinize otomatik olarak eklenecektir
+
+<figure><img src="../../.gitbook/assets/image (480).png" alt=""><figcaption></figcaption></figure>
+
+* Oyuna 2 yeni Pack Horse eklendi. Görünümleri Dark Brown Horse ve Light Brown Horse şeklinde. Animal Trainer vendorlardan binekleri satın alabilirsiniz
+
+Diğer Pack binekler gibi binmek için Gatherer Mastery ihtiyacı bulunmaktadır
+
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+* Hair Stylist güncellendi
+
+Artık saç ve sakal seçerken saçsız veya sakalsız da seçim yapabiliyorsunuz \
+Boya sekmesinden 32 farklı rengi seçip karakteriniz üzerinde önizleme yapıp seçim yapabilirsiniz. Saç boyama ücreti 25.000 altındır
+
+* Disguise kit eklendi. Provisoner vendordan 28750 gold karşılığında satın alabilirsiniz
+
+Eşyayı kullandığınızda saç ve sakal tasarımını seçebilirsiniz \
+Renk sekmesinde ise karakterin ten rengi, saç rengi ve sakal rengini seçebilirsiniz \
+Dilerseniz Rastgele butonuna basarak rastgele bir görünüm de seçebilirsiniz \
+Disguise kit kullanıldıktan sonra karakterinizin İsmi, görüntüsü, fame-karma değeri ve Title'ı 2 saatliğine değişecektir \
+2 saatlik süre devam ederken tekrar deed satın alıp kullanarak bu özellikleri tekrar değiştirebilirsiniz
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FLAwtOylLHLNrMGe13wwZ%2Fdisguise%20kit.mp4?alt=media&token=0d60f82d-da1c-4abd-9310-636d8da63ba1" %}
+
+* House Keyring'e anahtarı eklenen evlerin durumunu görüntüleme eklendi. Artık keyring üzerinden de evlerin durumlarını takip edebilirsiniz
+
+Eğer evin Dökülüyor veya Yıkılmak Üzere durumunda ise yazı kırmızı renkte olacak \
+Hangi durumda evin yıkılmasına ne kadar süre kaldığını alttaki linkten görüntüleyebilirsiniz <a href="https://nimloth-uo.gitbook.io/wiki/sistemler/ev-sistemi#ev-tabelasi-ve-kalan-gunler" target="_blank">https://nimloth-uo.gitbook.io/wiki/sistemler/ev-sistemi#ev-tabelasi-ve-kalan-gunler</a>
+
+<figure><img src="../../.gitbook/assets/image (481).png" alt=""><figcaption></figcaption></figure>
+
+* Gate Travel büyülerinde satın alınan ek efektler ile ilgili yapısal güncelleme yapıldı
+
+Önceden Gate Travel büyü efekti farklı olsa bile gate summon aşamasında mavi gate efekti gözükmekteydi \
+Güncelleme sonrasında kullanılan büyü efektine göre açılma efekti gösterilmekte
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FxPGLTm93LaACy0ZLIem1%2Fgate_new.mp4?alt=media&token=8544dd55-9c49-4b4a-8adf-a31385015b59" %}
+
+* Sipariş sistemine Satışlarım sekmesi eklendi
+
+Bu sekme üzerinden alışan siparişlere istinaden yaptığınız satışları görüntüleyebilirsiniz
+
+<figure><img src="../../.gitbook/assets/image (489).png" alt=""><figcaption></figcaption></figure>
+
+* Craft görevlerinde Deed'e çift tıkladığınızda üretilmesi istenen eşyanın üzerine gelerek gereken eşyaları ve yetenek bilgisini görüntüleyebilirsiniz
+
+<figure><img src="../../.gitbook/assets/image (490).png" alt=""><figcaption></figcaption></figure>
+
+* Craft görevlerinde üretilmesi gereken eşyaya çift tıklayarak eşyayı üretmeye başlayabilirsiniz
+
+Çift tıklama sonrasında makelast çalışacak ve görevde istenen eşya sayısı kadar üretime otomatik başlayacak
+
+* Architect vendora Deed of Reorientation eklendi
+
+Bu eşyayı kullanarak evlerinizin yönünü değiştirebilirsiniz. Kurulu evlerde kullanılamaz, ev deed halinde olmalı \
+Şu an için sadece Small House kategorisindeki evler üzerinde kullanılabilmekte
+
+<figure><img src="../../.gitbook/assets/image (491).png" alt=""><figcaption></figcaption></figure>
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2F1pbMclvlUxvM1N0DCzoX%2Freorient.mp4?alt=media&token=431f8baf-c6c8-4230-affb-9101da81f9b3" %}
 
 
 --- Dosya: ./guncelleme-notlari/mayis-2026/14.05.2026-guncellemeleri.md ---
@@ -12874,7 +13032,7 @@ Eşyaları taşıma ve bırakma işlemleri sırasında oluşan eşya bırakma se
 
 Tooltip sekmesi, oyun içerisinde bir eşyanın veya nesnenin üzerine geldiğinizde görüntülenen bilgi pencerelerinin davranışını ve görünümünü düzenlemenizi sağlar. Tooltiplerin gösterilme süresini, boyutunu, arka plan saydamlığını ve yazı tipini bu bölümden değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Use Tooltip**
 
@@ -12997,7 +13155,7 @@ Alt bölümde ise farklı konuşma ve mesaj türlerinde kullanılacak renkleri a
 
 Renk kutularına tıklayarak ilgili mesaj türünde kullanılmasını istediğiniz rengi değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Macro Ayarları
 
@@ -13397,7 +13555,7 @@ General sekmesi, oyunun genel kullanım davranışlarını düzenleyebileceğini
 
 > <mark style="color:red;">**Not:**</mark> <mark style="color:red;">Kırmızı renkle gösterilen ayarlar UO:Nimloth tarafından belirlenmektedir ve oyuncular tarafından değiştirilemez.</mark>
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Options Menu Font Hue**
 
@@ -13886,7 +14044,7 @@ Bilgi alanında hangi verinin görüntüleneceğini belirler. Açılır menü ü
 
 Containers sekmesi, oyun içerisindeki çanta ve konteynerlerin görünümünü ve kullanım davranışlarını özelleştirmenizi sağlar. Konteyner boyutlarını, eşya görünümlerini, sürükle-bırak işlemlerini ve pencere konumlarını bu bölümden düzenleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Select Character Backpack Style
 
@@ -15370,8 +15528,12 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
     * [Labirent Yarışı](genel-bilgi/donemsel-etkinlikler/labirent-yarisi.md)
     * [Fenerci Jack](genel-bilgi/donemsel-etkinlikler/fenerci-jack.md)
 * [Güncelleme Notları](guncelleme-notlari/README.md)
+  * [Aralık 2026](guncelleme-notlari/aralik-2026.md)
   * [Kasım 2026](guncelleme-notlari/kasim-2026/README.md)
     * [Client Güncellemeleri](guncelleme-notlari/kasim-2026/client-guncellemeleri.md)
+    * [30.11.2026 Güncellemeleri](guncelleme-notlari/kasim-2026/30.11.2026-guncellemeleri.md)
+    * [22.11.2026 Güncellemeleri](guncelleme-notlari/kasim-2026/22.11.2026-guncellemeleri.md)
+    * [19.11.2026 Güncellemeleri](guncelleme-notlari/kasim-2026/19.11.2026-guncellemeleri.md)
     * [12.11.2026 Güncellemeleri](guncelleme-notlari/kasim-2026/12.11.2026-guncellemeleri.md)
     * [04.11.2026 Güncellemeleri](guncelleme-notlari/kasim-2026/04.11.2026-guncellemeleri.md)
   * [Ekim 2026](guncelleme-notlari/ekim/README.md)
@@ -16402,7 +16564,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Small Sloop
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -16912,7 +17074,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Paintable Small Dragon Ship
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -17058,7 +17220,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Paintable Small Ship
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
