@@ -84,3 +84,24 @@ Grid layer ile eşyaları isme göre arayabilir, ayrıca tip ve renge göre ve i
 <figure><img src="../../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 
 * Büyü freezetime sırasında oyunda titreme problemi tamamen düzeltildi
+* Ayarlar -> Video sekmesine Mouse Cursor seçeneklerine 2 yeni Cursor eklendi. Enhanced Client ve Enhanced Client ( Gold ) seçimi yapabilirsiz
+* Atla koşarken atılan büyü ve darbe animasyonları artık görülmekte
+* Ayarlar -> Containers sekmesine Modern Vendor görünümü eklendi. Bu ayarı aktif ettiğinizde vendorun satmış olduğu eşyaları Liste ve Grid şeklinde görüntüleyebilirsiniz. Ayrıca isme, fiyata ve stok durumuna göre sıralama yapabilir veya arama yapabilirsiniz
+
+<figure><img src="../../.gitbook/assets/image (494).png" alt=""><figcaption></figcaption></figure>
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2Fb2WAYn3R7DIzrOZLV5Nu%2Fmodern%20view.mp4?alt=media&token=54eddf1d-f22c-4c31-848c-02c12389f83a" %}
+
+* Makro düzenlerken hedef isteyen büyü, skill ve iksir satırlarının yanındaki iki düğmeyle altına tek tıkla "WaitForTarget + LastTarget" ya da "WaitForTarget + TargetSelf" ekleneyebilirsiniz
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2F1fexJdVLzJcFOIVTJf5W%2Fcastspell.mp4?alt=media&token=039272fb-64d7-45b5-b90d-e87dc621d0a5" %}
+
+* Çantanın altında eşya sayısını ve taşıdığın ağırlığı sınırlarıyla gösteren iki doluluk çubuğu eklendi. Bu çubuklar çanta doluluk sınırına yaklaştıkça kırmızı olmakta
+
+Options -> Containers'dan bu seçeneği kapatabilirsiniz
+
+<figure><img src="../../.gitbook/assets/image (495).png" alt=""><figcaption></figcaption></figure>
+
+* Bir oyun penceresi açıkken yenisini açtığınızda gelen güncelleme artık atlanmıyor, yeni pencere en güncel sürümle açılıyor
+* Giriş ekranında şifre kutusunun yanındaki göz ikonuyla yazdığınız şifreyi görebilir, tekrar tıklayarak şifrenizi gizleyebilirsiniz
+* Giriş ekranında hesap adı kutusunun yanındaki göz ikonuyla hesap adınızın bir kısmını yıldızlarla gizleyebilirsiniz
