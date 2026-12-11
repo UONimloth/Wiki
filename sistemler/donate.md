@@ -322,11 +322,11 @@ Her biri farklı hayvan temalarına sahip olan bu lambalar, ev dekorasyonunuza k
 
 Blueprint’i kullandığınız karakter, ilgili tariflere kalıcı olarak erişim kazanır ve gerekli materyallere sahip olduğunda üretimlerini crafting menüsü üzerinden gerçekleştirebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/bBE2bUrd2WltlXUzhXrEcOvbcswCfYFKyL7iO8WE.png)
+<figure><img src="../.gitbook/assets/aFN3NL73RiykXrypSGD84aUCTxm7HJxQpikgk0cq.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/F2e2lsWCZFrJc5jero7D1sghcA4LT5Lf81LounNX.gif)
+<figure><img src="../.gitbook/assets/F2e2lsWCZFrJc5jero7D1sghcA4LT5Lf81LounNX.gif" alt=""><figcaption></figcaption></figure>
 
-**Sculptures Blueprint Bundle**
+#### **Sculptures Blueprint Bundle**
 
 Sculptures Blueprint Bundle, yaşam alanlarınızı zenginleştirecek özel dekoratif heykel üretimlerini içeren kapsamlı bir blueprint paketidir.
 
@@ -334,11 +334,11 @@ Bu bundle öğrenildiğinde toplam 16 farklı Sculpture üretim tarifinin kilidi
 
 Farklı tasarım ve temalara sahip bu heykeller, evlerinize, bahçelerinize veya özel sergileme alanlarınıza estetik bir görünüm kazandırmak için kullanılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PHfUQKXssi5ai3H9q1yJbbdaY70joCg8gepM4d5Y.png)
+<figure><img src="../.gitbook/assets/CEDYuyOLztkfM9FDn8p9a5IIkhtE8hV0xSegajdS.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/mvfAFRzCa421UK9d2e3cFtkjGGJbVoQp88LRa335.gif)
+<figure><img src="../.gitbook/assets/mvfAFRzCa421UK9d2e3cFtkjGGJbVoQp88LRa335 (1).gif" alt=""><figcaption></figcaption></figure>
 
-**Deco Shields Blueprint Bundle**
+#### **Deco Shields Blueprint Bundle**
 
 Deco Shields Blueprint Bundle, yaşam alanlarınızı güç ve prestij temasıyla süslemenizi sağlayan özel dekoratif kalkan üretimlerini içerir.
 
@@ -346,9 +346,9 @@ Bu bundle öğrenildiğinde toplam 13 farklı Decorative Shield üretim tarifini
 
 Farklı tasarım ve görsel detaylara sahip bu dekoratif kalkanlar; ev duvarlarınızı, lonca alanlarınızı veya sergileme bölümlerinizi daha etkileyici hale getirmek için kullanılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/N632nsOqnwXtVcyEZJm0s2UBeo5RmgC4Mg3NUIiK.png)
+<figure><img src="../.gitbook/assets/N632nsOqnwXtVcyEZJm0s2UBeo5RmgC4Mg3NUIiK.png" alt=""><figcaption></figcaption></figure>
 
-**Display Swords Blueprint Bundle**
+#### **Display Swords Blueprint Bundle**
 
 Display Swords Blueprint Bundle, yaşam alanlarınıza savaşçı ruhunu yansıtmanızı sağlayan özel dekoratif kılıç üretimlerini içerir.
 
@@ -356,9 +356,9 @@ Bu bundle öğrenildiğinde toplam 9 farklı Display Sword üretim tarifinin kil
 
 Farklı görsel tasarımlara sahip bu sergileme kılıçları; duvar dekorasyonu, koleksiyon alanları veya özel sergi bölümleri oluşturmak için kullanılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/6f1c52ghbpv00YVdFt9gk3zGSKAfnxNJdUTtMkLh.png)
+<figure><img src="../.gitbook/assets/6f1c52ghbpv00YVdFt9gk3zGSKAfnxNJdUTtMkLh.png" alt=""><figcaption></figcaption></figure>
 
-**Platemail Bundles Blueprint Bundle**
+#### **Platemail Bundles Blueprint Bundle**
 
 Platemail Bundles Blueprint Bundle, ağır zırh setlerini çok daha pratik şekilde üretmenizi ve kullanmanızı sağlayan özel blueprint paketidir.
 
@@ -376,9 +376,9 @@ Standart üretimlerden farklı olarak bundle sistemi önemli kolaylıklar sunar:
 
 Bu sistem özellikle farklı platemail setlerini sık kullanan oyuncular için hem zaman kazandırır hem de ekipman yönetimini büyük ölçüde kolaylaştırır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/W5pIckwbqWKSsvFeeBxZ5I5HiNEZ2Dfciq32jfHN.png)
+<figure><img src="../.gitbook/assets/Yy6uDZrDRsP97VcCGwpFzcB44XoizQ7OVho4U08X.png" alt=""><figcaption></figcaption></figure>
 
-**Lamp Posts Blueprint Bundle**
+#### **Lamp Posts Blueprint Bundle**
 
 Lamp Posts Blueprint Bundle, yaşam alanlarınızı aydınlatmak ve dış mekan dekorasyonlarınızı zenginleştirmek için özel aydınlatma üretimlerini içerir.
 
@@ -386,7 +386,9 @@ Bu bundle öğrenildiğinde 6 farklı renkte Lamp Post üretim tarifinin kilidi 
 
 Farklı renk seçenekleri sayesinde ev çevrelerinizi, bahçelerinizi, yollarınızı veya özel dekorasyon alanlarınızı istediğiniz atmosfere uygun şekilde düzenleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Y3YJUxH25njCXaT2gkx4wJLfmCAxUSzNoZW7FyyX.gif) ![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ZSKgyWclqeEs1f1xZdjrdnY4kTupcXz3IY1ZsQkt.png)![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/uf4NvYNSMlsCHkTuFJVRcV5sjtki1qcer7c9A01Z.png) **Paintable Ships Blueprint Bundle**
+<figure><img src="../.gitbook/assets/Y3YJUxH25njCXaT2gkx4wJLfmCAxUSzNoZW7FyyX.gif" alt=""><figcaption></figcaption></figure>
+
+#### **Paintable Ships Blueprint Bundle**
 
 Paintable Ships Blueprint Bundle, denizlerde kendi tarzınızı yansıtmanıza olanak sağlayan özel gemi üretimlerini içerir.
 
@@ -396,9 +398,9 @@ Bu özel gemiler, standart gemilerden farklı olarak renk özelleştirmesine uyg
 
 Farklı tasarım seçenekleri sayesinde hem işlevsel hem de görsel açıdan daha kişisel bir denizcilik deneyimi yaşayabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/bM9len05TXw0Grovzx2nhSqib76lccpnKTMT1bI9.png)
+<figure><img src="../.gitbook/assets/bM9len05TXw0Grovzx2nhSqib76lccpnKTMT1bI9.png" alt=""><figcaption></figcaption></figure>
 
-**Pirate Ships Blueprint Bundle**
+#### **Pirate Ships Blueprint Bundle**
 
 Pirate Ships Blueprint Bundle, denizlerde daha tehditkâr ve karizmatik bir görünüm sunan özel korsan temalı gemi üretimlerini içerir.
 
@@ -408,11 +410,11 @@ Bu gemiler, klasik gemilerden farklı olarak korsan estetiğine sahip özel tasa
 
 Denizlerde daha dikkat çekici bir görünüm elde etmek isteyen kaptanlar için güçlü bir görsel alternatif sunar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/tkHynMWsIuqP86aFx9sNGdTQiEwSat5uVXwuPaqW.png)
+<figure><img src="../.gitbook/assets/XeLh16htczgryQJInv3jt9xw1NfQvBFANz2alTW3.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/RnxQufaLS0Gx7nIeG4HekvtPr2tXgD1FVHRjikgo.png)
+<figure><img src="../.gitbook/assets/ZSKgyWclqeEs1f1xZdjrdnY4kTupcXz3IY1ZsQkt.png" alt=""><figcaption></figcaption></figure>
 
-**Lanterns Blueprint Bundle**
+#### **Lanterns Blueprint Bundle**
 
 Lanterns Blueprint Bundle, yaşam alanlarınıza sıcak ve atmosferik bir aydınlatma kazandıran özel fener üretimlerini içerir.
 
@@ -422,7 +424,7 @@ Farklı tasarım ve ışık stillerine sahip bu lantern seçenekleri; ev dekoras
 
 Dekorasyonlarınıza daha canlı ve karakteristik bir görünüm kazandırmak isteyen oyuncular için geniş bir aydınlatma çeşitliliği sunar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vmVOk106wNXaffkA0YTooP3E0lqwx6J0Td8B3oY3.gif)
+<figure><img src="../.gitbook/assets/vmVOk106wNXaffkA0YTooP3E0lqwx6J0Td8B3oY3.gif" alt=""><figcaption></figcaption></figure>
 
 ## Boyalar
 
@@ -434,7 +436,15 @@ Rare Dye sistemi dışında bulunan bu özel renkler, dekorasyon ve karakter gö
 
 Donate sistemi üzerinden elde edilen boyalar tamamen görsel amaçlıdır ve oyun dengesi üzerinde herhangi bir avantaj sağlamaz.
 
-**Black Cloth Dye**
+### Cloth Dye
+
+Sadece kıyafetler üzerinde kullanabileceğiniz bu özel renklere Donate üzerinden ulaşabilirsiniz.
+
+Satın aldığınız Cloth Dye'lar size üretilmiş olarak verilecektir, ek olarak herhangi bir eşya ile üretimi gerekmemektedir.
+
+Donate sistemi üzerinden elde edebileceğiniz Cloth Dye'lar şu şekildedir:
+
+#### **Black Cloth Dye**
 
 Black Cloth Dye, kumaş ekipman ve kıyafetlerinizi özel siyah tonlarıyla boyamanızı sağlayan özel bir boya seçeneğidir.
 
@@ -444,9 +454,9 @@ Toplam 10 kullanım hakkına sahiptir
 
 Karakter görünümünü daha karanlık ve özgün bir stile dönüştürmek isteyen oyuncular için popüler özelleştirme seçeneklerinden biridir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/c1tA9PZ7DbtqJYfQbtWgDK1awDN0lkDihVIsU2Gh.png)
+<figure><img src="../.gitbook/assets/c1tA9PZ7DbtqJYfQbtWgDK1awDN0lkDihVIsU2Gh.png" alt=""><figcaption></figcaption></figure>
 
-**White Cloth Dye**
+#### **White Cloth Dye**
 
 White Cloth Dye, kumaş ekipman ve kıyafetlerinizi özel beyaz tonlarıyla boyamanızı sağlayan özel bir boya seçeneğidir.
 
@@ -456,7 +466,7 @@ Toplam 10 kullanım hakkına sahiptir
 
 Daha sade, temiz ve dikkat çekici bir görünüm elde etmek isteyen oyuncular için özel özelleştirme seçeneklerinden biridir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Y62ddK6ednatdoqQG4GoeO8HuJmuv1fkrEQvAmea.png)
+<figure><img src="../.gitbook/assets/Y62ddK6ednatdoqQG4GoeO8HuJmuv1fkrEQvAmea.png" alt=""><figcaption></figcaption></figure>
 
 **Runebook Dyes**
 
