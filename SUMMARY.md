@@ -183,6 +183,7 @@
     * [Normal Cannon](esyalar/cannonlar/normal-cannon.md)
     * [Heavy Cannon](esyalar/cannonlar/heavy-cannon.md)
   * [Diğer Eşyalar](esyalar/diger-esyalar/README.md)
+    * [Deed of Reorientation](esyalar/diger-esyalar/deed-of-reorientation.md)
     * [Disguise Kit](esyalar/diger-esyalar/disguise-kit.md)
     * [Sailor's Spyglass](esyalar/diger-esyalar/sailors-spyglass.md)
     * [Tracker's Spyglass](esyalar/diger-esyalar/trackers-spyglass.md)
