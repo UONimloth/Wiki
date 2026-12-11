@@ -64,25 +64,25 @@ Bu işlemden sonra sistem sizi güvenli ödeme altyapısı olan <mark style="col
 
 <figure><img src="../.gitbook/assets/XIyv2UtVPuVTlysKzGUAtlkRnjkYOBtmdRVLY5wb.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/XIyv2UtVPuVTlysKzGUAtlkRnjkYOBtmdRVLY5wb.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/h9vG9wCQjyXKQkzIjADoHjEPzGCCT6rFdTe3iVnS.png)
+<figure><img src="../.gitbook/assets/image (518).png" alt=""><figcaption></figcaption></figure>
 
 Yükleme sonrasında hesabınıza ne kadar Nimloth Puanı yüklendiğine dair bir bildirim alacaksınız.
+
+<figure><img src="../.gitbook/assets/image (519).png" alt=""><figcaption></figcaption></figure>
 
 ## Donate Sistemi ile Neler Alabilirsiniz?
 
 Nimloth Donate sisteminde oyuncuların kullanabileceği çeşitli seçenekler bulunmaktadır. Bu seçenekler çoğunlukla yaşam kalitesini artıran özellikler ve kozmetik içerikler sunar.
 
-## Premium Sistemi
+### Premium
 
-Donate sistemi içerisindeki en popüler seçeneklerden biri [Premium Sistemi](https://uo-nimloth.net/wiki/sistemler/premium-sistemi)'dir
+Donate sistemi içerisindeki en popüler seçeneklerden biri [<mark style="color:red;">**Premium Sistemi**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi)'dir
 
 Premium sistemi sayesinde birçok <mark style="color:red;">**Quality of Life (QoL)**</mark> özelliğine erişebilir ve oyun deneyiminizi daha konforlu hale getirebilirsiniz.
 
-## Büyü Efektleri
+### Büyü Efektleri
 
-Nimloth Donate sistemi içerisinde yer alan seçeneklerden biri de **büyü efektlerini özelleştirme** imkanıdır.
+Nimloth Donate sistemi içerisinde yer alan seçeneklerden biri de <mark style="color:red;">**büyü efektlerini özelleştirme**</mark> imkanıdır.
 
 Bu sistem sayesinde kullandığınız bazı büyülerin görsel efektlerini değiştirebilir ve karakterinize daha özgün bir görünüm kazandırabilirsiniz.
 
@@ -92,19 +92,25 @@ Satın alınan efektler hesap bazlıdır ve hesapta bulunan tüm karakterler tar
 
 Şu anda aşağıdaki büyülerin efektleri özelleştirilebilmektedir:
 
-• **Gate Travel**
+• <mark style="color:red;">**Gate Travel**</mark>
 
-• **Fireball**
+• <mark style="color:red;">**Fireball**</mark>
 
-• **Wall of Stone**
+• <mark style="color:red;">**Wall of Stone**</mark>
 
-• **Recall**
+• <mark style="color:red;">**Recall**</mark>
 
-Her büyü için farklı görsel efekt seçenekleri bulunmaktadır ve oyuncular istedikleri efekti seçerek kullanabilirler.
+• <mark style="color:red;">**Lightning**</mark>
 
-## Gate Travel Efektleri
+Her büyü için farklı görsel efekt seçenekleri bulunmaktadır ve istediğiniz efekti seçerek kullanabilirsiniz.
 
-**Gate Travel** büyüsü, Nimloth dünyasında oyuncuların en sık kullandığı büyülerden biridir.
+<mark style="color:red;">**Satın alınan efektler hesabınızdaki tüm karakterler tarafından kullanılabilir.**</mark>
+
+<figure><img src="../.gitbook/assets/image (520).png" alt=""><figcaption></figcaption></figure>
+
+#### Gate Travel Efektleri
+
+<mark style="color:red;">**Gate Travel**</mark> büyüsü, Nimloth dünyasında oyuncuların en sık kullandığı büyülerden biridir.
 
 Donate sistemi ile birlikte bu büyünün standart portal görünümünü değiştirerek çok daha etkileyici görsel efektler kullanabilirsiniz.
 
@@ -112,41 +118,41 @@ Farklı renkler, enerji akımları ve büyüsel desenler içeren portal efektler
 
 Aşağıda Gate Travel büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
-**Aether Rift**
+<p align="center"><mark style="color:red;"><strong>Aether Rift</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SxZoHVZqjrRYuCWtyzPgGRXIVppSF3WQmNOiZ4dm.gif)
+<figure><img src="../.gitbook/assets/SxZoHVZqjrRYuCWtyzPgGRXIVppSF3WQmNOiZ4dm.gif" alt=""><figcaption></figcaption></figure>
 
-**Serenity Gate**
+<p align="center"><mark style="color:red;"><strong>Serenity Gate</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ez1M5LgQ4kAHq9kaHNVCmCiYPDjaByS50LWZ3jUn.gif)
+<figure><img src="../.gitbook/assets/ez1M5LgQ4kAHq9kaHNVCmCiYPDjaByS50LWZ3jUn.gif" alt=""><figcaption></figcaption></figure>
 
-**Phantom Turn**
+<p align="center"><mark style="color:red;"><strong>Phantom Turn</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LLcykPvIYm6FdNobcqhwdjUTa1iZtQKbMw7slf4a.gif)
+<figure><img src="../.gitbook/assets/LLcykPvIYm6FdNobcqhwdjUTa1iZtQKbMw7slf4a.gif" alt=""><figcaption></figcaption></figure>
 
-**Lost Cosmos**
+<p align="center"><mark style="color:red;"><strong>Lost Cosmos</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/puslPOyUNxkTxX0fC73LxE4sbUtnhj1nU362Dl2y.gif)
+<figure><img src="../.gitbook/assets/puslPOyUNxkTxX0fC73LxE4sbUtnhj1nU362Dl2y.gif" alt=""><figcaption></figcaption></figure>
 
-**Azure Star Gate**
+<p align="center"><mark style="color:red;"><strong>Azure Star Gate</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Wfnha9i338sgVFlIDBpuYAuLZWnf4zfO6oFv2KcD.gif)
+<figure><img src="../.gitbook/assets/Wfnha9i338sgVFlIDBpuYAuLZWnf4zfO6oFv2KcD.gif" alt=""><figcaption></figcaption></figure>
 
-**Dragon's Breath**
+<p align="center"><mark style="color:red;"><strong>Dragon's Breath</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/XX2z90DCKfuAll0NhVSbFyvcGGc7E2nvij2kt8y1.gif)
+<figure><img src="../.gitbook/assets/XX2z90DCKfuAll0NhVSbFyvcGGc7E2nvij2kt8y1.gif" alt=""><figcaption></figcaption></figure>
 
-**Archmage's Portal**
+<p align="center"><mark style="color:red;"><strong>Archmage's Portal</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/2Vkpfxdk6loC9yHyWjgIQfEI7NX4VMJHlJEL0sCG.gif)
+<figure><img src="../.gitbook/assets/2Vkpfxdk6loC9yHyWjgIQfEI7NX4VMJHlJEL0sCG.gif" alt=""><figcaption></figcaption></figure>
 
-**Volcanic Tear**
+<p align="center"><mark style="color:red;"><strong>Volcanic Tear</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1DE74evUmOxzcGkJp9yxvuYKSqR4C8yJ4DFSIYg7.gif)
+<figure><img src="../.gitbook/assets/1DE74evUmOxzcGkJp9yxvuYKSqR4C8yJ4DFSIYg7.gif" alt=""><figcaption></figcaption></figure>
 
 ## Fireball Efektleri
 
-**Fireball**, büyücülerin en sık kullandığı ve savaşlarda vazgeçilmez büyülerinden biridir.
+<mark style="color:red;">**Fireball**</mark>, büyücülerin en sık kullandığı ve savaşlarda vazgeçilmez büyülerinden biridir.
 
 Nimloth Donate sistemi sayesinde bu ikonik büyünün görsel efektlerini özelleştirerek çok daha etkileyici bir görünüm elde edebilirsiniz.
 
