@@ -3516,41 +3516,41 @@ Yapılan değişiklikler tamamen görseldir ve büyünün hasarı ya da oyun den
 
 Aşağıda Fireball büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
-**Core Gleam**
+<p align="center"><mark style="color:red;"><strong>Core Gleam</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/MynTtLl1l1S5yr09CK4JpO8PQf09hAkgW4vudTmW.gif)
+<figure><img src="../.gitbook/assets/MynTtLl1l1S5yr09CK4JpO8PQf09hAkgW4vudTmW.gif" alt=""><figcaption></figcaption></figure>
 
-**Blight Bolt**
+<p align="center"><mark style="color:red;"><strong>Blight Bolt</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/HmM9Wl80EBXPswc8JiLNAGLS3704iRoTFbjY1TFa.gif)
+<figure><img src="../.gitbook/assets/HmM9Wl80EBXPswc8JiLNAGLS3704iRoTFbjY1TFa.gif" alt=""><figcaption></figcaption></figure>
 
-**Sky Blast**
+<p align="center"><mark style="color:red;"><strong>Sky Blast</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VXcHgFb8mmdptPIWBh9IpftJcfjTVFgNqFvneO0x.gif)
+<figure><img src="../.gitbook/assets/VXcHgFb8mmdptPIWBh9IpftJcfjTVFgNqFvneO0x.gif" alt=""><figcaption></figcaption></figure>
 
-**Glacier Heart**
+<p align="center"><mark style="color:red;"><strong>Glacier Heart</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/O3N33gDhjr3WB5DkehAyYYGigyq8dqNiozXzfINS.gif)
+<figure><img src="../.gitbook/assets/O3N33gDhjr3WB5DkehAyYYGigyq8dqNiozXzfINS.gif" alt=""><figcaption></figcaption></figure>
 
-**Verdant Wrath**
+<p align="center"><mark style="color:red;"><strong>Verdant Wrath</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sVfvNpDZsQZ9FyEf0xR5uBeDYLo8Buul9l7UmKWs.gif)
+<figure><img src="../.gitbook/assets/sVfvNpDZsQZ9FyEf0xR5uBeDYLo8Buul9l7UmKWs.gif" alt=""><figcaption></figcaption></figure>
 
-**Scarlet Curse**
+<p align="center"><mark style="color:red;"><strong>Scarlet Curse</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Tujll7K1nQw1IIAbbvguUnp86iaoW9fYA6KUREA4.gif)
+<figure><img src="../.gitbook/assets/Tujll7K1nQw1IIAbbvguUnp86iaoW9fYA6KUREA4.gif" alt=""><figcaption></figcaption></figure>
 
-**Astral Bolt**
+<p align="center"><mark style="color:red;"><strong>Astral Bolt</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/IudChJaf2Vq3s0XuwkR3iN8VEWiGxg3JFtOzaU2c.gif)
+<figure><img src="../.gitbook/assets/IudChJaf2Vq3s0XuwkR3iN8VEWiGxg3JFtOzaU2c.gif" alt=""><figcaption></figcaption></figure>
 
-**Khal Ankur Fireball**
+<p align="center"><mark style="color:red;"><strong>Khal Ankur Fireball</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Hr9SQNqkLMUt7a17XDcA23uSrfhYka1ereYk39YV.gif)
+<figure><img src="../.gitbook/assets/Hr9SQNqkLMUt7a17XDcA23uSrfhYka1ereYk39YV.gif" alt=""><figcaption></figcaption></figure>
 
 ## Wall of Stone Efektleri
 
-**Wall of Stone**, savaş sırasında alan kontrolü sağlamak ve rakiplerin hareketini kısıtlamak için kullanılan önemli büyülerden biridir.
+<mark style="color:red;">**Wall of Stone**</mark>, savaş sırasında alan kontrolü sağlamak ve rakiplerin hareketini kısıtlamak için kullanılan önemli büyülerden biridir.
 
 Nimloth Donate sistemi ile bu büyünün oluşturduğu duvarın görsel efektlerini özelleştirebilirsiniz.
 
@@ -3560,37 +3560,37 @@ Bu değişiklikler yalnızca görseldir ve büyünün işleyişi veya oyun denge
 
 Aşağıda Wall of Stone büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
-**Primal Earth**
+<p align="center"><mark style="color:red;"><strong>Primal Earth</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YIjd97gKPzVWT8XsU0pGBGil3yHWlhUxj6450EmN.png)
+<figure><img src="../.gitbook/assets/YIjd97gKPzVWT8XsU0pGBGil3yHWlhUxj6450EmN.png" alt=""><figcaption></figcaption></figure>
 
-**Celestial Block**
+<p align="center"><mark style="color:red;"><strong>Celestial Block</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/38kg4MJ4YgRKdyIYZNE64lUKliCgF9M1ZjQ0rRYE.png)
+<figure><img src="../.gitbook/assets/38kg4MJ4YgRKdyIYZNE64lUKliCgF9M1ZjQ0rRYE.png" alt=""><figcaption></figcaption></figure>
 
-**Dune Fortress**
+<p align="center"><mark style="color:red;"><strong>Dune Fortress</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Ub4CqqDPgGGH39bUkbvpmVEMbNtl4Gv2qsbtQJ7I.png)
+<figure><img src="../.gitbook/assets/Ub4CqqDPgGGH39bUkbvpmVEMbNtl4Gv2qsbtQJ7I.png" alt=""><figcaption></figcaption></figure>
 
-**Fungal Seal**
+<p align="center"><mark style="color:red;"><strong>Fungal Seal</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Tu5fCmaXCQ2BBTR81HQXOVfpj2nfYYXy48PbO13b.png)
+<figure><img src="../.gitbook/assets/Tu5fCmaXCQ2BBTR81HQXOVfpj2nfYYXy48PbO13b.png" alt=""><figcaption></figcaption></figure>
 
-**Bedrock Stance**
+<p align="center"><mark style="color:red;"><strong>Bedrock Stance</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/FAyjHNESzCDJhY43ad5VEruuS6jx5ZqVo6qw9HQc.png)
+<figure><img src="../.gitbook/assets/FAyjHNESzCDJhY43ad5VEruuS6jx5ZqVo6qw9HQc.png" alt=""><figcaption></figcaption></figure>
 
-**Siege Breaker**
+<p align="center"><mark style="color:red;"><strong>Siege Breaker</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/j48lP7z1iyB12bQR4jAPNb9VhliLtSc8yqIxdaDT.png)
+<figure><img src="../.gitbook/assets/j48lP7z1iyB12bQR4jAPNb9VhliLtSc8yqIxdaDT.png" alt=""><figcaption></figcaption></figure>
 
-**Purest Marble**
+<p align="center"><mark style="color:red;"><strong>Purest Marble</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jit4yBtcmkXznlwF6zSCXDj2D9aj891WdVPb9FFb.png)
+<figure><img src="../.gitbook/assets/jit4yBtcmkXznlwF6zSCXDj2D9aj891WdVPb9FFb.png" alt=""><figcaption></figcaption></figure>
 
-**Desert's Core**
+<p align="center"><mark style="color:red;"><strong>Desert's Core</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ElwRTxMP89VnaFBoGSVU5KP8oyonDbGV3oOcOE6s.png)
+<figure><img src="../.gitbook/assets/ElwRTxMP89VnaFBoGSVU5KP8oyonDbGV3oOcOE6s.png" alt=""><figcaption></figcaption></figure>
 
 ## Recall Efektleri
 
