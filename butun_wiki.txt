@@ -1839,11 +1839,11 @@ Bu süreç boyunca bitkilerinizin gelişimini hızlandırmak ve sağlıklı kalm
 
 ## Sulama
 
-Sulama işlemi için <mark style="color:red;">**Farmer Vendor**</mark>'larda satılan <mark style="color:red;">**Empty Water Tub**</mark> isimli eşyayı satın alarak içerisini su ile doldurmanız gerekmektedir.
+Sulama işlemi için <mark style="color:red;">**Farmer Vendor**</mark>'larda satılan <mark style="color:red;">**Empty Tub**</mark> isimli eşyayı satın alarak içerisini su ile doldurmanız gerekmektedir.
 
 Eşya su ile doldurulduğunda toplam <mark style="color:red;">**50 kullanım**</mark> hakkı kazanır.
 
-<figure><img src="../.gitbook/assets/rIRj7mHfPyPDfxnYjmH7IxbighagASzOrgL5n3K9.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (512).png" alt=""><figcaption></figcaption></figure>
 
 Ekilen tohumlar toplamda <mark style="color:red;">**5 defa**</mark> sulanabilir.
 
@@ -2017,6 +2017,52 @@ Tohum düşme şansını etkileyen iki ana faktör vardır:
 <mark style="color:red;">**Kullandığınız Sickle’ın kalitesi**</mark>**:** Silver ve Gold sickle’lar, tohum düşürme şansını daha da yükseltir.
 
 Bu iki etmen sayesinde, hasat işlemini yalnızca ürün toplamak için değil, aynı zamanda yeni tohumlar elde ederek döngüyü sürdürmek için de kullanabilirsiniz.
+
+## Arı Kovanları (Beehive)
+
+Farming seviyeniz <mark style="color:red;">**100**</mark> olduğunda arı kovanı yerleştirebilirsiniz. Kovan, ekim limitinizden <mark style="color:red;">**5 alan**</mark> kullanır.&#x20;
+
+Bitki ekiminde olduğu gibi, kovayı çantanızdayken kullanıp uygun bir toprak alanını hedefleyerek yerleştirme işlemini başlatabilirsiniz. Kovanlar başka bir tohumun veya kovanın bulunduğu alana yerleştirilemez.
+
+Beehive yapısı ağaçlar ile benzerlik göstermektedir. İlk yerleştirildiğinde 30 sağlık ile başlar ve 1 saat içerisinde sağlık durumu 50 ye çıkartıldığında kovan oğul verir ve bal üretim aşamasına geçer
+
+<figure><img src="../.gitbook/assets/image (506).png" alt=""><figcaption></figcaption></figure>
+
+Eğer 1 saat sonunda <mark style="color:red;">**sağlık durumu 50 ye çıkmazsa**</mark> oğul verme aşaması baştan başlar. Toplamda 2 defa oğul verme aşaması başarısız olursa kovan yok olur.
+
+<figure><img src="../.gitbook/assets/image (510).png" alt=""><figcaption></figcaption></figure>
+
+Kovanınıza bitkilerde olduğu gibi su verebilir, ayrıca <mark style="color:red;">**Pitcher Honey Syrup**</mark> kullanarak şurup ekleyebilirsiniz. Honey Syrup isimli eşyayı Farmer vendorlardan satın alabilirsiniz.
+
+<figure><img src="../.gitbook/assets/image (508).png" alt=""><figcaption></figcaption></figure>
+
+Honey Syrup hem oğul verme aşamasında, hem de bal verme aşamasında kullanılabilir. Bu aşamalarda ayrı ayrı ve en fazla 1 defa kullanılabilir. Su ise en fazla 5 defa kullanılabilir. Süre kısaltma özelliği tohum ve fidanlar ile aynıdır
+
+Oğul verme aşamasınnın ardından kovan <mark style="color:red;">**3 saatlik bal üretim sürecine**</mark> geçer. Bal olgunlaştıktan sonra toplamak için <mark style="color:red;">**2 saatiniz**</mark> vardır; bu süre aşılırsa bal bozulur.
+
+<figure><img src="../.gitbook/assets/image (511).png" alt=""><figcaption></figcaption></figure>
+
+Balı toplamak için elinizde <mark style="color:red;">**Sickle**</mark> bulunmalıdır. [<mark style="color:red;">**Silver Sickle**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/silver-sickle) ve [<mark style="color:red;">**Gold Sickle**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/gold-sickle#uretim) hasat miktarına bonus sağlar. Kovanın temel bal miktarı <mark style="color:red;">**200**</mark>’dür. Elde edeceğiniz miktar kovanın sağlığına ve kullandığınız Sickle'a göre değişebilir.
+
+## İnek Sağımı
+
+Farming ile yalnızca bitki ve ağaç yetiştirmekle kalmaz, ineklerden süt de elde edebilirsiniz.
+
+Sağım yapmak için <mark style="color:red;">**Empty Tub**</mark> kullanarak bir ineği hedefleyin. İnek size <mark style="color:red;">**4 kareden yakın**</mark> olmalı ve görüş alanınızda bulunmalıdır. Sağım sırasında hareket etmek, hasar almak, eşya kullanmak veya büyü yapmak işlemi iptal eder.
+
+Sağım başarılı olduğunda elde edeceğiniz süt miktarı Animallore yeteneğinize göre artış gösterecektir. Eğer Animallore yeteneğiniz yoksa <mark style="color:red;">**10 litre**</mark>, varsa <mark style="color:red;">**15 litreye kadar**</mark> süt elde edebilirsiniz
+
+<figure><img src="../.gitbook/assets/image (1).gif" alt=""><figcaption></figcaption></figure>
+
+Aynı inek, sağıldıktan sonra <mark style="color:red;">**10 dakika**</mark> boyunca tekrar sağılamaz.&#x20;
+
+Milk Tub'a doldurmuş olduğunuz sütleri Provis vendordan aldığınız Glass Pitcher lara doldurup eşya üretmeye başlayabilirsiniz.
+
+<figure><img src="../.gitbook/assets/image (515).png" alt=""><figcaption></figcaption></figure>
+
+Milk Tub'a çift tıkladıktan sonra Glass Pitcher seçerseniz o sürahiyi, kendinizi seçerseniz ise çantanızdaki Glass Pitcherlara süt doldurabilirsiniz
+
+<figure><img src="../.gitbook/assets/milking 2.gif" alt=""><figcaption></figcaption></figure>
 
 ## Farmers Handbook
 
