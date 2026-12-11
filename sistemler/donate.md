@@ -150,7 +150,7 @@ Aşağıda Gate Travel büyüsü için kullanılabilecek efektleri görebilirsin
 
 <figure><img src="../.gitbook/assets/1DE74evUmOxzcGkJp9yxvuYKSqR4C8yJ4DFSIYg7.gif" alt=""><figcaption></figcaption></figure>
 
-## Fireball Efektleri
+#### Fireball Efektleri
 
 <mark style="color:red;">**Fireball**</mark>, büyücülerin en sık kullandığı ve savaşlarda vazgeçilmez büyülerinden biridir.
 
@@ -194,7 +194,7 @@ Aşağıda Fireball büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
 <figure><img src="../.gitbook/assets/Hr9SQNqkLMUt7a17XDcA23uSrfhYka1ereYk39YV.gif" alt=""><figcaption></figcaption></figure>
 
-## Wall of Stone Efektleri
+#### Wall of Stone Efektleri
 
 <mark style="color:red;">**Wall of Stone**</mark>, savaş sırasında alan kontrolü sağlamak ve rakiplerin hareketini kısıtlamak için kullanılan önemli büyülerden biridir.
 
@@ -238,9 +238,9 @@ Aşağıda Wall of Stone büyüsü için kullanılabilecek efektleri görebilirs
 
 <figure><img src="../.gitbook/assets/ElwRTxMP89VnaFBoGSVU5KP8oyonDbGV3oOcOE6s.png" alt=""><figcaption></figcaption></figure>
 
-## Recall Efektleri
+#### Recall Efektleri
 
-**Recall**, Sosaria’da hızlı seyahat etmek isteyen maceracıların en sık başvurduğu büyülerden biridir.
+<mark style="color:red;">**Recall**</mark>, Sosaria’da hızlı seyahat etmek isteyen maceracıların en sık başvurduğu büyülerden biridir.
 
 Nimloth Donate sistemi sayesinde bu büyünün görsel efektlerini özelleştirerek teleport anını çok daha etkileyici bir görünüme kavuşturabilirsiniz.
 
@@ -250,33 +250,59 @@ Yapılan tüm değişiklikler yalnızca görseldir ve büyünün çalışma şek
 
 Aşağıda Recall büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
-**Astral Spark**
+<p align="center"><mark style="color:red;"><strong>Astral Spark</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/A1tcTAbDU9bKCiIm0ZSDSbYqqhQNiVWoMZ2UPAS6.gif)
+<figure><img src="../.gitbook/assets/A1tcTAbDU9bKCiIm0ZSDSbYqqhQNiVWoMZ2UPAS6.gif" alt=""><figcaption></figcaption></figure>
 
-**Astral Spark**
+<p align="center"><mark style="color:red;"><strong>Astral Dust</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/cRLO9YmCI2vytUr2Tg92r8LpKRIPJEp3ali955Zm.gif)
+<figure><img src="../.gitbook/assets/cRLO9YmCI2vytUr2Tg92r8LpKRIPJEp3ali955Zm.gif" alt=""><figcaption></figcaption></figure>
 
-**Stellar Ring**
+<p align="center"><mark style="color:red;"><strong>Stellar Ring</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/OzXsgNF5z6ef2LujWhkbczotvuc4qexYxdaF4BjX.gif)
+<figure><img src="../.gitbook/assets/OzXsgNF5z6ef2LujWhkbczotvuc4qexYxdaF4BjX.gif" alt=""><figcaption></figcaption></figure>
 
-**Stellar Harmony**
+<p align="center"><mark style="color:red;"><strong>Stellar Harmony</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ri9QDF7q1BB06zGnAeuXlpGpaLsVzvPGopWyQWik.gif)
+<figure><img src="../.gitbook/assets/ri9QDF7q1BB06zGnAeuXlpGpaLsVzvPGopWyQWik.gif" alt=""><figcaption></figcaption></figure>
 
-**Viridian Vortex**
+<p align="center"><mark style="color:red;"><strong>Viridian Vortex</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kgGQo05QaFxvb0zmeB7KVIpYy2Q2DztLNzhvSsBX.gif)
+<figure><img src="../.gitbook/assets/kgGQo05QaFxvb0zmeB7KVIpYy2Q2DztLNzhvSsBX.gif" alt=""><figcaption></figcaption></figure>
 
-**Ember Ring**
+<p align="center"><mark style="color:red;"><strong>Ember Ring</strong></mark></p>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/eIbB28ZrM1ZBEz5isQnl12tENjM1zbwh8WtGF7hx.gif)
+<figure><img src="../.gitbook/assets/eIbB28ZrM1ZBEz5isQnl12tENjM1zbwh8WtGF7hx.gif" alt=""><figcaption></figcaption></figure>
 
-## Blueprint
+#### Lightning Efektleri
 
-Donate sistemi içerisinde yer alan bir diğer özel içerik ise Blueprintlerdir.
+<p align="center"><mark style="color:red;"><strong>Astral Lightning</strong></mark></p>
+
+<p align="center"></p>
+
+<p align="center"><mark style="color:red;"><strong>Celestial Lightning</strong></mark></p>
+
+<p align="center"></p>
+
+<p align="center"><mark style="color:red;"><strong>Aether Lance</strong></mark></p>
+
+<p align="center"></p>
+
+<p align="center"><mark style="color:red;"><strong>Stormbreaker</strong></mark></p>
+
+<p align="center"></p>
+
+<p align="center"><mark style="color:red;"><strong>Crimson Tempest</strong></mark></p>
+
+<p align="center"></p>
+
+<p align="center"><mark style="color:red;"><strong>Azure Tempest</strong></mark></p>
+
+<p align="center"></p>
+
+### Blueprint
+
+Donate sistemi içerisinde yer alan bir diğer özel içerik ise [<mark style="color:red;">**Blueprintler**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi)dir.
 
 Donate üzerinden çeşitli Blueprint Bundle paketlerini satın alarak özel eşya tariflerinin üretim kilidini açabilirsiniz.
 
@@ -286,7 +312,7 @@ Blueprintler, karakterlerinize özel üretim uzmanlıkları kazandırmanıza ola
 
 Donate sistemi üzerinden elde edebileceğiniz Blueprintler şu şekildedir:
 
-**Animal Lamps Blueprint Bundle**
+#### **Animal Lamps Blueprint Bundle**
 
 Animal Lamps Blueprint Bundle, yaşam alanlarınızı daha özgün hale getirmenizi sağlayan özel dekoratif aydınlatma üretimlerini içerir.
 
