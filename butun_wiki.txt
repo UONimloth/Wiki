@@ -209,7 +209,7 @@
 
 # Horse
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ###
 
@@ -2020,7 +2020,7 @@ Bu iki etmen sayesinde, hasat işlemini yalnızca ürün toplamak için değil, 
 
 ## Arı Kovanları (Beehive)
 
-Farming seviyeniz <mark style="color:red;">**100**</mark> olduğunda arı kovanı yerleştirebilirsiniz. Kovan, ekim limitinizden <mark style="color:red;">**5 alan**</mark> kullanır.&#x20;
+Farming seviyeniz <mark style="color:red;">**100**</mark> olduğunda arı kovanı yerleştirebilirsiniz. Kovan, ekim limitinizden <mark style="color:red;">**5 alan**</mark> kullanır.
 
 Bitki ekiminde olduğu gibi, kovayı çantanızdayken kullanıp uygun bir toprak alanını hedefleyerek yerleştirme işlemini başlatabilirsiniz. Kovanlar başka bir tohumun veya kovanın bulunduğu alana yerleştirilemez.
 
@@ -2030,7 +2030,7 @@ Beehive yapısı ağaçlar ile benzerlik göstermektedir. İlk yerleştirildiği
 
 Eğer 1 saat sonunda <mark style="color:red;">**sağlık durumu 50 ye çıkmazsa**</mark> oğul verme aşaması baştan başlar. Toplamda 2 defa oğul verme aşaması başarısız olursa kovan yok olur.
 
-<figure><img src="../.gitbook/assets/image (510).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (507).png" alt=""><figcaption></figcaption></figure>
 
 Kovanınıza bitkilerde olduğu gibi su verebilir, ayrıca <mark style="color:red;">**Pitcher Honey Syrup**</mark> kullanarak şurup ekleyebilirsiniz. Honey Syrup isimli eşyayı Farmer vendorlardan satın alabilirsiniz.
 
@@ -2052,9 +2052,9 @@ Sağım yapmak için <mark style="color:red;">**Empty Tub**</mark> kullanarak bi
 
 Sağım başarılı olduğunda elde edeceğiniz süt miktarı Animallore yeteneğinize göre artış gösterecektir. Eğer Animallore yeteneğiniz yoksa <mark style="color:red;">**10 litre**</mark>, varsa <mark style="color:red;">**15 litreye kadar**</mark> süt elde edebilirsiniz
 
-<figure><img src="../.gitbook/assets/image (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/milking.gif" alt=""><figcaption></figcaption></figure>
 
-Aynı inek, sağıldıktan sonra <mark style="color:red;">**10 dakika**</mark> boyunca tekrar sağılamaz.&#x20;
+Aynı inek, sağıldıktan sonra <mark style="color:red;">**10 dakika**</mark> boyunca tekrar sağılamaz.
 
 Milk Tub'a doldurmuş olduğunuz sütleri Provis vendordan aldığınız Glass Pitcher lara doldurup eşya üretmeye başlayabilirsiniz.
 
@@ -3632,27 +3632,15 @@ Aşağıda Recall büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
 <p align="center"><mark style="color:red;"><strong>Astral Lightning</strong></mark></p>
 
-<p align="center"></p>
-
 <p align="center"><mark style="color:red;"><strong>Celestial Lightning</strong></mark></p>
-
-<p align="center"></p>
 
 <p align="center"><mark style="color:red;"><strong>Aether Lance</strong></mark></p>
 
-<p align="center"></p>
-
 <p align="center"><mark style="color:red;"><strong>Stormbreaker</strong></mark></p>
-
-<p align="center"></p>
 
 <p align="center"><mark style="color:red;"><strong>Crimson Tempest</strong></mark></p>
 
-<p align="center"></p>
-
 <p align="center"><mark style="color:red;"><strong>Azure Tempest</strong></mark></p>
-
-<p align="center"></p>
 
 ### Blueprint
 
@@ -3690,7 +3678,7 @@ Farklı tasarım ve temalara sahip bu heykeller, evlerinize, bahçelerinize veya
 
 <figure><img src="../.gitbook/assets/CEDYuyOLztkfM9FDn8p9a5IIkhtE8hV0xSegajdS.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mvfAFRzCa421UK9d2e3cFtkjGGJbVoQp88LRa335 (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/mvfAFRzCa421UK9d2e3cFtkjGGJbVoQp88LRa335.gif" alt=""><figcaption></figcaption></figure>
 
 #### **Deco Shields Blueprint Bundle**
 
@@ -3921,7 +3909,7 @@ Günlük görevlerinizin yanı sıra mevcut sıralamayı da arayüzde bulunan <m
 
 Bu menü üzerinden toplam puanınızı ve güncel sıralamayı takip edebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Günlük Görev Yaratıkları
 
@@ -5892,7 +5880,7 @@ Bir eşya arıyorsanız istediğiniz özellikleri ve ödemek istediğiniz tutar�
 
 Sisteme bankalarda bulunan <mark style="color:red;">**Sipariş Panoları**</mark> üzerinden ulaşabilirsiniz. Panoda <mark style="color:red;">**Siparişler**</mark>, <mark style="color:red;">**Oluştur**</mark> ve <mark style="color:red;">**Siparişlerim**</mark> olmak üzere üç sekme bulunur.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Siparişler
 
@@ -9245,7 +9233,7 @@ Bir mini oyun veya turnuva başlayacağı zaman sunucu genelinde duyuru yapılı
 
 Katılmak için `.etkinlik` komutunu yazın ve açılan ekranda <mark style="color:red;">**Katıl**</mark> butonuna tıklayın. Bu ekranda etkinliğin adını, o ana kadarki katılımcı sayısını, kalan süreyi ve katılım ücretini görebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Mini oyunlara katılım ücreti <mark style="color:red;">**25.000 GP**</mark>, PvP Turnuvası’na katılım ücreti ise <mark style="color:red;">**250.000 GP**</mark>’dir. Katılım ücreti bankanızdan tahsil edilir.
 
@@ -10219,7 +10207,7 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 
 ### **Loot Bilgisi**
 
-<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>15000-20000</td></tr><tr><td>Mage Robe Malzemesi</td><td>%33</td></tr><tr><td>Faster Casting Scroll</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%14</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>15000-20000</td></tr><tr><td>Mage Robe Malzemesi</td><td>%33</td></tr><tr><td>Faster Casting Scroll</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%10</td></tr></tbody></table>
 
 
 --- Dosya: ./yaratiklar/exodus-demon.md ---
@@ -10239,7 +10227,7 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 
 ### **Loot Bilgisi**
 
-<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>15000-20000</td></tr><tr><td>Mage Robe Malzemesi</td><td>%33</td></tr><tr><td>Faster Casting Scroll</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%14</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>15000-20000</td></tr><tr><td>Mage Robe Malzemesi</td><td>%33</td></tr><tr><td>Faster Casting Scroll</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%10</td></tr></tbody></table>
 
 
 --- Dosya: ./yaratiklar/bone-demon.md ---
@@ -10307,13 +10295,34 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 
 ### **Loot Bilgisi**
 
-<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>12000-15000</td></tr><tr><td>Blackrock Ingot</td><td>4-6</td></tr><tr><td>Golem Parts</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%14</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>12000-15000</td></tr><tr><td>Blackrock Ingot</td><td>4-6</td></tr><tr><td>Golem Parts</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%10</td></tr></tbody></table>
 
 
 --- Dosya: ./yaratiklar/page-2.md ---
 
-# Page 2
+# Pyros
 
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+### **Genel Bilgi**
+
+| STR                   | 1600-1800   |
+| --------------------- | ----------- |
+| Achievement Rakamları | 10-100-2000 |
+| Achievement Title     | TBD         |
+| Poison Resist         | Var         |
+| Armor                 | 90          |
+
+### **Loot Bilgisi**
+
+| Gold                  | 15000-20000 |
+| --------------------- | ----------- |
+| Mage Robe Malzemesi   | %33         |
+| Dragon Hide           | %33         |
+| Faster Casting Scroll | %25         |
+| +15 Silah             | %25         |
+| Runebook Linker       | %10         |
+| Fire Core             | %10         |
 
 
 --- Dosya: ./yaratiklar/crimson-dragon.md ---
@@ -10339,7 +10348,9 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 | Dragon Hide           | %33         |
 | Faster Casting Scroll | %25         |
 | +15 Silah             | %25         |
-| Runebook Linker       | %14         |
+| Runebook Linker       | %10         |
+|                       |             |
+
 
 
 --- Dosya: ./yaratiklar/README.md ---
@@ -10431,7 +10442,7 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 | Dragon Hide           | %33         |
 | Faster Casting Scroll | %25         |
 | +15 Silah             | %25         |
-| Runebook Linker       | %14         |
+| Runebook Linker       | %10         |
 
 
 --- Dosya: ./yaratiklar/medusa.md ---
@@ -10535,7 +10546,7 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 | Dragon Hide           | %33         |
 | Faster Casting Scroll | %25         |
 | +15 Silah             | %25         |
-| Runebook Linker       | %14         |
+| Runebook Linker       | %10         |
 
 
 --- Dosya: ./yaratiklar/page-3.md ---
@@ -10585,7 +10596,7 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 
 ### **Loot Bilgisi**
 
-<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>15000-20000</td></tr><tr><td>Mage Robe Malzemesi</td><td>%33</td></tr><tr><td>Faster Casting Scroll</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%14</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>15000-20000</td></tr><tr><td>Mage Robe Malzemesi</td><td>%33</td></tr><tr><td>Faster Casting Scroll</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%10</td></tr></tbody></table>
 
 
 --- Dosya: ./guncelleme-notlari/agustos-2026/13.08.2026-guncellemeleri.md ---
@@ -11921,7 +11932,7 @@ Fiyat güncellemesi sonrasında Blacksmith görevlerinden alacağınız XP mikta
 * Blacksmith craft görevlerine Verite set parçaları eklendi
 * Cooking yeteneği için Craft görevleri eklendi. Cook vendorlara gorev yazarak görev alabilirsiniz
 
-Cooking yeteneği için alınan görevler Gather görevleri ile aynı mantıkta çalışmaktadır \
+Cooking yeteneği için alınan görevler Gather görevleri ile aynı mantıkta çalışmaktadır\
 Deed'e tıkladığınızda bir Eşya Ekle butonu olmayacaktır. Üretilen eşya Premium şartı aranmaksızın görevinize otomatik olarak eklenecektir
 
 <figure><img src="../../.gitbook/assets/image (480).png" alt=""><figcaption></figcaption></figure>
@@ -11930,33 +11941,33 @@ Deed'e tıkladığınızda bir Eşya Ekle butonu olmayacaktır. Üretilen eşya 
 
 Diğer Pack binekler gibi binmek için Gatherer Mastery ihtiyacı bulunmaktadır
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
 * Hair Stylist güncellendi
 
-Artık saç ve sakal seçerken saçsız veya sakalsız da seçim yapabiliyorsunuz \
+Artık saç ve sakal seçerken saçsız veya sakalsız da seçim yapabiliyorsunuz\
 Boya sekmesinden 32 farklı rengi seçip karakteriniz üzerinde önizleme yapıp seçim yapabilirsiniz. Saç boyama ücreti 25.000 altındır
 
 * Disguise kit eklendi. Provisoner vendordan 28750 gold karşılığında satın alabilirsiniz
 
-Eşyayı kullandığınızda saç ve sakal tasarımını seçebilirsiniz \
-Renk sekmesinde ise karakterin ten rengi, saç rengi ve sakal rengini seçebilirsiniz \
-Dilerseniz Rastgele butonuna basarak rastgele bir görünüm de seçebilirsiniz \
-Disguise kit kullanıldıktan sonra karakterinizin İsmi, görüntüsü, fame-karma değeri ve Title'ı 2 saatliğine değişecektir \
+Eşyayı kullandığınızda saç ve sakal tasarımını seçebilirsiniz\
+Renk sekmesinde ise karakterin ten rengi, saç rengi ve sakal rengini seçebilirsiniz\
+Dilerseniz Rastgele butonuna basarak rastgele bir görünüm de seçebilirsiniz\
+Disguise kit kullanıldıktan sonra karakterinizin İsmi, görüntüsü, fame-karma değeri ve Title'ı 2 saatliğine değişecektir\
 2 saatlik süre devam ederken tekrar deed satın alıp kullanarak bu özellikleri tekrar değiştirebilirsiniz
 
 {% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FLAwtOylLHLNrMGe13wwZ%2Fdisguise%20kit.mp4?alt=media&token=0d60f82d-da1c-4abd-9310-636d8da63ba1" %}
 
 * House Keyring'e anahtarı eklenen evlerin durumunu görüntüleme eklendi. Artık keyring üzerinden de evlerin durumlarını takip edebilirsiniz
 
-Eğer evin Dökülüyor veya Yıkılmak Üzere durumunda ise yazı kırmızı renkte olacak \
+Eğer evin Dökülüyor veya Yıkılmak Üzere durumunda ise yazı kırmızı renkte olacak\
 Hangi durumda evin yıkılmasına ne kadar süre kaldığını alttaki linkten görüntüleyebilirsiniz <a href="https://nimloth-uo.gitbook.io/wiki/sistemler/ev-sistemi#ev-tabelasi-ve-kalan-gunler" target="_blank">https://nimloth-uo.gitbook.io/wiki/sistemler/ev-sistemi#ev-tabelasi-ve-kalan-gunler</a>
 
-<figure><img src="../../.gitbook/assets/image (481).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (471).png" alt=""><figcaption></figcaption></figure>
 
 * Gate Travel büyülerinde satın alınan ek efektler ile ilgili yapısal güncelleme yapıldı
 
-Önceden Gate Travel büyü efekti farklı olsa bile gate summon aşamasında mavi gate efekti gözükmekteydi \
+Önceden Gate Travel büyü efekti farklı olsa bile gate summon aşamasında mavi gate efekti gözükmekteydi\
 Güncelleme sonrasında kullanılan büyü efektine göre açılma efekti gösterilmekte
 
 {% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FxPGLTm93LaACy0ZLIem1%2Fgate_new.mp4?alt=media&token=8544dd55-9c49-4b4a-8adf-a31385015b59" %}
@@ -11977,7 +11988,7 @@ Bu sekme üzerinden alışan siparişlere istinaden yaptığınız satışları 
 
 * Architect vendora Deed of Reorientation eklendi
 
-Bu eşyayı kullanarak evlerinizin yönünü değiştirebilirsiniz. Kurulu evlerde kullanılamaz, ev deed halinde olmalı \
+Bu eşyayı kullanarak evlerinizin yönünü değiştirebilirsiniz. Kurulu evlerde kullanılamaz, ev deed halinde olmalı\
 Şu an için sadece Small House kategorisindeki evler üzerinde kullanılabilmekte
 
 <figure><img src="../../.gitbook/assets/image (491).png" alt=""><figcaption></figcaption></figure>
@@ -13389,7 +13400,7 @@ Eşyaları taşıma ve bırakma işlemleri sırasında oluşan eşya bırakma se
 
 Tooltip sekmesi, oyun içerisinde bir eşyanın veya nesnenin üzerine geldiğinizde görüntülenen bilgi pencerelerinin davranışını ve görünümünü düzenlemenizi sağlar. Tooltiplerin gösterilme süresini, boyutunu, arka plan saydamlığını ve yazı tipini bu bölümden değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Use Tooltip**
 
@@ -13512,7 +13523,7 @@ Alt bölümde ise farklı konuşma ve mesaj türlerinde kullanılacak renkleri a
 
 Renk kutularına tıklayarak ilgili mesaj türünde kullanılmasını istediğiniz rengi değiştirebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Macro Ayarları
 
@@ -13912,7 +13923,7 @@ General sekmesi, oyunun genel kullanım davranışlarını düzenleyebileceğini
 
 > <mark style="color:red;">**Not:**</mark> <mark style="color:red;">Kırmızı renkle gösterilen ayarlar UO:Nimloth tarafından belirlenmektedir ve oyuncular tarafından değiştirilemez.</mark>
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Options Menu Font Hue**
 
@@ -14401,7 +14412,7 @@ Bilgi alanında hangi verinin görüntüleneceğini belirler. Açılır menü ü
 
 Containers sekmesi, oyun içerisindeki çanta ve konteynerlerin görünümünü ve kullanım davranışlarını özelleştirmenizi sağlar. Konteyner boyutlarını, eşya görünümlerini, sürükle-bırak işlemlerini ve pencere konumlarını bu bölümden düzenleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Select Character Backpack Style
 
@@ -16925,7 +16936,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Small Sloop
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -17435,7 +17446,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Paintable Small Dragon Ship
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -17581,7 +17592,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
 
 # Paintable Small Ship
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **Yapımı İçin Gerekenler**
 
@@ -21269,7 +21280,7 @@ Bu eşya sayesinde, elinizde biriken fazla [<mark style="color:red;">**Blueprint
 
 Sistemin amacı, değer kazandırmakta zorlanan düşük seviye blueprintlerin anlamlı bir şekilde değerlendirilmesini sağlamaktır.
 
-<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9.png" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Çalışır?
 
@@ -21277,13 +21288,13 @@ Yeni bir blueprint üretmek için 6 adet blueprint eklemeniz gerekmektedir.
 
 Blueprint eklemek için <mark style="color:red;">**"+"**</mark> butonuna tıklayarak Blueprintleri tek tek ekleyebilir veya <mark style="color:red;">**"Çantadan Al"**</mark> butonuna basarak çantanızda bulunan tüm Blueprintleri otomatik olarak ekleyebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd.png" alt=""><figcaption></figcaption></figure>
 
 ## Blueprint Çıkartma
 
