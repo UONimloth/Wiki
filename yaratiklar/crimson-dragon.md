@@ -19,4 +19,6 @@
 | Dragon Hide           | %33         |
 | Faster Casting Scroll | %25         |
 | +15 Silah             | %25         |
-| Runebook Linker       | %14         |
+| Runebook Linker       | %10         |
+|                       |             |
+

@@ -236,7 +236,7 @@ Bu iki etmen sayesinde, hasat işlemini yalnızca ürün toplamak için değil, 
 
 ## Arı Kovanları (Beehive)
 
-Farming seviyeniz <mark style="color:red;">**100**</mark> olduğunda arı kovanı yerleştirebilirsiniz. Kovan, ekim limitinizden <mark style="color:red;">**5 alan**</mark> kullanır.&#x20;
+Farming seviyeniz <mark style="color:red;">**100**</mark> olduğunda arı kovanı yerleştirebilirsiniz. Kovan, ekim limitinizden <mark style="color:red;">**5 alan**</mark> kullanır.
 
 Bitki ekiminde olduğu gibi, kovayı çantanızdayken kullanıp uygun bir toprak alanını hedefleyerek yerleştirme işlemini başlatabilirsiniz. Kovanlar başka bir tohumun veya kovanın bulunduğu alana yerleştirilemez.
 
@@ -246,7 +246,7 @@ Beehive yapısı ağaçlar ile benzerlik göstermektedir. İlk yerleştirildiği
 
 Eğer 1 saat sonunda <mark style="color:red;">**sağlık durumu 50 ye çıkmazsa**</mark> oğul verme aşaması baştan başlar. Toplamda 2 defa oğul verme aşaması başarısız olursa kovan yok olur.
 
-<figure><img src="../.gitbook/assets/image (510).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (507).png" alt=""><figcaption></figcaption></figure>
 
 Kovanınıza bitkilerde olduğu gibi su verebilir, ayrıca <mark style="color:red;">**Pitcher Honey Syrup**</mark> kullanarak şurup ekleyebilirsiniz. Honey Syrup isimli eşyayı Farmer vendorlardan satın alabilirsiniz.
 
@@ -268,9 +268,9 @@ Sağım yapmak için <mark style="color:red;">**Empty Tub**</mark> kullanarak bi
 
 Sağım başarılı olduğunda elde edeceğiniz süt miktarı Animallore yeteneğinize göre artış gösterecektir. Eğer Animallore yeteneğiniz yoksa <mark style="color:red;">**10 litre**</mark>, varsa <mark style="color:red;">**15 litreye kadar**</mark> süt elde edebilirsiniz
 
-<figure><img src="../.gitbook/assets/image (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/milking.gif" alt=""><figcaption></figcaption></figure>
 
-Aynı inek, sağıldıktan sonra <mark style="color:red;">**10 dakika**</mark> boyunca tekrar sağılamaz.&#x20;
+Aynı inek, sağıldıktan sonra <mark style="color:red;">**10 dakika**</mark> boyunca tekrar sağılamaz.
 
 Milk Tub'a doldurmuş olduğunuz sütleri Provis vendordan aldığınız Glass Pitcher lara doldurup eşya üretmeye başlayabilirsiniz.
 

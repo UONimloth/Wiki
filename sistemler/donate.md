@@ -278,27 +278,15 @@ Aşağıda Recall büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
 <p align="center"><mark style="color:red;"><strong>Astral Lightning</strong></mark></p>
 
-<p align="center"></p>
-
 <p align="center"><mark style="color:red;"><strong>Celestial Lightning</strong></mark></p>
-
-<p align="center"></p>
 
 <p align="center"><mark style="color:red;"><strong>Aether Lance</strong></mark></p>
 
-<p align="center"></p>
-
 <p align="center"><mark style="color:red;"><strong>Stormbreaker</strong></mark></p>
-
-<p align="center"></p>
 
 <p align="center"><mark style="color:red;"><strong>Crimson Tempest</strong></mark></p>
 
-<p align="center"></p>
-
 <p align="center"><mark style="color:red;"><strong>Azure Tempest</strong></mark></p>
-
-<p align="center"></p>
 
 ### Blueprint
 
@@ -336,7 +324,7 @@ Farklı tasarım ve temalara sahip bu heykeller, evlerinize, bahçelerinize veya
 
 <figure><img src="../.gitbook/assets/CEDYuyOLztkfM9FDn8p9a5IIkhtE8hV0xSegajdS.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mvfAFRzCa421UK9d2e3cFtkjGGJbVoQp88LRa335 (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/mvfAFRzCa421UK9d2e3cFtkjGGJbVoQp88LRa335.gif" alt=""><figcaption></figcaption></figure>
 
 #### **Deco Shields Blueprint Bundle**
 

@@ -6,7 +6,7 @@ Bu eşya sayesinde, elinizde biriken fazla [<mark style="color:red;">**Blueprint
 
 Sistemin amacı, değer kazandırmakta zorlanan düşük seviye blueprintlerin anlamlı bir şekilde değerlendirilmesini sağlamaktır.
 
-<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9.png" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Çalışır?
 
@@ -14,13 +14,13 @@ Yeni bir blueprint üretmek için 6 adet blueprint eklemeniz gerekmektedir.
 
 Blueprint eklemek için <mark style="color:red;">**"+"**</mark> butonuna tıklayarak Blueprintleri tek tek ekleyebilir veya <mark style="color:red;">**"Çantadan Al"**</mark> butonuna basarak çantanızda bulunan tüm Blueprintleri otomatik olarak ekleyebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/M8cM3PtmyCOOJx4NSG2gwjkiJrCC5umv2narMME4.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Epjx0cNRxOSJpI4Zb5fnKmGvStN8pNxNTteCnTsa.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/PXFeckwd8da4t1lGux3LAbMhEArVWeA1E9RwVTou.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd.png" alt=""><figcaption></figcaption></figure>
 
 ## Blueprint Çıkartma
 
