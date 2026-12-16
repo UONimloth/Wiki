@@ -10519,8 +10519,29 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 
 --- Dosya: ./yaratiklar/page-1.md ---
 
-# Page 1
+# Khal Ankur
 
+<figure><img src="../.gitbook/assets/image (481).png" alt=""><figcaption></figcaption></figure>
+
+### **Genel Bilgi**
+
+| STR                   | 1600-1800   |
+| --------------------- | ----------- |
+| Achievement Rakamları | 10-100-2000 |
+| Achievement Title     | TBD         |
+| Poison Resist         | Var         |
+| Armor                 | 90          |
+
+### **Loot Bilgisi**
+
+| Gold                  | 15000-20000 |
+| --------------------- | ----------- |
+| Mage Robe Malzemesi   | %33         |
+| Dragon Hide           | %33         |
+| Faster Casting Scroll | %25         |
+| +15 Silah             | %25         |
+| Runebook Linker       | %10         |
+| Spirit Core           | %10         |
 
 
 --- Dosya: ./yaratiklar/stygian-dragon.md ---
@@ -10551,8 +10572,27 @@ Doğayı keşfetmeye, kaynak toplamaya ve zanaatkâr dünyasında yerinizi güç
 
 --- Dosya: ./yaratiklar/page-3.md ---
 
-# Page 3
+# Hydros
 
+<figure><img src="../.gitbook/assets/image (509).png" alt=""><figcaption></figcaption></figure>
+
+### **Genel Bilgi**
+
+| STR                   | 1300-1500   |
+| --------------------- | ----------- |
+| Achievement Rakamları | 25-250-5000 |
+| Achievement Title     | TBD         |
+| Poison Resist         | Var         |
+| Armor                 | 65          |
+
+### **Loot Bilgisi**
+
+| Gold                  | 10000-14000 |
+| --------------------- | ----------- |
+| Faster Casting Scroll | %33         |
+| Mage Robe Malzemesi   | %25         |
+| +12 Silah             | %25         |
+| Water Core            | %10         |
 
 
 --- Dosya: ./yaratiklar/golem.md ---
@@ -16305,6 +16345,7 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
   * [Pyros](yaratiklar/page-2.md)
   * [Ancient Wyrm](yaratiklar/ancient-wyrm.md)
   * [Balron](yaratiklar/balron.md)
+  * [Hydros](yaratiklar/page-3.md)
   * [Nordomir](yaratiklar/nordomir.md)
   * [Primeval Lich](yaratiklar/primeval-lich.md)
   * [Chief Paroxysmus](yaratiklar/chief-paroxysmus.md)
@@ -16312,7 +16353,6 @@ Karşılaşabileceğiniz yaratıkları ve özelliklerini inceleyerek av öncesin
   * [Osiredon](yaratiklar/osiredon.md)
   * [Slasher of Veils](yaratiklar/slasher-of-veils.md)
   * [Bone Demon](yaratiklar/bone-demon.md)
-  * [Hydros](yaratiklar/page-3.md)
   * [Stratos](yaratiklar/page-4.md)
   * [Rising Colossus](yaratiklar/page-5.md)
   * [Golem](yaratiklar/golem.md)
