@@ -4,12 +4,12 @@
 
 ### **Genel Bilgi**
 
-| STR                   | 1300-1500   |
-| --------------------- | ----------- |
-| Achievement Rakamları | 25-250-5000 |
-| Achievement Title     | TBD         |
-| Poison Resist         | Var         |
-| Armor                 | 65          |
+| STR                   | 1300-1500       |
+| --------------------- | --------------- |
+| Achievement Rakamları | 25-250-5000     |
+| Achievement Title     | The Tidebreaker |
+| Poison Resist         | Var             |
+| Armor                 | 75              |
 
 ### **Loot Bilgisi**
 

@@ -4,12 +4,12 @@
 
 ### **Genel Bilgi**
 
-| STR                   | 1600-1800   |
-| --------------------- | ----------- |
-| Achievement Rakamları | 10-100-2000 |
-| Achievement Title     | TBD         |
-| Poison Resist         | Var         |
-| Armor                 | 90          |
+| STR                   | 1600-1800           |
+| --------------------- | ------------------- |
+| Achievement Rakamları | 10-100-2000         |
+| Achievement Title     | Flame of the Fallen |
+| Poison Resist         | Var                 |
+| Armor                 | 90                  |
 
 ### **Loot Bilgisi**
 
