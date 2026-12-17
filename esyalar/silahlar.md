@@ -58,7 +58,7 @@
 
 ## Yew Bow
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SdYcyhRc5GAddvq3OsoUp53ae450VQFQp5Dnc45e.png)
+<figure><img src="../.gitbook/assets/SdYcyhRc5GAddvq3OsoUp53ae450VQFQp5Dnc45e.png" alt=""><figcaption></figcaption></figure>
 
 Yew Bow, tamamen PvM odaklı özel bir uzun yay tipidir. Sadece yaratıklar ve hayvanlar üzerinde kullanılabilmekte olup, <mark style="color:red;">**oyunculara karşı kullanılamaz**</mark>.
 

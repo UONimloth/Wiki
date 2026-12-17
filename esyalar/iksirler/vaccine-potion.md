@@ -1,6 +1,6 @@
 # Vaccine Potion
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sWwRqVxIxwsRyJDubvjyL96XvHfdQDWL44cbQSO5.png)
+<figure><img src="../../.gitbook/assets/sWwRqVxIxwsRyJDubvjyL96XvHfdQDWL44cbQSO5.png" alt=""><figcaption></figcaption></figure>
 
 Vaccine Potion, [<mark style="color:red;">**Farming**</mark>](https://nimloth-uo.gitbook.io/wiki/yetenekler/farming) yeteneği ile yetiştirdiğiniz bitkileri ve arı kovanlarını hastalıklara karşı korumanızı sağlayan önemli bir yardımcı eşyadır.
 
