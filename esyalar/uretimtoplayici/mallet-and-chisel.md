@@ -25,3 +25,5 @@ Taş işçiliğinde kullanılan bu özel araç sayesinde, yapı ve dekorasyon am
 <figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption></figcaption></figure>

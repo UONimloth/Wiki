@@ -1,6 +1,6 @@
 # Watering Can
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Dmk0Jg4juX00A1a2i7K3iWJakWq0FdNPb3emPS2N.png)
+<figure><img src="../../.gitbook/assets/Dmk0Jg4juX00A1a2i7K3iWJakWq0FdNPb3emPS2N.png" alt=""><figcaption></figcaption></figure>
 
 Farming sürecinizi daha verimli ve pratik hâle getirmek ister misiniz?
 
@@ -40,7 +40,7 @@ Watering Can ile yapılan sulamalarda <mark style="color:red;">**başarısızlı
 
 Şartlar sağlandığı sürece her sulama işlemi kesin olarak başarılı olur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/14tWPfx4DnJlx0QH7Y375jkI1Z4cFWvdhKX0JzZC.gif)
+<figure><img src="../../.gitbook/assets/14tWPfx4DnJlx0QH7Y375jkI1Z4cFWvdhKX0JzZC.gif" alt=""><figcaption></figcaption></figure>
 
 ## Dikkat Edilmesi Gerekenler
 
