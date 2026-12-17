@@ -12,23 +12,23 @@ Toplamda <mark style="color:red;">**5 farklı Magical Robe**</mark> bulunmaktad�
 
 • Defense Robe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/e7T4AGLiWPTaHp56ej8J3j57DGcLWh8PQo2SnleO.png)
+<figure><img src="../../.gitbook/assets/e7T4AGLiWPTaHp56ej8J3j57DGcLWh8PQo2SnleO.png" alt=""><figcaption></figcaption></figure>
 
 • Guarding Robe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0FbFKLZAJ4bCQv0JamJ2SWk9b4KfhFRyv3CupKbs.png)
+<figure><img src="../../.gitbook/assets/0FbFKLZAJ4bCQv0JamJ2SWk9b4KfhFRyv3CupKbs.png" alt=""><figcaption></figcaption></figure>
 
 • Hardening Robe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UgJQgCHTdiuEKAhFNMW0BlBDz5RCJCZWUfUojsNn.png)
+<figure><img src="../../.gitbook/assets/UgJQgCHTdiuEKAhFNMW0BlBDz5RCJCZWUfUojsNn.png" alt=""><figcaption></figcaption></figure>
 
 • Fortification Robe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/B2de0rsHfvN43t8f6MluwhEJhbmVrsKNbtMXSuWP.png)
+<figure><img src="../../.gitbook/assets/B2de0rsHfvN43t8f6MluwhEJhbmVrsKNbtMXSuWP.png" alt=""><figcaption></figcaption></figure>
 
 • Invulnerability Robe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/RwLehBXdJLvrx8ebzqvCsg0Q21JUzcCviuHjOBiX.png)
+<figure><img src="../../.gitbook/assets/RwLehBXdJLvrx8ebzqvCsg0Q21JUzcCviuHjOBiX.png" alt=""><figcaption></figcaption></figure>
 
 ## Gereken Yetenekler
 

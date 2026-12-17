@@ -8,9 +8,9 @@ Bu robe'u giyebilmek için Magery ve Evaluating Intelligence yetenekleriniz en a
 
 <mark style="color:red;">**Savaş yeteneği olan karakterler tarafından giyilemez**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/TJrWqaEBqBaMyzRJQi4UsxbwUGW5XQdnKaMU9Kqg.png)
+<figure><img src="../../.gitbook/assets/TJrWqaEBqBaMyzRJQi4UsxbwUGW5XQdnKaMU9Kqg.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jFomKIRFPj3zXjCEYFYIQq8nW0a93fnvW1xBYK1l.png)
+<figure><img src="../../.gitbook/assets/jFomKIRFPj3zXjCEYFYIQq8nW0a93fnvW1xBYK1l.png" alt=""><figcaption></figcaption></figure>
 
 Robe’un temel işlevi, büyülerin <mark style="color:red;">**cast sürelerini ve freeze (donma)**</mark> sürelerini azaltmaktır.
 
@@ -75,13 +75,13 @@ Diğer oyuncular ise robe’a baktıklarında bu büyüleri göremezler. Böylec
 
 ## Spell Eraser Pen
 
+<figure><img src="../../.gitbook/assets/OcmCULcmT5R30dvqj11eEf18cgbtD73uhoziKq84.png" alt=""><figcaption></figcaption></figure>
+
 Büyülerin robe’dan kaldırılması için Spell Eraser Pen adı verilen özel bir eşya kullanılır.
 
 Bu eşyayı Mage vendorlardan <mark style="color:red;">**60.000**</mark> altın karşılığında satın alabilirsiniz.
 
 Bu eşya, robe’a eklenmiş büyüleri tek tek silebilir ve toplamda 5 şarj içerir. Şarjlar tükendiğinde, kalem işlevini yitirir.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/OcmCULcmT5R30dvqj11eEf18cgbtD73uhoziKq84.png)
 
 Kaleme çift tıkladığınızda, ekranda “Büyüyü çıkartmak istediğiniz robe’u seçin” uyarısı belirir.
 

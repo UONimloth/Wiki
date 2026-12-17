@@ -12,11 +12,11 @@ Wizard Robe, oyuncunun doğasına göre de farklılık gösterir:
 
 Eğer robe’u giyen oyuncu PK (Player Killer) statüsündeyse, robe’un görünümü karanlık bir aurayla değişir ve ismi <mark style="color:red;">**Dark Wizard Robe**</mark> olur. Bu durumda rengi de koyulaşır ve büyücünün karanlık eğilimlerini yansıtır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fLJmfB1K8SIMbGJyQ9WrCUHM1lQzvfPrtVTU9wbx.png)
+<figure><img src="../../.gitbook/assets/fLJmfB1K8SIMbGJyQ9WrCUHM1lQzvfPrtVTU9wbx.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UOLXqrwrOxcROG5xjTYhiLkgpHj2DxeLh6M06P2b.png)
+<figure><img src="../../.gitbook/assets/UOLXqrwrOxcROG5xjTYhiLkgpHj2DxeLh6M06P2b.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/OaJKQZP0GqiNCN5uhLGy4fwxVmv0SoMp2Vo9FOOC.png)
+<figure><img src="../../.gitbook/assets/OaJKQZP0GqiNCN5uhLGy4fwxVmv0SoMp2Vo9FOOC.png" alt=""><figcaption></figcaption></figure>
 
 Bu robe’un en önemli özelliği, <mark style="color:red;">**1. sayfa büyülerinden etkilenmemesidir**</mark>**.**
 
@@ -28,7 +28,7 @@ Wizard Robe, giyen oyuncuya 7 armor sağlamaktadır
 
 Wizard Robe, Tailoring yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
-• <mark style="color:red;">**2**</mark>  [<mark style="color:red;">**Wizard Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/wizard-crystal)
+• <mark style="color:red;">**2**</mark> [<mark style="color:red;">**Wizard Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/wizard-crystal)
 
 • <mark style="color:red;">**4**</mark> [<mark style="color:red;">**Wizard Cloth**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/wizard-cloth)
 
