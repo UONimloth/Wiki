@@ -278,15 +278,27 @@ Aşağıda Recall büyüsü için kullanılabilecek efektleri görebilirsiniz.
 
 <p align="center"><mark style="color:red;"><strong>Astral Lightning</strong></mark></p>
 
+<figure><img src="../.gitbook/assets/lightning 1 (1).gif" alt=""><figcaption></figcaption></figure>
+
 <p align="center"><mark style="color:red;"><strong>Celestial Lightning</strong></mark></p>
+
+<figure><img src="../.gitbook/assets/lightning 2.gif" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><mark style="color:red;"><strong>Aether Lance</strong></mark></p>
 
+<figure><img src="../.gitbook/assets/lightning 3.gif" alt=""><figcaption></figcaption></figure>
+
 <p align="center"><mark style="color:red;"><strong>Stormbreaker</strong></mark></p>
+
+<figure><img src="../.gitbook/assets/lightning 4.gif" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><mark style="color:red;"><strong>Crimson Tempest</strong></mark></p>
 
+<figure><img src="../.gitbook/assets/lightning 5.gif" alt=""><figcaption></figcaption></figure>
+
 <p align="center"><mark style="color:red;"><strong>Azure Tempest</strong></mark></p>
+
+<figure><img src="../.gitbook/assets/lightning 6.gif" alt=""><figcaption></figcaption></figure>
 
 ### Blueprint
 
