@@ -12,7 +12,7 @@ Runebook seçildikten sonra ekrana bir bilgilendirme penceresi gelir. Bu pencere
 
 • Seçilen runebook’ta bulunan toplam rune sayısı
 
-• Rune başına kopyalama ücreti (10.000 altın)
+• Rune başına kopyalama ücreti (5.000 altın)
 
 • Toplam maliyet bilgisi görüntülenir.
 

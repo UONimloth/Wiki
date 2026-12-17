@@ -1,2 +1,0 @@
-# Random Mount Informer
-

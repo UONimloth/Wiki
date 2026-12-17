@@ -1,2 +1,0 @@
-# Sailor's Spyglass
-

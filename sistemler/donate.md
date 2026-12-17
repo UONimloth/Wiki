@@ -442,6 +442,8 @@ Sadece kıyafetler üzerinde kullanabileceğiniz bu özel renklere Donate üzeri
 
 Satın aldığınız Cloth Dye'lar size üretilmiş olarak verilecektir, ek olarak herhangi bir eşya ile üretimi gerekmemektedir.
 
+Satın alacağınız Cloth Dye'lar <mark style="color:red;">**10 kullanım hakkına**</mark> sahiptir.
+
 Donate sistemi üzerinden elde edebileceğiniz Cloth Dye'lar şu şekildedir:
 
 #### **Black Cloth Dye**
@@ -450,11 +452,9 @@ Black Cloth Dye, kumaş ekipman ve kıyafetlerinizi özel siyah tonlarıyla boya
 
 Bu boya yalnızca cloth türündeki eşyalar üzerinde kullanılabilir ve metal ya da farklı materyal türlerine uygulanamaz.
 
-Toplam 10 kullanım hakkına sahiptir
-
 Karakter görünümünü daha karanlık ve özgün bir stile dönüştürmek isteyen oyuncular için popüler özelleştirme seçeneklerinden biridir.
 
-<figure><img src="../.gitbook/assets/c1tA9PZ7DbtqJYfQbtWgDK1awDN0lkDihVIsU2Gh.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (526).png" alt=""><figcaption></figcaption></figure>
 
 #### **White Cloth Dye**
 
@@ -462,21 +462,79 @@ White Cloth Dye, kumaş ekipman ve kıyafetlerinizi özel beyaz tonlarıyla boya
 
 Bu boya yalnızca cloth türündeki eşyalar üzerinde kullanılabilir ve metal ya da farklı materyal türlerine uygulanamaz.
 
-Toplam 10 kullanım hakkına sahiptir
-
 Daha sade, temiz ve dikkat çekici bir görünüm elde etmek isteyen oyuncular için özel özelleştirme seçeneklerinden biridir.
 
-<figure><img src="../.gitbook/assets/Y62ddK6ednatdoqQG4GoeO8HuJmuv1fkrEQvAmea.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (527).png" alt=""><figcaption></figcaption></figure>
 
-**Runebook Dyes**
+### Hair Dye
+
+Sadece saçınız üzerinde kullanabileceğiniz bu özel renklere Donate üzerinden ulaşabilirsiniz.
+
+Satın aldığınız Hair Dye'lar size üretilmiş olarak verilecektir, ek olarak herhangi bir eşya ile üretimi gerekmemektedir.
+
+Satın alacağınız Hair Dye'lar <mark style="color:red;">**1 kullanım hakkına**</mark> sahiptir.
+
+Donate sistemi üzerinden elde edebileceğiniz Hair Dye'lar şu şekildedir:
+
+#### **Black Hair Dye**
+
+Black Hair Dye, saç renginizi özel siyah tonuna dönüştürmenizi sağlayan bir boyadır. Yalnızca saç üzerinde kullanılabilir; sakal veya kıyafet boyamak için kullanılamaz.
+
+Saç renginiz değişirse, Hair Stylist üzerinden siyah rengi yeniden seçebilirsiniz.
+
+<figure><img src="../.gitbook/assets/image (525).png" alt=""><figcaption></figcaption></figure>
+
+#### **White Hair Dye**
+
+White Hair Dye, saç renginizi özel beyaz tonuna dönüştürmenizi sağlayan bir boyadır. Yalnızca saç üzerinde kullanılabilir; sakal veya kıyafet boyamak için kullanılamaz.
+
+Saç renginiz değişirse, Hair Stylist üzerinden beyaz rengi yeniden seçebilirsiniz.
+
+<figure><img src="../.gitbook/assets/image (528).png" alt=""><figcaption></figcaption></figure>
+
+
+
+### Beard Dye
+
+Sadece sakalınız üzerinde kullanabileceğiniz bu özel renklere Donate üzerinden ulaşabilirsiniz.
+
+Satın aldığınız Beard Dye'lar size üretilmiş olarak verilecektir, ek olarak herhangi bir eşya ile üretimi gerekmemektedir.
+
+Satın alacağınız Beard Dye'lar <mark style="color:red;">**1 kullanım hakkına**</mark> sahiptir.
+
+Donate sistemi üzerinden elde edebileceğiniz Beard Dye'lar şu şekildedir:
+
+#### **Black Hair Dye**
+
+Black Hair Dye, saç renginizi özel siyah tonuna dönüştürmenizi sağlayan bir boyadır. Yalnızca saç üzerinde kullanılabilir; sakal veya kıyafet boyamak için kullanılamaz.
+
+Saç renginiz değişirse, Hair Stylist üzerinden siyah rengi yeniden seçebilirsiniz.
+
+<figure><img src="../.gitbook/assets/image (529).png" alt=""><figcaption></figcaption></figure>
+
+#### **White Hair Dye**
+
+White Hair Dye, saç renginizi özel beyaz tonuna dönüştürmenizi sağlayan bir boyadır. Yalnızca saç üzerinde kullanılabilir; sakal veya kıyafet boyamak için kullanılamaz.
+
+Saç renginiz değişirse, Hair Stylist üzerinden beyaz rengi yeniden seçebilirsiniz.
+
+<figure><img src="../.gitbook/assets/image (530).png" alt=""><figcaption></figcaption></figure>
+
+### **Runebook Dyes**
 
 Runebook Dyes, runebook’larınızı farklı renk seçenekleriyle kişiselleştirmenizi sağlayan özel boya seçenekleridir.
 
-Donate sistemi içerisinde toplam 7 farklı Runebook Dye seçeneği bulunmaktadır ve her biri ayrı olarak satışa sunulmaktadır.
+Donate sistemi içerisinde toplam <mark style="color:red;">**14 farklı Runebook Dye**</mark> seçeneği bulunmaktadır ve her biri ayrı olarak satışa sunulmaktadır.
 
 Her boya yalnızca 1 kullanım hakkına sahiptir. Kullanıldığında runebook’unuzun görünümünü seçtiğiniz renge dönüştürerek daha özgün ve ayırt edilebilir hale getirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vWS4d90AHeL6jklKKYRTqmpXWAGdCN2DtLxVWmbw.png)
+<p align="center"><mark style="color:red;"><strong>Tier 4 Boyalar</strong></mark></p>
+
+<figure><img src="../.gitbook/assets/vWS4d90AHeL6jklKKYRTqmpXWAGdCN2DtLxVWmbw (1).png" alt=""><figcaption></figcaption></figure>
+
+<p align="center"><mark style="color:red;"><strong>Tier 3 Boyalar</strong></mark></p>
+
+<figure><img src="../.gitbook/assets/image (531).png" alt=""><figcaption></figcaption></figure>
 
 ## Evler
 
@@ -484,29 +542,35 @@ Evlere ait Blueprintler, yaşam alanınızı standart yapıların ötesine taş�
 
 Bu blueprint’ler sayesinde klasik ev seçeneklerinden farklı mimari detaylara sahip, daha özgün ve prestijli yapılara sahip olabilirsiniz.
 
-Şu anda donate sistemi içerisinde 3 farklı özel ev blueprint’i bulunmaktadır:
+Şu anda donate sistemi içerisinde <mark style="color:red;">**6 farklı**</mark> özel ev blueprint’i bulunmaktadır:
 
-• [Marble House with Terrace](https://uo-nimloth.net/wiki/large-houses/large-marble-house-with-terrace)
+• [<mark style="color:red;">**Large Marble House with Terrace**</mark>](https://nimloth-uo.gitbook.io/wiki/yapilar/evler/large-houses/large-marble-house-with-terrace)
 
-• [Wood and Plaster Manor with Courtyard](https://uo-nimloth.net/wiki/large-houses/wood-and-plaster-manor-with-courtyard)
+• [<mark style="color:red;">**Wood and Plaster Manor with Courtyard**</mark>](https://nimloth-uo.gitbook.io/wiki/yapilar/evler/large-houses/wood-and-plaster-manor-with-courtyard)
 
-• [Stone Manor with Courtyard](https://uo-nimloth.net/wiki/large-houses/stone-manor-with-courtyard)
+• [<mark style="color:red;">**Stone Manor with Courtyard**</mark>](https://nimloth-uo.gitbook.io/wiki/yapilar/evler/large-houses/stone-manor-with-courtyard)
+
+• [<mark style="color:red;">**Small Marble House with Patio**</mark>](https://nimloth-uo.gitbook.io/wiki/yapilar/evler/medium-houses/small-marble-house-with-patio)
+
+• [<mark style="color:red;">**Medium Wood Cabin**</mark>](https://nimloth-uo.gitbook.io/wiki/yapilar/evler/medium-houses/medium-wood-cabin)
+
+• [<mark style="color:red;">**Medium Log Cabin**</mark>](https://nimloth-uo.gitbook.io/wiki/yapilar/evler/medium-houses/medium-log-cabin)
 
 Her blueprint, kendine özgü mimari tasarım ve yerleşim planına sahiptir. Teras, avlu ve gelişmiş yaşam alanları gibi ek detaylar sayesinde hem dekorasyon hem de kullanım açısından daha zengin bir konut deneyimi sunar.
 
 ## Diğer
 
-**Urn of Absolution**
+#### **Urn of Absolution**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3g5Bmqu8WePnSsIdZVlR3KWobeY9kgy0h1J7Zqg2.png)
+<figure><img src="../.gitbook/assets/3g5Bmqu8WePnSsIdZVlR3KWobeY9kgy0h1J7Zqg2.png" alt=""><figcaption></figcaption></figure>
 
 Urn of Absolution, karakterinizin suç geçmişini temizlemenize yardımcı olan özel bir donate eşyasıdır.
 
-Bu eşya kullanıldığında karakterinizin mevcut kill sayısından 15 düşülür ve aynı anda karma değeri tamamen sıfırlanır.
+Bu eşya kullanıldığında karakterinizin mevcut <mark style="color:red;">**kill sayısından 15 düşülür**</mark> ve aynı anda karma değeri tamamen sıfırlanır.
 
 Özellikle yüksek kill sayısına sahip karakterler için hızlı bir dengeleme imkânı sunan bu eşya, karakter durumunuzu yeniden düzenlemenize yardımcı olur.
 
-**Castle + Guild**
+#### **Castle + Guild**
 
 Castle + Guild, lonca yapılanmanızı hızlı ve pratik şekilde oluşturabilmeniz için hazırlanmış özel bir donate paketidir.
 
@@ -516,22 +580,22 @@ Bu paket sayesinde gerekli süreçlerle vakit kaybetmeden kısa sürede kendi lo
 
 Paket, lonca kurulum sürecini hızlandırarak oyuncuların doğrudan topluluk organizasyonu ve oyun içi hedeflerine odaklanmasına olanak tanır.
 
-**Nimloth Point Shifter**
+#### **Nimloth Point Shifter**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/i4J43NF96zPIsnGoccd9OY3IKO68T7kswPLYWj7a.png)
+<figure><img src="../.gitbook/assets/i4J43NF96zPIsnGoccd9OY3IKO68T7kswPLYWj7a.png" alt=""><figcaption></figcaption></figure>
 
-Nimloth Point Shifter, sahip olduğunuz Nimloth Point bakiyesini dilediğiniz oyuncuya veya karaktere transfer etmenizi sağlayan özel bir donate eşyasıdır.
+Nimloth Point Shifter, sahip olduğunuz <mark style="color:red;">**Nimloth Point bakiyesini dilediğiniz oyuncuya veya karaktere transfer etmenizi sağlayan**</mark> özel bir donate eşyasıdır.
 
 Bu eşya sayesinde puanlarınızı farklı karakterleriniz arasında paylaşabilir ya da başka bir oyuncuya aktarabilirsiniz.
 
 Özellikle hesap içi puan düzenlemesi yapmak, farklı karakterlerinizin ihtiyaçlarını karşılamak veya puan transferi gerçekleştirmek isteyen oyuncular için pratik bir kullanım sunar.
 
-**Runebook Copier**
+#### **Runebook Copier**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4aM7HlRcapdYEtAcli0qOFei4aYxb05kRcuj3SEE.png)
+<figure><img src="../.gitbook/assets/4aM7HlRcapdYEtAcli0qOFei4aYxb05kRcuj3SEE.png" alt=""><figcaption></figcaption></figure>
 
 Runebook Copier, mevcut runebook içeriklerinizi hızlı ve pratik şekilde çoğaltmanızı sağlayan kullanışlı bir yardımcı eşyadır.
 
 Bu eşya Magery vendorlardan da de elde edilebilir. Ancak donate sistemi üzerinden edinilen versiyonu önemli bir avantaj sunar.
 
-Normal sürümde [runebook kopyalama](https://uo-nimloth.net/wiki/sistemler/runebook-kopyalama) işlemi sırasında ek ücret ödemeniz gerekirken, **donate üzerinden alınan Runebook Copier ile kopyalama işlemlerinizi herhangi bir ek ücret ödemeden gerçekleştirebilirsiniz.**
+Normal sürümde [<mark style="color:red;">**runebook kopyalama**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/runebook-kopyalama) işlemi sırasında ek ücret ödemeniz gerekirken, <mark style="color:red;">**donate üzerinden alınan Runebook Copier ile kopyalama işlemlerinizi herhangi bir ek ücret ödemeden gerçekleştirebilirsiniz.**</mark>
