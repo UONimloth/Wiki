@@ -1,6 +1,6 @@
 # Normal Cannon
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/B2VguhZfnzJvOuLyf2CJaVFiBps8jfRpT0ftQCu1.png)
+<figure><img src="../../.gitbook/assets/B2VguhZfnzJvOuLyf2CJaVFiBps8jfRpT0ftQCu1.png" alt=""><figcaption></figcaption></figure>
 
 Normal Cannon, gemi savaşlarında denge üzerine tasarlanmış, orta menzilli ve güvenilir bir top türüdür.
 

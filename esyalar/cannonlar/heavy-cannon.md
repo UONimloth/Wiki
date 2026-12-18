@@ -1,6 +1,6 @@
 # Heavy Cannon
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wIieUCuheCkGt7ioTDeYi9ySuv5PMFgdNyUSsxa3.png)
+<figure><img src="../../.gitbook/assets/wIieUCuheCkGt7ioTDeYi9ySuv5PMFgdNyUSsxa3.png" alt=""><figcaption></figcaption></figure>
 
 Heavy Cannon, gemi savaşlarında yüksek hasar ve uzun menzil üzerine tasarlanmış en yıkıcı top türüdür.
 

@@ -1,6 +1,6 @@
 # Light Cannon
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pOQuCIEUjwHxgGutxUTlVllmT3tUBWQIVZi4nkAy.png)
+<figure><img src="../../.gitbook/assets/pOQuCIEUjwHxgGutxUTlVllmT3tUBWQIVZi4nkAy.png" alt=""><figcaption></figcaption></figure>
 
 Light Cannon, gemi savaşlarında hız ve yakın mesafe baskısı üzerine tasarlanmış en çevik top türüdür.
 
