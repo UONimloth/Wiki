@@ -1,4 +1,4 @@
-# Page 1
+# 18.12.2026 Güncellemeleri
 
 * Mining Vein kazıldığında Gatherer Mastery düşük olduğunda Pickaxe'in hiç hasar almaması problemi düzeltildi
 * Mining Vein kazıldığında Mastery yokken Pickaxe hasar şansı %100 den %50 ye indirildi. Mastery olması durumunda hasar alma şansı ise %50 den %25 e indirildi
@@ -96,3 +96,7 @@ Dark Brown Horse pet halinden çıkarttığınızda eğer bir Caparison ve Renk 
 Binekten indiğinizde Caparison ve Renk aynı şekilde kalmaya devam eder\
 Eğer bineğiniz bir şekilde tameden çıkarsa orjinal haline döner\
 Sistemde şu an sadece Dark Brown Horse bulunmaktadır, ilerleyen günlerde hem diğer binekler için hem de farklı tasarımlar için geliştirmelere devam edilecektir
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FJLpbnxQuCxruMVBNkY9Z%2FCaparison.mp4?alt=media&token=ee9ed067-3c52-4116-81b8-04c4e04b8721" %}
+
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FdSr4a947B0CJfokAdNJn%2FCaparison%202.mp4?alt=media&token=071e1096-6848-491a-8ac5-b3b6d21102d6" %}
