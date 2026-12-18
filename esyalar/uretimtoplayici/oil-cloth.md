@@ -8,7 +8,7 @@ Oil Cloth, yalnızca Tailor karakterler tarafından üretilebilir.
 
 Üretimi için 2 Cloth, 1 Cure Potion ve 84.6 Tailoring yeteneği gerekmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CgcA1cpbYbKXSbGPnqqwlzdUsZwSQ1Yw9Yux8DKt.png)
+<figure><img src="../../.gitbook/assets/CgcA1cpbYbKXSbGPnqqwlzdUsZwSQ1Yw9Yux8DKt.png" alt=""><figcaption></figcaption></figure>
 
 ## Kullanım Şartları ve Mekanik
 
@@ -36,8 +36,8 @@ Bunun için:
 
 Eğer bu koşullar sağlanırsa, hedef oyuncunun silahındaki zehir başarıyla temizlenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/JI5fN8qtuBqH01A1LMBlDEpXiefyTR8K6xpGHFaf.png)
+<figure><img src="../../.gitbook/assets/JI5fN8qtuBqH01A1LMBlDEpXiefyTR8K6xpGHFaf.png" alt=""><figcaption></figcaption></figure>
 
 Temizleme işlemi başarıyla gerçekleştiğinde, hedef oyuncuya silahındaki zehrin temizlendiğine dair bilgilendirme mesajı gönderilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/E4aUCWEbAOdMouF1aI7xCChwnFG4f7BED0e0z4zJ.png)
+<figure><img src="../../.gitbook/assets/E4aUCWEbAOdMouF1aI7xCChwnFG4f7BED0e0z4zJ.png" alt=""><figcaption></figcaption></figure>
