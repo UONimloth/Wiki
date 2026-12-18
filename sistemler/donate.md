@@ -492,8 +492,6 @@ Saç renginiz değişirse, Hair Stylist üzerinden beyaz rengi yeniden seçebili
 
 <figure><img src="../.gitbook/assets/image (528).png" alt=""><figcaption></figcaption></figure>
 
-
-
 ### Beard Dye
 
 Sadece sakalınız üzerinde kullanabileceğiniz bu özel renklere Donate üzerinden ulaşabilirsiniz.
@@ -530,7 +528,7 @@ Her boya yalnızca 1 kullanım hakkına sahiptir. Kullanıldığında runebook�
 
 <p align="center"><mark style="color:red;"><strong>Tier 4 Boyalar</strong></mark></p>
 
-<figure><img src="../.gitbook/assets/vWS4d90AHeL6jklKKYRTqmpXWAGdCN2DtLxVWmbw (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vWS4d90AHeL6jklKKYRTqmpXWAGdCN2DtLxVWmbw.png" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><mark style="color:red;"><strong>Tier 3 Boyalar</strong></mark></p>
 

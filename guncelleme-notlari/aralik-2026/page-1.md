@@ -7,18 +7,18 @@
 * Runebook kopyalama ücreti rune başına 10.000 altından 5.000 altına indirildi
 * Ev yenileme ücretleri güncellendi. Güncelleme sonrasında ev boyutlarına göre günlük ücretler şu şekilde:
 
-Small House 15.000 -> 10.000 altın \
-Medium House 20.000 -> 15.000 altın \
-Large House 30.000 -> 20.000 altın \
+Small House 15.000 -> 10.000 altın\
+Medium House 20.000 -> 15.000 altın\
+Large House 30.000 -> 20.000 altın\
 Huge House 40.000 -> 30.000 altın
 
 * Lost Lands içerisinde yer alan karlı bölgeler ikiye ayrıldı ve isimleri Frozen Pass ve Snowy Valley olarak güncellendi
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption></figcaption></figure>
 
 * Oyuna toplamda 5 yeni Champion(+12 ve +15 düşüren npc) eklendi
 
-Bu Championlardan 2 tanesi +15, 3 tanesi ise +12 düşürmekte \
+Bu Championlardan 2 tanesi +15, 3 tanesi ise +12 düşürmekte\
 Championlara ait wiki sayfaları aktif edildi
 
 * Yeni eklenen Championlardan sonra haritada çeşitli güncellemeler yapıldı
@@ -35,8 +35,8 @@ Championlara ait wiki sayfaları aktif edildi
 
 <figure><img src="../../.gitbook/assets/image (537).png" alt=""><figcaption></figcaption></figure>
 
-Boyalar tek kullanımlıktır fakat satın alındığında karaktere kalıcı olarak tanımlanmaktadır \
-Boyayı kullandıktan sonra saç veya sakalınızı farklı bi renge boyamanız durumunda \
+Boyalar tek kullanımlıktır fakat satın alındığında karaktere kalıcı olarak tanımlanmaktadır\
+Boyayı kullandıktan sonra saç veya sakalınızı farklı bi renge boyamanız durumunda\
 Hair Stylist vendordan 25.000 altın karşılığında tekrar boyama yapabilirsiniz
 
 <figure><img src="../../.gitbook/assets/image (538).png" alt=""><figcaption></figcaption></figure>
@@ -47,7 +47,7 @@ Hair Stylist vendordan 25.000 altın karşılığında tekrar boyama yapabilirsi
 
 * Top10 sistemine kendi sıralamanızı görüntüleme eklendi
 
-Eğer ilk 10 içerisinde değilseniz o listede kaçıncı sırada olduğunuz yazmakta \
+Eğer ilk 10 içerisinde değilseniz o listede kaçıncı sırada olduğunuz yazmakta\
 Eğer sıralamada yer almıyorsanız da "Sıralamada yer almıyorsunuz" mesajını görmektesiniz
 
 * Chestler açıldığında artık kendi görselleri ile gözükecek
@@ -60,16 +60,16 @@ Eğer sıralamada yer almıyorsanız da "Sıralamada yer almıyorsunuz" mesajın
 * Günlük görev sistemine yeni eklenen 5 Champion eklendi. Yarından itibaren yeni yaratıklar da görev havuzunda yer alacak
 * Günlük görev Tier2 npc lerin verdiği XP miktarı 66 dan 60 a düşürüldü ve görev sayıları güncellendi
 
-Tier5 görev sayısı 20-26 dan 14-20 ye\
-Tier4 görev sayısı 12-16 dan 8-12 ye\
-Tier3 görev sayısı 7-10 dan 5-7 ye\
-Tier2 görev sayısı 5-6 dan 4-5 e\
+Tier5 görev sayısı 20-26 dan 14-20 ye\
+Tier4 görev sayısı 12-16 dan 8-12 ye\
+Tier3 görev sayısı 7-10 dan 5-7 ye\
+Tier2 görev sayısı 5-6 dan 4-5 e\
 Tier1 görev sayısı 3-4 den 2-3 e düşürüldü
 
 * Günlük görev sistemine Taming ve Gatherer sekmeleri eklendi. Taming için görevler **4 Ocak Pazartesi 00:00 itibari ile aktif edilecek**
 * Düello sistemi güncellendi
 
-Artık düelloya girerken Bahis Miktarı seçebileceksiniz \
+Artık düelloya girerken Bahis Miktarı seçebileceksiniz\
 Bahis miktarı her iki oyuncudan da alınacak ve toplanan toplam ücretin %75 i kazanan oyuncuya verilecek. Örneğin bahis 50.000 altın seçildiyse kazanan oyuncu savaş sonucunda 75.000 altın alacak
 
 <figure><img src="../../.gitbook/assets/image (541).png" alt=""><figcaption></figcaption></figure>
@@ -89,10 +89,10 @@ Bahis miktarı her iki oyuncudan da alınacak ve toplanan toplam ücretin %75 i 
 
 * Profile sistemine Skinler sekmesi eklendi
 
-Skin ve boyaları donate sisteminden satın aldıktan sonra oyuncu profilinde yer alan \
-Skinler sekmesin üzerinden Caparison tipini ve rengini değiştirebilirsiniz \
+Skin ve boyaları donate sisteminden satın aldıktan sonra oyuncu profilinde yer alan\
+Skinler sekmesin üzerinden Caparison tipini ve rengini değiştirebilirsiniz\
 Vendordan aldığınız bineğe bindiğinizde eğer bir Caparison ve Renk seçiliyse ayarlarınız uygulanır\
-Dark Brown Horse pet halinden çıkarttığınızda eğer bir Caparison ve Renk seçiliyse ayarlarınız uygulanır \
-Binekten indiğinizde Caparison ve Renk aynı şekilde kalmaya devam eder \
-Eğer bineğiniz bir şekilde tameden çıkarsa orjinal haline döner \
+Dark Brown Horse pet halinden çıkarttığınızda eğer bir Caparison ve Renk seçiliyse ayarlarınız uygulanır\
+Binekten indiğinizde Caparison ve Renk aynı şekilde kalmaya devam eder\
+Eğer bineğiniz bir şekilde tameden çıkarsa orjinal haline döner\
 Sistemde şu an sadece Dark Brown Horse bulunmaktadır, ilerleyen günlerde hem diğer binekler için hem de farklı tasarımlar için geliştirmelere devam edilecektir

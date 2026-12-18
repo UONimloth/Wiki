@@ -40,7 +40,7 @@ Watering Can ile yapılan sulamalarda <mark style="color:red;">**başarısızlı
 
 Şartlar sağlandığı sürece her sulama işlemi kesin olarak başarılı olur.
 
-<figure><img src="../../.gitbook/assets/14tWPfx4DnJlx0QH7Y375jkI1Z4cFWvdhKX0JzZC.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/watering_can.gif" alt=""><figcaption></figcaption></figure>
 
 ## Dikkat Edilmesi Gerekenler
 
