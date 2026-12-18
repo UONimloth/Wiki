@@ -6201,7 +6201,7 @@ Watering Can ile yapılan sulamalarda <mark style="color:red;">**başarısızlı
 
 Şartlar sağlandığı sürece her sulama işlemi kesin olarak başarılı olur.
 
-<figure><img src="../../.gitbook/assets/14tWPfx4DnJlx0QH7Y375jkI1Z4cFWvdhKX0JzZC.gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/watering_can.gif" alt=""><figcaption></figcaption></figure>
 
 ## Dikkat Edilmesi Gerekenler
 
@@ -12909,8 +12909,6 @@ Saç renginiz değişirse, Hair Stylist üzerinden beyaz rengi yeniden seçebili
 
 <figure><img src="../.gitbook/assets/image (528).png" alt=""><figcaption></figcaption></figure>
 
-
-
 ### Beard Dye
 
 Sadece sakalınız üzerinde kullanabileceğiniz bu özel renklere Donate üzerinden ulaşabilirsiniz.
@@ -12947,7 +12945,7 @@ Her boya yalnızca 1 kullanım hakkına sahiptir. Kullanıldığında runebook�
 
 <p align="center"><mark style="color:red;"><strong>Tier 4 Boyalar</strong></mark></p>
 
-<figure><img src="../.gitbook/assets/vWS4d90AHeL6jklKKYRTqmpXWAGdCN2DtLxVWmbw (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/vWS4d90AHeL6jklKKYRTqmpXWAGdCN2DtLxVWmbw.png" alt=""><figcaption></figcaption></figure>
 
 <p align="center"><mark style="color:red;"><strong>Tier 3 Boyalar</strong></mark></p>
 
@@ -20224,33 +20222,6 @@ Bu nedenle, tüm renk varyasyonlarını toplamak isteyen oyuncuların random spa
 | Verdiği Armor         | 5           |
 
 
---- Dosya: ./yaratiklar/page-2.md ---
-
-# Pyros
-
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
-
-### **Genel Bilgi**
-
-| STR                   | 1600-1800           |
-| --------------------- | ------------------- |
-| Achievement Rakamları | 10-100-2000         |
-| Achievement Title     | Flame of the Fallen |
-| Poison Resist         | Var                 |
-| Armor                 | 90                  |
-
-### **Loot Bilgisi**
-
-| Gold                  | 15000-20000 |
-| --------------------- | ----------- |
-| Mage Robe Malzemesi   | %33         |
-| Dragon Hide           | %33         |
-| Faster Casting Scroll | %25         |
-| +15 Silah             | %25         |
-| Runebook Linker       | %10         |
-| Fire Core             | %10         |
-
-
 --- Dosya: ./yaratiklar/page-5.md ---
 
 # Page 5
@@ -20355,6 +20326,33 @@ Bu nedenle, tüm renk varyasyonlarını toplamak isteyen oyuncuların random spa
 <table data-header-hidden><thead><tr><th width="374">Column 1</th><th>Column 2</th></tr></thead><tbody><tr><td>Gold</td><td>12000-15000</td></tr><tr><td>Blackrock Ingot</td><td>4-6</td></tr><tr><td>Golem Parts</td><td>%25</td></tr><tr><td>+15 Silah</td><td>%25</td></tr><tr><td>Runebook Linker</td><td>%10</td></tr></tbody></table>
 
 
+--- Dosya: ./yaratiklar/pyros.md ---
+
+# Pyros
+
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+### **Genel Bilgi**
+
+| STR                   | 1600-1800           |
+| --------------------- | ------------------- |
+| Achievement Rakamları | 10-100-2000         |
+| Achievement Title     | Flame of the Fallen |
+| Poison Resist         | Var                 |
+| Armor                 | 90                  |
+
+### **Loot Bilgisi**
+
+| Gold                  | 15000-20000 |
+| --------------------- | ----------- |
+| Mage Robe Malzemesi   | %33         |
+| Dragon Hide           | %33         |
+| Faster Casting Scroll | %25         |
+| +15 Silah             | %25         |
+| Runebook Linker       | %10         |
+| Fire Core             | %10         |
+
+
 --- Dosya: ./yaratiklar/golem.md ---
 
 # Golem
@@ -20452,33 +20450,6 @@ Bu nedenle, tüm renk varyasyonlarını toplamak isteyen oyuncuların random spa
 | Faster Casting Scroll | %33        |
 | Mage Robe Malzemesi   | %25        |
 | +12 Silah             | %25        |
-
-
---- Dosya: ./yaratiklar/page-1.md ---
-
-# Khal Ankur
-
-<figure><img src="../.gitbook/assets/image (481).png" alt=""><figcaption></figcaption></figure>
-
-### **Genel Bilgi**
-
-| STR                   | 1600-1800      |
-| --------------------- | -------------- |
-| Achievement Rakamları | 10-100-2000    |
-| Achievement Title     | The Khal's End |
-| Poison Resist         | Var            |
-| Armor                 | 90             |
-
-### **Loot Bilgisi**
-
-| Gold                  | 15000-20000 |
-| --------------------- | ----------- |
-| Mage Robe Malzemesi   | %33         |
-| Dragon Hide           | %33         |
-| Faster Casting Scroll | %25         |
-| +15 Silah             | %25         |
-| Runebook Linker       | %10         |
-| Spirit Core           | %10         |
 
 
 --- Dosya: ./yaratiklar/stratos.md ---
@@ -20671,29 +20642,31 @@ Bu nedenle, tüm renk varyasyonlarını toplamak isteyen oyuncuların random spa
 
 
 
---- Dosya: ./yaratiklar/page-3.md ---
+--- Dosya: ./yaratiklar/khal-ankur.md ---
 
-# Hydros
+# Khal Ankur
 
-<figure><img src="../.gitbook/assets/image (509).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (481).png" alt=""><figcaption></figcaption></figure>
 
 ### **Genel Bilgi**
 
-| STR                   | 1300-1500       |
-| --------------------- | --------------- |
-| Achievement Rakamları | 25-250-5000     |
-| Achievement Title     | The Tidebreaker |
-| Poison Resist         | Var             |
-| Armor                 | 75              |
+| STR                   | 1600-1800      |
+| --------------------- | -------------- |
+| Achievement Rakamları | 10-100-2000    |
+| Achievement Title     | The Khal's End |
+| Poison Resist         | Var            |
+| Armor                 | 90             |
 
 ### **Loot Bilgisi**
 
-| Gold                  | 10000-14000 |
+| Gold                  | 15000-20000 |
 | --------------------- | ----------- |
-| Faster Casting Scroll | %33         |
-| Mage Robe Malzemesi   | %25         |
-| +12 Silah             | %25         |
-| Water Core            | %10         |
+| Mage Robe Malzemesi   | %33         |
+| Dragon Hide           | %33         |
+| Faster Casting Scroll | %25         |
+| +15 Silah             | %25         |
+| Runebook Linker       | %10         |
+| Spirit Core           | %10         |
 
 
 --- Dosya: ./yaratiklar/crimson-dragon.md ---
@@ -20746,6 +20719,31 @@ Bu nedenle, tüm renk varyasyonlarını toplamak isteyen oyuncuların random spa
 | Faster Casting Scroll | %33        |
 | Mage Robe Malzemesi   | %25        |
 | +12 Silah             | %25        |
+
+
+--- Dosya: ./yaratiklar/hydros.md ---
+
+# Hydros
+
+<figure><img src="../.gitbook/assets/image (509).png" alt=""><figcaption></figcaption></figure>
+
+### **Genel Bilgi**
+
+| STR                   | 1300-1500       |
+| --------------------- | --------------- |
+| Achievement Rakamları | 25-250-5000     |
+| Achievement Title     | The Tidebreaker |
+| Poison Resist         | Var             |
+| Armor                 | 75              |
+
+### **Loot Bilgisi**
+
+| Gold                  | 10000-14000 |
+| --------------------- | ----------- |
+| Faster Casting Scroll | %33         |
+| Mage Robe Malzemesi   | %25         |
+| +12 Silah             | %25         |
+| Water Core            | %10         |
 
 
 --- Dosya: ./yaratiklar/medusa.md ---
@@ -21015,18 +21013,18 @@ Greater Heal Cast süresi 2.1 den 2.0 a, Freeze süresi 1.8 den 1.7 ye Dispel Fi
 * Runebook kopyalama ücreti rune başına 10.000 altından 5.000 altına indirildi
 * Ev yenileme ücretleri güncellendi. Güncelleme sonrasında ev boyutlarına göre günlük ücretler şu şekilde:
 
-Small House 15.000 -> 10.000 altın \
-Medium House 20.000 -> 15.000 altın \
-Large House 30.000 -> 20.000 altın \
+Small House 15.000 -> 10.000 altın\
+Medium House 20.000 -> 15.000 altın\
+Large House 30.000 -> 20.000 altın\
 Huge House 40.000 -> 30.000 altın
 
 * Lost Lands içerisinde yer alan karlı bölgeler ikiye ayrıldı ve isimleri Frozen Pass ve Snowy Valley olarak güncellendi
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption></figcaption></figure>
 
 * Oyuna toplamda 5 yeni Champion(+12 ve +15 düşüren npc) eklendi
 
-Bu Championlardan 2 tanesi +15, 3 tanesi ise +12 düşürmekte \
+Bu Championlardan 2 tanesi +15, 3 tanesi ise +12 düşürmekte\
 Championlara ait wiki sayfaları aktif edildi
 
 * Yeni eklenen Championlardan sonra haritada çeşitli güncellemeler yapıldı
@@ -21043,8 +21041,8 @@ Championlara ait wiki sayfaları aktif edildi
 
 <figure><img src="../../.gitbook/assets/image (537).png" alt=""><figcaption></figcaption></figure>
 
-Boyalar tek kullanımlıktır fakat satın alındığında karaktere kalıcı olarak tanımlanmaktadır \
-Boyayı kullandıktan sonra saç veya sakalınızı farklı bi renge boyamanız durumunda \
+Boyalar tek kullanımlıktır fakat satın alındığında karaktere kalıcı olarak tanımlanmaktadır\
+Boyayı kullandıktan sonra saç veya sakalınızı farklı bi renge boyamanız durumunda\
 Hair Stylist vendordan 25.000 altın karşılığında tekrar boyama yapabilirsiniz
 
 <figure><img src="../../.gitbook/assets/image (538).png" alt=""><figcaption></figcaption></figure>
@@ -21055,7 +21053,7 @@ Hair Stylist vendordan 25.000 altın karşılığında tekrar boyama yapabilirsi
 
 * Top10 sistemine kendi sıralamanızı görüntüleme eklendi
 
-Eğer ilk 10 içerisinde değilseniz o listede kaçıncı sırada olduğunuz yazmakta \
+Eğer ilk 10 içerisinde değilseniz o listede kaçıncı sırada olduğunuz yazmakta\
 Eğer sıralamada yer almıyorsanız da "Sıralamada yer almıyorsunuz" mesajını görmektesiniz
 
 * Chestler açıldığında artık kendi görselleri ile gözükecek
@@ -21068,16 +21066,16 @@ Eğer sıralamada yer almıyorsanız da "Sıralamada yer almıyorsunuz" mesajın
 * Günlük görev sistemine yeni eklenen 5 Champion eklendi. Yarından itibaren yeni yaratıklar da görev havuzunda yer alacak
 * Günlük görev Tier2 npc lerin verdiği XP miktarı 66 dan 60 a düşürüldü ve görev sayıları güncellendi
 
-Tier5 görev sayısı 20-26 dan 14-20 ye\
-Tier4 görev sayısı 12-16 dan 8-12 ye\
-Tier3 görev sayısı 7-10 dan 5-7 ye\
-Tier2 görev sayısı 5-6 dan 4-5 e\
+Tier5 görev sayısı 20-26 dan 14-20 ye\
+Tier4 görev sayısı 12-16 dan 8-12 ye\
+Tier3 görev sayısı 7-10 dan 5-7 ye\
+Tier2 görev sayısı 5-6 dan 4-5 e\
 Tier1 görev sayısı 3-4 den 2-3 e düşürüldü
 
 * Günlük görev sistemine Taming ve Gatherer sekmeleri eklendi. Taming için görevler **4 Ocak Pazartesi 00:00 itibari ile aktif edilecek**
 * Düello sistemi güncellendi
 
-Artık düelloya girerken Bahis Miktarı seçebileceksiniz \
+Artık düelloya girerken Bahis Miktarı seçebileceksiniz\
 Bahis miktarı her iki oyuncudan da alınacak ve toplanan toplam ücretin %75 i kazanan oyuncuya verilecek. Örneğin bahis 50.000 altın seçildiyse kazanan oyuncu savaş sonucunda 75.000 altın alacak
 
 <figure><img src="../../.gitbook/assets/image (541).png" alt=""><figcaption></figcaption></figure>
@@ -21097,12 +21095,12 @@ Bahis miktarı her iki oyuncudan da alınacak ve toplanan toplam ücretin %75 i 
 
 * Profile sistemine Skinler sekmesi eklendi
 
-Skin ve boyaları donate sisteminden satın aldıktan sonra oyuncu profilinde yer alan \
-Skinler sekmesin üzerinden Caparison tipini ve rengini değiştirebilirsiniz \
+Skin ve boyaları donate sisteminden satın aldıktan sonra oyuncu profilinde yer alan\
+Skinler sekmesin üzerinden Caparison tipini ve rengini değiştirebilirsiniz\
 Vendordan aldığınız bineğe bindiğinizde eğer bir Caparison ve Renk seçiliyse ayarlarınız uygulanır\
-Dark Brown Horse pet halinden çıkarttığınızda eğer bir Caparison ve Renk seçiliyse ayarlarınız uygulanır \
-Binekten indiğinizde Caparison ve Renk aynı şekilde kalmaya devam eder \
-Eğer bineğiniz bir şekilde tameden çıkarsa orjinal haline döner \
+Dark Brown Horse pet halinden çıkarttığınızda eğer bir Caparison ve Renk seçiliyse ayarlarınız uygulanır\
+Binekten indiğinizde Caparison ve Renk aynı şekilde kalmaya devam eder\
+Eğer bineğiniz bir şekilde tameden çıkarsa orjinal haline döner\
 Sistemde şu an sadece Dark Brown Horse bulunmaktadır, ilerleyen günlerde hem diğer binekler için hem de farklı tasarımlar için geliştirmelere devam edilecektir
 
 
@@ -23545,9 +23543,9 @@ Kill artık 100 yerine 75 puan vermekte Heal Miktarı satırı artık oyuncunun 
   * [Shadow Lord](yaratiklar/shadow-lord.md)
   * [Exodus Demon](yaratiklar/exodus-demon.md)
   * [Blackrock Golem](yaratiklar/blackrock-golem.md)
-  * [Khal Ankur](yaratiklar/page-1.md)
-  * [Pyros](yaratiklar/page-2.md)
-  * [Hydros](yaratiklar/page-3.md)
+  * [Khal Ankur](yaratiklar/khal-ankur.md)
+  * [Pyros](yaratiklar/pyros.md)
+  * [Hydros](yaratiklar/hydros.md)
   * [Stratos](yaratiklar/stratos.md)
   * [Rising Colossus](yaratiklar/rising-colossus.md)
   * [Ancient Wyrm](yaratiklar/ancient-wyrm.md)
