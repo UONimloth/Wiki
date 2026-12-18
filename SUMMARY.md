@@ -11,7 +11,7 @@
     * [Fenerci Jack](genel-bilgi/donemsel-etkinlikler/fenerci-jack.md)
 * [Güncelleme Notları](guncelleme-notlari/README.md)
   * [Aralık 2026](guncelleme-notlari/aralik-2026/README.md)
-    * [Page 1](guncelleme-notlari/aralik-2026/page-1.md)
+    * [18.12.2026 Güncellemeleri](guncelleme-notlari/aralik-2026/page-1.md)
     * [10.12.2026 Güncellemeleri](guncelleme-notlari/aralik-2026/10.12.2026-guncellemeleri.md)
     * [04.12.2026 Güncellemeleri](guncelleme-notlari/aralik-2026/04.12.2026-guncellemeleri.md)
   * [Kasım 2026](guncelleme-notlari/kasim-2026/README.md)
