@@ -1,6 +1,6 @@
 # Magic Crystal
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EZGWog3GoPds4pxHa43ysOaTsNtXeRc2gxbJQHAU.png)
+<figure><img src="../../.gitbook/assets/EZGWog3GoPds4pxHa43ysOaTsNtXeRc2gxbJQHAU.png" alt=""><figcaption></figcaption></figure>
 
 Magic Crystal, büyü enerjisi ile şekillenmiş, özel ekipman üretimlerinde kullanılan değerli bir crafting malzemesidir.
 

@@ -18,7 +18,7 @@ Doğru ellerde Yew Lute, savaş alanında görünmeyen bir güç hâline gelir; 
 
 ## Kullanım & Gereksinimler
 
-Yew Lute kullanımı için [<mark style="color:red;">**Hunter Mastery**</mark>](https://uo-nimloth.net/wiki/sistemler/hunter-mastery-sistemi) seviyenizin 15 olması gerekmektedir. Master Hunter vendordan Hunter görevleri alarak Hunter Mastery seviyenizi yükseltebilirsiniz.
+Yew Lute kullanımı için [<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) seviyenizin 15 olması gerekmektedir. Master Hunter vendordan Hunter görevleri alarak Hunter Mastery seviyenizi yükseltebilirsiniz.
 
 ## Üretim
 
@@ -30,7 +30,7 @@ Yew Lute, Carpentery yeteneğine sahip oyuncular tarafından üretilebilmektedir
 
 • 99 Carpentry
 
-• 5 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 

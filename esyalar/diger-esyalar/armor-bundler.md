@@ -1,6 +1,6 @@
 # Armor Bundler
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qepkzXMb1Pje7f4Ku6OjaxhDWTTlBE1V2emELVaN.png)
+<figure><img src="../../.gitbook/assets/qepkzXMb1Pje7f4Ku6OjaxhDWTTlBE1V2emELVaN.png" alt=""><figcaption></figcaption></figure>
 
 Armor Bundler sistemi sayesinde, zırh setlerinizi tek bir eşya haline getirerek çok daha pratik bir kullanım elde edebilirsiniz.
 

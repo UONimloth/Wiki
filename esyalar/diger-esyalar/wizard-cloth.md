@@ -1,6 +1,6 @@
 # Wizard Cloth
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7kj7ZNLgKCOsLgF4dIH7YOaaMhtyNOFLX6GMOxon.png)
+<figure><img src="../../.gitbook/assets/7kj7ZNLgKCOsLgF4dIH7YOaaMhtyNOFLX6GMOxon.png" alt=""><figcaption></figcaption></figure>
 
 Wizard Cloth, güçlü büyü odaklı ekipmanların üretiminde kullanılan özel bir crafting malzemesidir.
 

@@ -1,6 +1,6 @@
 # Virtue Stone
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/X5rDdC5cR9mDB8tJShmhBT0LBMfvO8axMlUBLo9P.png)
+<figure><img src="../../.gitbook/assets/X5rDdC5cR9mDB8tJShmhBT0LBMfvO8axMlUBLo9P.png" alt=""><figcaption></figcaption></figure>
 
 Virtue Stone, çeşitli sistemlerde kullanılan değerli bir materyaldir. Özellikle ekipman bakımı, set ve silah birleştirme işlemlerinde önemli bir rol oynar.
 

@@ -1,6 +1,6 @@
 # Magic Cloth
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LAaqeNqrM0COdILXtDy9Iu2PrhWuehGtVEYL1hyY.png)
+<figure><img src="../../.gitbook/assets/LAaqeNqrM0COdILXtDy9Iu2PrhWuehGtVEYL1hyY.png" alt=""><figcaption></figcaption></figure>
 
 Magic Cloth, güçlü büyü odaklı ekipmanların üretiminde kullanılan özel bir crafting malzemesidir.
 
