@@ -7,6 +7,7 @@
   * [Oyun Ayarları](genel-bilgi/oyun-ayarlari.md)
   * [Build Önerileri](genel-bilgi/build-onerileri.md)
   * [Dönemsel Etkinlikler](genel-bilgi/donemsel-etkinlikler/README.md)
+    * [Frostbite Jack](genel-bilgi/donemsel-etkinlikler/frostbite-jack.md)
     * [Labirent Yarışı](genel-bilgi/donemsel-etkinlikler/labirent-yarisi.md)
     * [Fenerci Jack](genel-bilgi/donemsel-etkinlikler/fenerci-jack.md)
 * [Güncelleme Notları](guncelleme-notlari/README.md)
