@@ -3877,7 +3877,7 @@ Silahlar şu şekildedir:
 
 # Armor Bundler
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qepkzXMb1Pje7f4Ku6OjaxhDWTTlBE1V2emELVaN.png)
+<figure><img src="../../.gitbook/assets/qepkzXMb1Pje7f4Ku6OjaxhDWTTlBE1V2emELVaN.png" alt=""><figcaption></figcaption></figure>
 
 Armor Bundler sistemi sayesinde, zırh setlerinizi tek bir eşya haline getirerek çok daha pratik bir kullanım elde edebilirsiniz.
 
@@ -4020,7 +4020,7 @@ Anahtar saklama ve ev bilgilerini görüntüleme özellikleri için Premium üye
 
 # Virtue Stone
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/X5rDdC5cR9mDB8tJShmhBT0LBMfvO8axMlUBLo9P.png)
+<figure><img src="../../.gitbook/assets/X5rDdC5cR9mDB8tJShmhBT0LBMfvO8axMlUBLo9P.png" alt=""><figcaption></figcaption></figure>
 
 Virtue Stone, çeşitli sistemlerde kullanılan değerli bir materyaldir. Özellikle ekipman bakımı, set ve silah birleştirme işlemlerinde önemli bir rol oynar.
 
@@ -4218,7 +4218,7 @@ Bu ayarlar sayesinde Item Storage'dan çıkarttığınız eşyaların hem <mark 
 
 # Magic Cloth
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LAaqeNqrM0COdILXtDy9Iu2PrhWuehGtVEYL1hyY.png)
+<figure><img src="../../.gitbook/assets/LAaqeNqrM0COdILXtDy9Iu2PrhWuehGtVEYL1hyY.png" alt=""><figcaption></figcaption></figure>
 
 Magic Cloth, güçlü büyü odaklı ekipmanların üretiminde kullanılan özel bir crafting malzemesidir.
 
@@ -4241,7 +4241,7 @@ Nadir bulunan bir malzeme olduğu için, yüksek seviye robe üretimi planlayan 
 
 # Runebook Linker
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ZbsZOHhrLb37T6KYJxozeXwynU6WuMaCmqBCSNfz.png)
+<figure><img src="../../.gitbook/assets/ZbsZOHhrLb37T6KYJxozeXwynU6WuMaCmqBCSNfz.png" alt=""><figcaption></figcaption></figure>
 
 Runebook Linker, runebook’larınızı birbirine bağlamanızı sağlayan özel bir eşyadır. Bu eşya sayesinde bir runebook’u ana kitap olarak belirleyebilir ve diğer runebook’ları bu kitaba bağlayarak merkezi bir yapı oluşturabilirsiniz.
 
@@ -4282,20 +4282,24 @@ Runebook Linker üzerine çift tıkladığınızda, linklemek istediğiniz runeb
 
 # Beeswax
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/z7j9CBtswzSHFEeCOS4DOacTFnR9nwtcgsN6M9IR.png)
+<figure><img src="../../.gitbook/assets/z7j9CBtswzSHFEeCOS4DOacTFnR9nwtcgsN6M9IR.png" alt=""><figcaption></figcaption></figure>
 
-<p>Beeswax, çeşitli dekoratif ve işlevsel mum türlerinin üretiminde kullanılan temel bir crafting malzemesidir.</p>
-<p>Özellikle Candle ve benzeri aydınlatma eşyalarının üretim süreçlerinde kullanılır. Üretim tariflerinde ihtiyaç duyulan bu malzeme, mum yapımı ile ilgilenen zanaatkârlar için önemli bir kaynaktır.</p>
+Beeswax, çeşitli dekoratif ve işlevsel mum türlerinin üretiminde kullanılan temel bir crafting malzemesidir.
 
-<h2>Nasıl Elde Edebilirsiniz?</h2>
-<p>Beeswax, oyun dünyasında yer alan Beekeeper Vendor üzerinden satın alınabilmektedir.</p>
-<p>Düzenli olarak mum ve aydınlatma eşyaları üretmeyi planlıyorsanız, crafting sürecinizin aksamaması adına yeterli miktarda stok bulundurmanız tavsiye edilir.</p>
+Özellikle Candle ve benzeri aydınlatma eşyalarının üretim süreçlerinde kullanılır. Üretim tariflerinde ihtiyaç duyulan bu malzeme, mum yapımı ile ilgilenen zanaatkârlar için önemli bir kaynaktır.
+
+## Nasıl Elde Edebilirsiniz?
+
+Beeswax, oyun dünyasında yer alan Beekeeper Vendor üzerinden satın alınabilmektedir.
+
+Düzenli olarak mum ve aydınlatma eşyaları üretmeyi planlıyorsanız, crafting sürecinizin aksamaması adına yeterli miktarda stok bulundurmanız tavsiye edilir.
+
 
 --- Dosya: ./esyalar/diger-esyalar/magic-crystal.md ---
 
 # Magic Crystal
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EZGWog3GoPds4pxHa43ysOaTsNtXeRc2gxbJQHAU.png)
+<figure><img src="../../.gitbook/assets/EZGWog3GoPds4pxHa43ysOaTsNtXeRc2gxbJQHAU.png" alt=""><figcaption></figcaption></figure>
 
 Magic Crystal, büyü enerjisi ile şekillenmiş, özel ekipman üretimlerinde kullanılan değerli bir crafting malzemesidir.
 
@@ -4443,7 +4447,7 @@ Bu işlem Blueprintlerin geri dönüşümünü sağlar ve oyuncuların farklı �
 
 # Wizard Cloth
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7kj7ZNLgKCOsLgF4dIH7YOaaMhtyNOFLX6GMOxon.png)
+<figure><img src="../../.gitbook/assets/7kj7ZNLgKCOsLgF4dIH7YOaaMhtyNOFLX6GMOxon.png" alt=""><figcaption></figcaption></figure>
 
 Wizard Cloth, güçlü büyü odaklı ekipmanların üretiminde kullanılan özel bir crafting malzemesidir.
 
@@ -4484,7 +4488,7 @@ Doğru ellerde Yew Lute, savaş alanında görünmeyen bir güç hâline gelir; 
 
 ## Kullanım & Gereksinimler
 
-Yew Lute kullanımı için [<mark style="color:red;">**Hunter Mastery**</mark>](https://uo-nimloth.net/wiki/sistemler/hunter-mastery-sistemi) seviyenizin 15 olması gerekmektedir. Master Hunter vendordan Hunter görevleri alarak Hunter Mastery seviyenizi yükseltebilirsiniz.
+Yew Lute kullanımı için [<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) seviyenizin 15 olması gerekmektedir. Master Hunter vendordan Hunter görevleri alarak Hunter Mastery seviyenizi yükseltebilirsiniz.
 
 ## Üretim
 
@@ -4496,7 +4500,7 @@ Yew Lute, Carpentery yeteneğine sahip oyuncular tarafından üretilebilmektedir
 
 • 99 Carpentry
 
-• 5 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 
