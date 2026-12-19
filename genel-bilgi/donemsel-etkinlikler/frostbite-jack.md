@@ -126,3 +126,15 @@ Bu boyalar <mark style="color:red;">**yalnızca bu etkinlikten elde edilebilir**
 Cloth Dye kıyafetleri boyar. <mark style="color:red;">**Leather Dye yalnızca deri zırhları boyar**</mark>.
 
 {% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2Fg6njjwVOZGXIjtk31l87%2Fsnowman.mp4?alt=media&token=29e09f79-090a-4b58-aa2c-cdfb97276e27" %}
+
+### Başarımlar <a href="#user-content-basarimlar" id="user-content-basarimlar"></a>
+
+Etkinlikte savaşarak ilgili başarımlarda ilerleyebilirsiniz:
+
+| İşlem                    | Başarım bölümü  | Aşamalar      |
+| ------------------------ | --------------- | ------------- |
+| Frostbite Jack öldürme   | PvM → Christmas | 1 / 10 / 200  |
+| Lady of the Snow öldürme | PvM → Christmas | 2 / 20 / 400  |
+| Krampus Imp öldürme      | PvM → Christmas | 5 / 50 / 1000 |
+
+Frostbite Jack için <mark style="color:red;">**Snow Melter**</mark>, Lady of the Snow için <mark style="color:red;">**Frost Breaker**</mark>, Krampus Imp için <mark style="color:red;">**Imp Crusher**</mark> unvanı tanımlıdır.
