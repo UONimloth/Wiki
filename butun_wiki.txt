@@ -2991,7 +2991,7 @@ Fenerci Jack için <mark style="color:red;">**Lantern Snuffer**</mark>, Killer P
 
 # Frostbite Jack
 
-Frostbite Jack, yılbaşı döneminde Nimloth'un karlı bölgelerinde ortaya çıkan özel bir etkinliktir. Kötü niyetli bu kardan adam, yanındaki koruyucularla birlikte her yarım saatte bir başka bir bölgeye geçer. Koruyucularını yenip Jack'i eriterek etkinliğe özel **Snowflake** toplayabilir, bunları <mark style="color:red;">**Winter Merchant**</mark>'ta yılbaşı dekorlarına, büyü efektlerine ve etkinliğe özel boyalara çevirebilirsiniz.
+Frostbite Jack, yılbaşı döneminde Nimloth'un karlı bölgelerinde ortaya çıkan özel bir etkinliktir. Kötü niyetli bu kardan adam, yanındaki koruyucularla birlikte her yarım saatte bir başka bir bölgeye geçer. Koruyucularını yenip Jack'i eriterek etkinliğe özel <mark style="color:red;">**Snowflake**</mark> toplayabilir, bunları <mark style="color:red;">**Winter Merchant**</mark>'ta yılbaşı dekorlarına, büyü efektlerine ve etkinliğe özel boyalara çevirebilirsiniz.
 
 ## Etkinlik Dönemi ve Konumu <a href="#user-content-etkinlik-donemi-ve-konumu" id="user-content-etkinlik-donemi-ve-konumu"></a>
 
