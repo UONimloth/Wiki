@@ -1,6 +1,6 @@
 # Günlük Ödül Sistemi
 
-Günlük Ödül, oyunda vakit geçirdiğiniz her gün sizi bir sonraki ödüle taşıyan <mark style="color:red;">**28 günlük bir ödül takvimidir**</mark>. Günde 120 dakika online kaldığınızda takvimde bir gün ilerler ve o günün ödülünü kazanırsınız: altın, Nimloth Puanı, Blueprint, ekipman, her hafta bir binek ve 28. günde yalnızca bu takvimden çıkan özel bir ödül.
+Günlük Ödül, oyunda vakit geçirdiğiniz her gün sizi bir sonraki ödüle taşıyan <mark style="color:red;">**her ay yenilenen**</mark> 28 günlük bir ödül takvimidir. Günde 120 dakika online kaldığınızda takvimde bir gün ilerler ve o günün ödülünü kazanırsınız: altın, Nimloth Puanı, Blueprint, ekipman, her hafta bir binek ve 28. günde yalnızca bu takvimden çıkan özel bir ödül.
 
 <mark style="color:red;">**Katılmak ücretsizdir ve kaçırdığınız günler ilerlemenizi bozmaz**</mark>**.** Bir gün giremezseniz takvim başa dönmez, <mark style="color:red;">**ay sonuna kadar**</mark> kaldığınız yerden devam edersiniz.
 
@@ -32,7 +32,7 @@ Ekran açıkken dakika kendiliğinden yenilenmez, güncel süreyi görmek için 
 Bir günü tamamladığınızda size mesaj gelir. Ekrandaki <mark style="color:red;">**Ödülü Al**</mark> butonuna basarak ödülünüzü alabilirsiniz.
 
 • Ödüller <mark style="color:red;">**sırayla**</mark> alınır.\
-• Almadığınız ödüller birikir, <mark style="color:red;">**ay bitene kadar**</mark> dilediğiniz zaman alabilirsiniz\
+• Almadığınız ödüller birikir, <mark style="color:red;">**ay bitene kadar**</mark> dilediğiniz zaman alabilirsiniz.\
 • Altın doğrudan <mark style="color:red;">**bankanıza**</mark>, Nimloth Puanı <mark style="color:red;">**hesabınıza**</mark> eklenir.\
 • Eşyalar, <mark style="color:red;">**ödülü alan karakterin**</mark> çantasına gelir. Çantanız çok doluysa bankanıza gönderilir.\
 • Her ödül hesap başına bir kez alınır. Hangi karakterde kullanacaksanız ödülü o karakterle almanız önerilir.
