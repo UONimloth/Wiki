@@ -1,6 +1,6 @@
 # Disguise Kit
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 Disguise Kit, kimliğinizi bir süreliğine tamamen gizlemenizi sağlayan tek kullanımlık bir kılık değiştirme setidir.\
 Kiti kullandığınızda yeni bir isimle ve baştan seçtiğiniz bir görünüşle dolaşırsınız; çevrenizdeki oyuncular karşılarında kimin durduğunu anlayamaz.

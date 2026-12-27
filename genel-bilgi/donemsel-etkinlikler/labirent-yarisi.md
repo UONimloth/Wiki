@@ -15,9 +15,9 @@ Ekranın sol tarafında iki sekme bulunur:
 
 Labirentte aynı anda yalnızca <mark style="color:red;">**bir oyuncu**</mark> koşabilir. Başka bir oyuncu koşu yaparken Başla butonuna basarsanız, mevcut koşunun tamamlanmasını beklemeniz gerekir.
 
-<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Katılım Şartları
 
@@ -32,7 +32,7 @@ Her hesabın <mark style="color:red;">**günde 3 deneme hakkı**</mark> vardır.
 
 ## Koşu Nasıl Oynanır?
 
-Maze Guide'ın ekranında <mark style="color:red;">**Başla**</mark> butonuna bastığınızda labirentin merkezine ışınlanırsınız ve süreniz başlar.&#x20;
+Maze Guide'ın ekranında <mark style="color:red;">**Başla**</mark> butonuna bastığınızda labirentin merkezine ışınlanırsınız ve süreniz başlar.
 
 Ekranda geçen süreyi gösteren bir sayaç açılır. Dört köşedeki çıkışları dilediğiniz sırayla bulmanız gerekir:
 
@@ -96,7 +96,7 @@ Bu ekranda bulduğunuz çıkışlar, bulma sıranıza göre listelenir.
 
 Ekranın altında toplam koşu süreniz yeşil renkte gösterilir. Koşu sırasında **Merkeze Dön** özelliğini kullandıysanız bu bilgi de sonuç ekranında belirtilir.
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Sıralama
 

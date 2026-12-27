@@ -127,6 +127,7 @@
   * [Rare Dye Sistemi](sistemler/rare-dye-sistemi.md)
   * [Tree Grove Sistemi](sistemler/tree-grove-sistemi.md)
   * [Eşya Transfer Sistemi](sistemler/esya-transfer-sistemi.md)
+  * [Season Pass](sistemler/season-pass.md)
 * [Eşyalar](esyalar/README.md)
   * [Silahlar](esyalar/silahlar.md)
   * [Gemstonelar](esyalar/gemstonelar.md)

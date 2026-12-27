@@ -16,7 +16,7 @@ Gatherer Mastery seviyesi 20 yi tamamlayan oyuncular tarafından binilebilir
 
 ### Stat ve Yetenekle&#x72;**(Pack Ore Llama)**
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 | Str           | 225-250   |
 | ------------- | --------- |
