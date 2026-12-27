@@ -19,12 +19,12 @@ Ekranı açmak için oyunda <mark style="color:red;">**`.sezon`**</mark> yazman�
 
 ### Free Pass ve Season Pass <a href="#user-content-free-pass-ve-season-pass" id="user-content-free-pass-ve-season-pass"></a>
 
-|                      | Free Pass | Season Pass      |
-| -------------------- | --------- | ---------------- |
-| Ücret                | Ücretsiz  | 500 Nimloth Puan |
-| Günlük XP sınırı     | 2.000     | 3.000            |
-| Free ödülleri        | ✔         | ✔                |
-| Season Pass ödülleri | ✖         | ✔                |
+|                      | Free Pass | Season Pass       |
+| -------------------- | --------- | ----------------- |
+| Ücret                | Ücretsiz  | 500 Nimloth Puanı |
+| Günlük XP sınırı     | 2.000     | 3.000             |
+| Free ödülleri        | ✔         | ✔                 |
+| Season Pass ödülleri | ✖         | ✔                 |
 
 Season Pass'i <mark style="color:red;">**Donate**</mark> menüsündeki <mark style="color:red;">**Season Pass**</mark> sekmesinden satın alabilirsiniz. Satın aldığınız sezon boyunca geçerlidir.
 
@@ -185,7 +185,7 @@ Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> tarihl
 
 <figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Büyü Efektleri**</mark> – Fireball, Wall of Stone, Lightning ve Recall büyülerinizin görünümünü değiştirir. Efekt hesabınıza eklenir, Profile menüsünden her karakteriniz için ayrı ayrı seçebilirsiniz.
 
