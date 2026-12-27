@@ -10,14 +10,14 @@ Season Pass'i sezonun ortasında alsanız bile bir şey kaybetmezsiniz: <mark st
 
 Ekranı açmak için oyunda <mark style="color:red;">**`.sezon`**</mark> yazmanız yeterlidir.
 
-### Genel Bakış <a href="#user-content-genel-bakis" id="user-content-genel-bakis"></a>
+## Genel Bakış <a href="#user-content-genel-bakis" id="user-content-genel-bakis"></a>
 
 • Her sezon <mark style="color:red;">**3 ay**</mark> sürer. Sezonlar 1 Ocak, 1 Nisan, 1 Temmuz ve 1 Ekim'de başlar.\
 • Her sezonda <mark style="color:red;">**20 seviye**</mark> ve toplam <mark style="color:red;">**115.000 XP**</mark> bulunur.\
 • İlerlemeniz <mark style="color:red;">**hesabınıza aittir**</mark>. Tüm karakterlerinizin kazandığı XP aynı yerde toplanır.\
 • Yeni sezon başladığında XP ve seviyeniz sıfırlanır, yeni ödüller gelir.
 
-### Free Pass ve Season Pass <a href="#user-content-free-pass-ve-season-pass" id="user-content-free-pass-ve-season-pass"></a>
+## Free Pass ve Season Pass <a href="#user-content-free-pass-ve-season-pass" id="user-content-free-pass-ve-season-pass"></a>
 
 |                      | Free Pass | Season Pass       |
 | -------------------- | --------- | ----------------- |
@@ -28,7 +28,7 @@ Ekranı açmak için oyunda <mark style="color:red;">**`.sezon`**</mark> yazman�
 
 Season Pass'i <mark style="color:red;">**Donate**</mark> menüsündeki <mark style="color:red;">**Season Pass**</mark> sekmesinden satın alabilirsiniz. Satın aldığınız sezon boyunca geçerlidir.
 
-### Sezon Ekranı <a href="#user-content-season-pass-ekrani" id="user-content-season-pass-ekrani"></a>
+## Sezon Ekranı <a href="#user-content-season-pass-ekrani" id="user-content-season-pass-ekrani"></a>
 
 Ekranın solunda üç sekme bulunur:
 
@@ -38,11 +38,11 @@ Ekranın solunda üç sekme bulunur:
 
 <figure><img src="../.gitbook/assets/image (556).png" alt=""><figcaption></figcaption></figure>
 
-### Nasıl Season XP Kazanılır? <a href="#user-content-nasil-season-xp-kazanilir" id="user-content-nasil-season-xp-kazanilir"></a>
+## Nasıl Season XP Kazanılır? <a href="#user-content-nasil-season-xp-kazanilir" id="user-content-nasil-season-xp-kazanilir"></a>
 
 XP, işi tamamladığınız anda verilir ve kazandığınız miktar mesaj olarak yazılır.
 
-#### Görevler <a href="#user-content-gorevler" id="user-content-gorevler"></a>
+### Görevler <a href="#user-content-gorevler" id="user-content-gorevler"></a>
 
 | Kaynak                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Season XP                                   |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------- |
@@ -54,7 +54,7 @@ XP, işi tamamladığınız anda verilir ve kazandığınız miktar mesaj olarak
 
 Günlük Görev'de yalnızca görevin istediği sayıya kadar olan yaratıklar XP verir.
 
-#### Sandıklar <a href="#user-content-sandiklar" id="user-content-sandiklar"></a>
+### Sandıklar <a href="#user-content-sandiklar" id="user-content-sandiklar"></a>
 
 | Kaynak                                                                                                                                                                    | Season XP       |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
@@ -65,7 +65,7 @@ Günlük Görev'de yalnızca görevin istediği sayıya kadar olan yaratıklar X
 
 Sandığı açan ve tuzağı çözen farklı oyuncular olabilir, herkes kendi yaptığı işin XP'sini alır.
 
-#### Toplayıcılık <a href="#user-content-toplayicilik" id="user-content-toplayicilik"></a>
+### Toplayıcılık <a href="#user-content-toplayicilik" id="user-content-toplayicilik"></a>
 
 | Kaynak                                                                                                                                                            | Season XP |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
@@ -77,7 +77,7 @@ Sandığı açan ve tuzağı çözen farklı oyuncular olabilir, herkes kendi ya
 
 Başarısız denemeler ve kendi ektiğiniz çiçekler XP vermez.
 
-#### Etkinlikler ve Online Süre <a href="#user-content-etkinlikler-ve-online-sure" id="user-content-etkinlikler-ve-online-sure"></a>
+### Etkinlikler ve Online Süre <a href="#user-content-etkinlikler-ve-online-sure" id="user-content-etkinlikler-ve-online-sure"></a>
 
 | Kaynak                                                                                                                                                             | Season XP |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- |
@@ -87,7 +87,7 @@ Başarısız denemeler ve kendi ektiğiniz çiçekler XP vermez.
 
 Etkinlik iptal olursa ya da oyundan çıkıp elenirseniz katılım XP'si verilmez.
 
-#### Ticaret <a href="#user-content-ticaret" id="user-content-ticaret"></a>
+### Ticaret <a href="#user-content-ticaret" id="user-content-ticaret"></a>
 
 | Kaynak                                                                                                                                                                | Season XP |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
@@ -96,7 +96,7 @@ Etkinlik iptal olursa ya da oyundan çıkıp elenirseniz katılım XP'si verilme
 
 Siparişte XP siparişi dolduran satıcıya verilir. Kendi hesabınızdaki başka bir karakterin siparişi sayılmaz.
 
-#### PvP <a href="#user-content-pvp" id="user-content-pvp"></a>
+### PvP <a href="#user-content-pvp" id="user-content-pvp"></a>
 
 | Kaynak                                                                                                                                                                         | Season XP |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- |
@@ -122,11 +122,11 @@ Açık dünyada oyuncu öldürme XP'sinin sınırları:
 • Kendi guildinizden oyuncular ve kendi hesabınız sayılmaz\
 • Etkinlik, düello ve War Zone alanlarındaki ölümler buna dahil değildir
 
-### Günlük XP Sınırı <a href="#user-content-gunluk-xp-siniri" id="user-content-gunluk-xp-siniri"></a>
+## Günlük XP Sınırı <a href="#user-content-gunluk-xp-siniri" id="user-content-gunluk-xp-siniri"></a>
 
 Bir günde Free Pass ile en fazla <mark style="color:red;">**2.000**</mark>, Season Pass ile en fazla <mark style="color:red;">**3.000**</mark> Season XP kazanabilirsiniz. Sınır hesabınızdaki tüm karakterler için ortaktır ve her gece 00:00'da yenilenir.
 
-### XP Boost <a href="#user-content-xp-boost" id="user-content-xp-boost"></a>
+## XP Boost <a href="#user-content-xp-boost" id="user-content-xp-boost"></a>
 
 XP Boost, kullandıktan sonra belirli bir süre boyunca <mark style="color:red;">**%25 daha fazla**</mark> Season XP kazandırır. Sezon ödülleri arasında <mark style="color:red;">**4 saatlik**</mark> ve <mark style="color:red;">**8 saatlik**</mark> iki XP Boost bulunur.
 
@@ -136,7 +136,7 @@ XP Boost, kullandıktan sonra belirli bir süre boyunca <mark style="color:red;"
 • Günlük XP sınırını artırmaz.\
 • Kalan süreyi <mark style="color:red;">`.sezon`</mark> ekranında görebilirsiniz.
 
-### Sezon 1 Ödülleri <a href="#user-content-sezon-1-odulleri" id="user-content-sezon-1-odulleri"></a>
+## Sezon 1 Ödülleri <a href="#user-content-sezon-1-odulleri" id="user-content-sezon-1-odulleri"></a>
 
 Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> tarihleri arasındadır.
 
@@ -163,7 +163,7 @@ Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> tarihl
 | 19     | 104.500           | Recall Efekti                                                                | Season Pass                              |
 | 20     | 115.000           | <mark style="color:red;">**the Frostborn**</mark> unvanı ve 50 Nimloth Puanı | <mark style="color:red;">**Free**</mark> |
 
-#### Ödüller Hakkında <a href="#user-content-oduller-hakkinda" id="user-content-oduller-hakkinda"></a>
+### Ödül Detayları <a href="#user-content-oduller-hakkinda" id="user-content-oduller-hakkinda"></a>
 
 <mark style="color:red;">**Core Display Blueprint Paketi**</mark> – Fire, Air, Water, Earth ve Spirit Core Display'lerinin üretimini tek seferde öğretir. Display'leri Tinkering menüsünden üretebilirsiniz.
 
@@ -197,7 +197,7 @@ Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> tarihl
 
 <mark style="color:red;">**the Frostborn**</mark> – Ödülü alan karaktere eklenen, sezona özel unvandır.
 
-### Ödüllerinizi Almak <a href="#user-content-odullerinizi-almak" id="user-content-odullerinizi-almak"></a>
+## Ödüller Nasıl Alınır?
 
 Bir seviyeye ulaştığınızda <mark style="color:red;">`.sezon`</mark> ekranında o ödülün altındaki butona basarak ödülünüzü alabilirsiniz.
 

@@ -80,6 +80,7 @@
     * [01.03.2026 Güncellemeleri](guncelleme-notlari/mart-2026/01.03.2026-guncellemeleri.md)
 * [Sistemler](sistemler/README.md)
   * [Sezon Sistemi](sistemler/sezon-sistemi.md)
+  * [Günlük Ödül Sistemi](sistemler/gunluk-odul-sistemi.md)
   * [Hair Stylist](sistemler/hair-stylist.md)
   * [Emote](sistemler/emote.md)
   * [Oto Etkinlik Sistemi](sistemler/oto-etkinlik-sistemi.md)
