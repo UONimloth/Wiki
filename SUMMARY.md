@@ -332,6 +332,7 @@
       * [Wood and Plaster Manor with Courtyard](yapilar/evler/large-houses/wood-and-plaster-manor-with-courtyard.md)
       * [Stone Manor with Courtyard](yapilar/evler/large-houses/stone-manor-with-courtyard.md)
       * [Large Marble House with Terrace](yapilar/evler/large-houses/large-marble-house-with-terrace.md)
+      * [Twin-Tower Stone Manor](yapilar/evler/large-houses/twin-tower-stone-manor.md)
     * [Huge Houses](yapilar/evler/huge-houses/README.md)
       * [Tower](yapilar/evler/huge-houses/tower.md)
       * [Stone Keep](yapilar/evler/huge-houses/stone-keep.md)

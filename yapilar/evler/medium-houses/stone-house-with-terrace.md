@@ -1,5 +1,11 @@
 # Stone House with Terrace
 
+<figure><img src="../../../.gitbook/assets/Multi 0x00A6.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A6_Z005.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A6_Z024.png" alt=""><figcaption></figcaption></figure>
+
 ### **Yapımı İçin Gerekenler**
 
 | Woodstone        | 75    |
