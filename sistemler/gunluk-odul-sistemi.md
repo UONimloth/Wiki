@@ -2,7 +2,7 @@
 
 Günlük Ödül, oyunda vakit geçirdiğiniz her gün sizi bir sonraki ödüle taşıyan <mark style="color:red;">**28 günlük bir ödül takvimidir**</mark>. Günde 120 dakika online kaldığınızda takvimde bir gün ilerler ve o günün ödülünü kazanırsınız: altın, Nimloth Puanı, Blueprint, ekipman, her hafta bir binek ve 28. günde yalnızca bu takvimden çıkan özel bir ödül.
 
-<mark style="color:red;">**Katılmak ücretsizdir ve kaçırdığınız günler ilerlemenizi bozmaz**</mark>**.** Bir gün giremezseniz takvim başa dönmez, kaldığınız yerden devam edersiniz.
+<mark style="color:red;">**Katılmak ücretsizdir ve kaçırdığınız günler ilerlemenizi bozmaz**</mark>**.** Bir gün giremezseniz takvim başa dönmez, <mark style="color:red;">**ay sonuna kadar**</mark> kaldığınız yerden devam edersiniz.
 
 Ekranı açmak için <mark style="color:red;">**Yardım**</mark> menüsündeki <mark style="color:red;">**Günlük Ödül**</mark> sekmesine tıklamanız yeterlidir. Ekran, her gün oyuna ilk girişinizde bir kez kendiliğinden de açılır.
 
@@ -32,7 +32,7 @@ Ekran açıkken dakika kendiliğinden yenilenmez, güncel süreyi görmek için 
 Bir günü tamamladığınızda size mesaj gelir. Ekrandaki <mark style="color:red;">**Ödülü Al**</mark> butonuna basarak ödülünüzü alabilirsiniz.
 
 • Ödüller <mark style="color:red;">**sırayla**</mark> alınır.\
-• Almadığınız ödüller kaybolmaz, birikir. Dilediğiniz zaman alabilirsiniz.\
+• Almadığınız ödüller birikir, <mark style="color:red;">**ay bitene kadar**</mark> dilediğiniz zaman alabilirsiniz\
 • Altın doğrudan <mark style="color:red;">**bankanıza**</mark>, Nimloth Puanı <mark style="color:red;">**hesabınıza**</mark> eklenir.\
 • Eşyalar, <mark style="color:red;">**ödülü alan karakterin**</mark> çantasına gelir. Çantanız çok doluysa bankanıza gönderilir.\
 • Her ödül hesap başına bir kez alınır. Hangi karakterde kullanacaksanız ödülü o karakterle almanız önerilir.
@@ -62,7 +62,7 @@ Bir günü tamamladığınızda size mesaj gelir. Ekrandaki <mark style="color:r
 | 17     | Mastery XP Booster                                                                                   |
 | 18     | Nordomir zırh seti                                                                                   |
 | 19     | 10 Nimloth Puanı                                                                                     |
-| 20     | 8 saatlik Season XP Boost                                                                            |
+| 20     | 4 saatlik Season XP Boost                                                                            |
 | **21** | <mark style="color:red;">**Shire**</mark> ya da <mark style="color:red;">**Mustang**</mark>          |
 | 22     | 130.000 altın                                                                                        |
 | 23     | Rastgele Blueprint                                                                                   |
@@ -100,7 +100,7 @@ Water Cloak
 • Newbie'dir ve boyanamaz.\
 • <mark style="color:red;">**Hesabınıza bağlıdır**</mark>: yalnızca sizin karakterleriniz giyebilir ve vendor'da satılamaz.
 
-Özel ödül ilerleyen aylarda değişebilir. Turunuzun ödülü, <mark style="color:red;">**ilk gününüzü tamamladığınızda**</mark> belirlenir. 28. günü sonraki aylarda tamamlasanız bile o ödülü alırsınız.
+Özel ödül ilerleyen aylarda değişebilir. O ayın ödülünü ekranın üst kısmında görebilirsiniz.
 
 <figure><img src="../.gitbook/assets/gunluk-odul-water-cloak.gif" alt=""><figcaption></figcaption></figure>
 
