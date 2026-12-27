@@ -34,7 +34,7 @@ Ekranın solunda üç sekme bulunur:
 • <mark style="color:red;">**Bilgi**</mark> – Sistemin kısa bir özetidir.\
 • <mark style="color:red;">**Geçmiş**</mark> – Katıldığınız sezonları gösterir.
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (555).png" alt=""><figcaption></figcaption></figure>
 
 ### Nasıl Season XP Kazanılır? <a href="#user-content-nasil-season-xp-kazanilir" id="user-content-nasil-season-xp-kazanilir"></a>
 
@@ -140,26 +140,26 @@ Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> <mark 
 
 | Seviye | Gerekli toplam XP | Ödül                                                                        | Hat                                      |
 | ------ | ----------------- | --------------------------------------------------------------------------- | ---------------------------------------- |
-| 1      | 1.000             | Core Display Blueprint Paketi                                               | PREMIUM                                  |
-| 2      | 2.500             | 4 Saat XP Boost                                                             | PREMIUM                                  |
-| 3      | 4.500             | 25 Nimloth Puan                                                             | PREMIUM                                  |
-| 4      | 7.000             | Buz Kristali Cloth Dye                                                      | PREMIUM                                  |
-| 5      | 10.000            | Stone House with Terrace Blueprint                                          | <mark style="color:red;">**FREE**</mark> |
-| 6      | 13.500            | Beard Dye, rengini siz seçersiniz                                           | PREMIUM                                  |
-| 7      | 17.500            | 8 Saat XP Boost                                                             | PREMIUM                                  |
-| 8      | 22.000            | Fireball Efekti                                                             | PREMIUM                                  |
-| 9      | 27.000            | 35 Nimloth Puan                                                             | PREMIUM                                  |
-| 10     | 32.500            | Ayaz Gümüşü Cloth Dye                                                       | <mark style="color:red;">**FREE**</mark> |
-| 11     | 38.500            | Twin-Tower Stone Manor Blueprint                                            | PREMIUM                                  |
-| 12     | 45.000            | Wall of Stone Efekti                                                        | PREMIUM                                  |
-| 13     | 52.000            | Bahar Dalı Cloth Dye                                                        | PREMIUM                                  |
-| 14     | 59.500            | 40 Nimloth Puan                                                             | PREMIUM                                  |
-| 15     | 67.500            | Master Toolcase                                                             | <mark style="color:red;">**FREE**</mark> |
-| 16     | 76.000            | Hair Dye, rengini siz seçersiniz                                            | PREMIUM                                  |
-| 17     | 85.000            | Lightning Efekti                                                            | PREMIUM                                  |
-| 18     | 94.500            | Grand Stone Castle Blueprint                                                | PREMIUM                                  |
-| 19     | 104.500           | Recall Efekti                                                               | PREMIUM                                  |
-| 20     | 115.000           | <mark style="color:red;">**the Frostborn**</mark> unvanı ve 50 Nimloth Puan | <mark style="color:red;">**FREE**</mark> |
+| 1      | 1.000             | Core Display Blueprint Paketi                                               | Season Pass                              |
+| 2      | 2.500             | 4 Saat XP Boost                                                             | Season Pass                              |
+| 3      | 4.500             | 25 Nimloth Puan                                                             | Season Pass                              |
+| 4      | 7.000             | Buz Kristali Cloth Dye                                                      | Season Pass                              |
+| 5      | 10.000            | Stone House with Terrace Blueprint                                          | <mark style="color:red;">**Free**</mark> |
+| 6      | 13.500            | Beard Dye, rengini siz seçersiniz                                           | Season Pass                              |
+| 7      | 17.500            | 8 Saat XP Boost                                                             | Season Pass                              |
+| 8      | 22.000            | Fireball Efekti                                                             | Season Pass                              |
+| 9      | 27.000            | 35 Nimloth Puan                                                             | Season Pass                              |
+| 10     | 32.500            | Ayaz Gümüşü Cloth Dye                                                       | <mark style="color:red;">**Free**</mark> |
+| 11     | 38.500            | Twin-Tower Stone Manor Blueprint                                            | Season Pass                              |
+| 12     | 45.000            | Wall of Stone Efekti                                                        | Season Pass                              |
+| 13     | 52.000            | Bahar Dalı Cloth Dye                                                        | Season Pass                              |
+| 14     | 59.500            | 40 Nimloth Puan                                                             | Season Pass                              |
+| 15     | 67.500            | Master Toolcase                                                             | <mark style="color:red;">**Free**</mark> |
+| 16     | 76.000            | Hair Dye, rengini siz seçersiniz                                            | Season Pass                              |
+| 17     | 85.000            | Lightning Efekti                                                            | Season Pass                              |
+| 18     | 94.500            | Grand Stone Castle Blueprint                                                | Season Pass                              |
+| 19     | 104.500           | Recall Efekti                                                               | Season Pass                              |
+| 20     | 115.000           | <mark style="color:red;">**the Frostborn**</mark> unvanı ve 50 Nimloth Puan | <mark style="color:red;">**Free**</mark> |
 
 #### Ödüller Hakkında <a href="#user-content-oduller-hakkinda" id="user-content-oduller-hakkinda"></a>
 
