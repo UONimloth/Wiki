@@ -1,6 +1,6 @@
-# Season Pass
+# Sezon Sistemi
 
-Season Pass, oyunda zaten yaptığınız işlerden <mark style="color:red;">**Season XP**</mark> kazanıp seviye atladığınız ve her seviyede ödül aldığınız 3 aylık bir ilerleme sistemidir.&#x20;
+Sezon Sistemi, oyunda zaten yaptığınız işlerden <mark style="color:red;">**Season XP**</mark> kazanıp seviye atladığınız ve her seviyede ödül aldığınız 3 aylık bir ilerleme sistemidir.
 
 Görev yapmak, sandık açmak, maden kazmak, etkinliğe katılmak ya da PvP yapmak: hepsi sizi bir sonraki ödüle yaklaştırır.
 
