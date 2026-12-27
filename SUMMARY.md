@@ -337,6 +337,7 @@
       * [Tower](yapilar/evler/huge-houses/tower.md)
       * [Stone Keep](yapilar/evler/huge-houses/stone-keep.md)
       * [Castle](yapilar/evler/huge-houses/castle.md)
+      * [Grand Stone Castle](yapilar/evler/huge-houses/grand-stone-castle.md)
 * [Yetenekler](yetenekler/README.md)
   * [Alchemy](yetenekler/alchemy.md)
   * [Anatomy](yetenekler/anatomy.md)
