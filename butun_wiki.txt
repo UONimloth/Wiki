@@ -19728,6 +19728,12 @@ Vahşi toprakları keşfedin, güçlü yaratıkların izini sürün ve Sosaria�
 
 # Stone House with Terrace
 
+<figure><img src="../../../.gitbook/assets/Multi 0x00A6.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A6_Z005.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A6_Z024.png" alt=""><figcaption></figcaption></figure>
+
 ### **Yapımı İçin Gerekenler**
 
 | Woodstone        | 75    |
@@ -20067,6 +20073,39 @@ Vahşi toprakları keşfedin, güçlü yaratıkların izini sürün ve Sosaria�
 | Kurulabilecek Yumurta        | 4   |
 | Secure Container             | 5   |
 | Blueprint Gereksinimi        | Yok |
+
+
+--- Dosya: ./yapilar/evler/large-houses/twin-tower-stone-manor.md ---
+
+# Twin-Tower Stone Manor
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A8.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A8_Z007.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A8_Z028.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x00A8_Z048.png" alt=""><figcaption></figcaption></figure>
+
+### **Yapımı İçin Gerekenler**
+
+| Woodstone        | 125   |
+| ---------------- | ----- |
+| Nails            | 125   |
+| Copper Wire      | 25    |
+| Carpentry        | 100.0 |
+| Tinkering        | 100.0 |
+| Craft Mastery XP | 150   |
+
+### **Ev Özellikleri**
+
+| Ortak Sayısı                 | 10  |
+| ---------------------------- | --- |
+| Dost Sayısı                  | 20  |
+| Sabitlenebilecek Eşya Sayısı | 250 |
+| Kurulabilecek Yumurta        | 4   |
+| Secure Container             | 5   |
+| Blueprint Gereksinimi        | Var |
 
 
 --- Dosya: ./yapilar/evler/large-houses/large-brick-house.md ---
@@ -23984,6 +24023,7 @@ Kill artık 100 yerine 75 puan vermekte Heal Miktarı satırı artık oyuncunun 
       * [Wood and Plaster Manor with Courtyard](yapilar/evler/large-houses/wood-and-plaster-manor-with-courtyard.md)
       * [Stone Manor with Courtyard](yapilar/evler/large-houses/stone-manor-with-courtyard.md)
       * [Large Marble House with Terrace](yapilar/evler/large-houses/large-marble-house-with-terrace.md)
+      * [Twin-Tower Stone Manor](yapilar/evler/large-houses/twin-tower-stone-manor.md)
     * [Huge Houses](yapilar/evler/huge-houses/README.md)
       * [Tower](yapilar/evler/huge-houses/tower.md)
       * [Stone Keep](yapilar/evler/huge-houses/stone-keep.md)
