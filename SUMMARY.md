@@ -319,6 +319,7 @@
       * [Two-Story Log Cabin](yapilar/evler/medium-houses/two-story-log-cabin.md)
       * [Sandstone House with Patio](yapilar/evler/medium-houses/sandstone-house-with-patio.md)
       * [Two Story Villa](yapilar/evler/medium-houses/two-story-villa.md)
+      * [Stone House with Terrace](yapilar/evler/medium-houses/stone-house-with-terrace.md)
     * [Large Houses](yapilar/evler/large-houses/README.md)
       * [Large House with Patio](yapilar/evler/large-houses/large-house-with-patio.md)
       * [Large Wood and Plaster House with Patio](yapilar/evler/large-houses/large-wood-and-plaster-house-with-patio.md)
