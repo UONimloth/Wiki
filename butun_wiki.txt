@@ -19012,6 +19012,39 @@ Vahşi toprakları keşfedin, güçlü yaratıkların izini sürün ve Sosaria�
 | Blueprint Gereksinimi        | Yok |
 
 
+--- Dosya: ./yapilar/evler/huge-houses/grand-stone-castle.md ---
+
+# Grand Stone Castle
+
+<figure><img src="../../../.gitbook/assets/Multi 0x0080.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x0080_Z010.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x0080_Z031.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../../.gitbook/assets/Multi 0x0080_Z050.png" alt=""><figcaption></figcaption></figure>
+
+### **Yapımı İçin Gerekenler**
+
+| Woodstone        | 750   |
+| ---------------- | ----- |
+| Nails            | 750   |
+| Copper Wire      | 150   |
+| Carpentry        | 100.0 |
+| Tinkering        | 100.0 |
+| Craft Mastery XP | 600   |
+
+### **Ev Özellikleri**
+
+| Ortak Sayısı                 | 30   |
+| ---------------------------- | ---- |
+| Dost Sayısı                  | 40   |
+| Sabitlenebilecek Eşya Sayısı | 1000 |
+| Kurulabilecek Yumurta        | 5    |
+| Secure Container             | 7    |
+| Blueprint Gereksinimi        | Var  |
+
+
 --- Dosya: ./yapilar/evler/huge-houses/README.md ---
 
 # Huge Houses
@@ -24028,6 +24061,7 @@ Kill artık 100 yerine 75 puan vermekte Heal Miktarı satırı artık oyuncunun 
       * [Tower](yapilar/evler/huge-houses/tower.md)
       * [Stone Keep](yapilar/evler/huge-houses/stone-keep.md)
       * [Castle](yapilar/evler/huge-houses/castle.md)
+      * [Grand Stone Castle](yapilar/evler/huge-houses/grand-stone-castle.md)
 * [Yetenekler](yetenekler/README.md)
   * [Alchemy](yetenekler/alchemy.md)
   * [Anatomy](yetenekler/anatomy.md)
