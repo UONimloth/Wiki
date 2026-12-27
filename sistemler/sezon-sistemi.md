@@ -4,7 +4,9 @@ Sezon Sistemi, oyunda zaten yaptığınız işlerden <mark style="color:red;">**
 
 Görev yapmak, sandık açmak, maden kazmak, etkinliğe katılmak ya da PvP yapmak: hepsi sizi bir sonraki ödüle yaklaştırır.
 
-<mark style="color:red;">**Sisteme katılmak ücretsizdir.**</mark> Kayıt olmanız gerekmez, sezon başladığında kazandığınız XP kendiliğinden birikir. Dileyenler Season Pass satın alarak ulaştıkları seviyelerin Premium ödüllerini de alabilir.
+<mark style="color:red;">**Sisteme katılmak ücretsizdir.**</mark> Kayıt olmanız gerekmez, sezon başladığında kazandığınız XP kendiliğinden birikir. Dileyenler Season Pass satın alarak ulaştıkları seviyelerin Season Pass ödüllerini de alabilir.
+
+Season Pass'i sezonun ortasında alsanız bile bir şey kaybetmezsiniz: <mark style="color:red;">**o ana kadar ulaştığınız seviyelerin**</mark> Season Pass ödüllerini hemen alabilirsiniz. Henüz ulaşmadığınız seviyelerin ödülleri için ilerlemeye devam etmeniz gerekir.
 
 Ekranı açmak için oyunda <mark style="color:red;">**`.sezon`**</mark> yazmanız yeterlidir.
 
@@ -17,16 +19,16 @@ Ekranı açmak için oyunda <mark style="color:red;">**`.sezon`**</mark> yazman�
 
 ### Free Pass ve Season Pass <a href="#user-content-free-pass-ve-season-pass" id="user-content-free-pass-ve-season-pass"></a>
 
-|                  | Free Pass | Season Pass      |
-| ---------------- | --------- | ---------------- |
-| Ücret            | Ücretsiz  | 500 Nimloth Puan |
-| Günlük XP sınırı | 2.000     | 3.000            |
-| FREE ödüller     | ✔         | ✔                |
-| PREMIUM ödüller  | ✖         | ✔                |
+|                     | Free Pass | Season Pass      |
+| ------------------- | --------- | ---------------- |
+| Ücret               | Ücretsiz  | 500 Nimloth Puan |
+| Günlük XP sınırı    | 2.000     | 3.000            |
+| Free ödüller        | ✔         | ✔                |
+| Season Pass ödüller | ✖         | ✔                |
 
 Season Pass'i <mark style="color:red;">**Donate**</mark> menüsündeki <mark style="color:red;">**Season Pass**</mark> sekmesinden satın alabilirsiniz. Satın aldığınız sezon boyunca geçerlidir.
 
-### Season Pass Ekranı <a href="#user-content-season-pass-ekrani" id="user-content-season-pass-ekrani"></a>
+### Sezon Ekranı <a href="#user-content-season-pass-ekrani" id="user-content-season-pass-ekrani"></a>
 
 Ekranın solunda üç sekme bulunur:
 
@@ -90,7 +92,7 @@ Etkinlik iptal olursa ya da oyundan çıkıp elenirseniz katılım XP'si verilme
 | Kaynak                                                                                                                                                                | Season XP |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | [<mark style="color:red;">**Deniz ticareti**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/deniz-ticareti-sistemi) tamamlamak (değeri 50.000 altının üzerinde) | 150       |
-| [<mark style="color:red;">**Sipariş siparişinde**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/siparis-sistemi) satış yapmak (fiyatı en az 100.000 altın)     | 100       |
+| [<mark style="color:red;">**Sipariş sisteminde**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/siparis-sistemi) satış yapmak (fiyatı en az 100.000 altın)      | 100       |
 
 Siparişte XP siparişi dolduran satıcıya verilir. Kendi hesabınızdaki başka bir karakterin siparişi sayılmaz.
 
@@ -136,7 +138,7 @@ XP Boost, kullandıktan sonra belirli bir süre boyunca <mark style="color:red;"
 
 ### Sezon 1 Ödülleri <a href="#user-content-sezon-1-odulleri" id="user-content-sezon-1-odulleri"></a>
 
-Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> <mark style="color:red;"></mark><mark style="color:red;">t</mark>arihleri arasındadır.
+Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> tarihleri arasındadır.
 
 | Seviye | Gerekli toplam XP | Ödül                                                                        | Hat                                      |
 | ------ | ----------------- | --------------------------------------------------------------------------- | ---------------------------------------- |
@@ -167,7 +169,7 @@ Sezon 1, <mark style="color:red;">**1 Ocak 2027 – 31 Mart 2027**</mark> <mark 
 
 <figure><img src="../.gitbook/assets/season-pass-core-display.gif" alt=""><figcaption></figcaption></figure>
 
-<mark style="color:red;">**Ev Blueprint'leri**</mark> – Sezona özel üç yeni taş evin üretimini öğretir. Öğrendikten sonra evi House Crafting menüsünden üretebilirsiniz. Üretim için Craft Mastery, 100 Carpentry ve 100 Tinkering gerekir.
+<mark style="color:red;">**Ev Blueprint'leri**</mark> – Sezona özel üç yeni taş evin üretimini öğretir. Öğrendikten sonra evi House Crafting menüsünden üretebilirsiniz. Üretim için Craft Mastery 18. seviye, 100 Carpentry ve 100 Tinkering gerekir.
 
 <figure><img src="../.gitbook/assets/image (554).png" alt=""><figcaption></figcaption></figure>
 
