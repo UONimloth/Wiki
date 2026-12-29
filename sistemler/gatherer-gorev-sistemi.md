@@ -18,7 +18,7 @@ Eğer bu yeteneklerden biri <mark style="color:red;">**100 seviyesinde**</mark> 
 
 Vendor'a <mark style="color:red;">**"gorev"**</mark> yazarak o yeteneğe ait rastgele bir görev alabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/8ywF29TtdmFXeExGHlO2k45ojwkBOEplooS4QiZs.png)
+<figure><img src="../.gitbook/assets/image (585).png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Detaylarını Görüntüleme
 
@@ -28,9 +28,9 @@ Vendor'a <mark style="color:red;">**"gorev"**</mark> yazarak o yeteneğe ait ras
 
 • <mark style="color:red;">**Çift tıklayarak**</mark> detaylı görev menüsünü açabilir ve görev bilgilerini inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/p3J7FnkxBlX4V32Y9f8yzaofuqNA0zMzmT9X3vIf.png)
+<figure><img src="../.gitbook/assets/gatherer-gorev_02_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/BMJmhi862OPDDuKItixF36hbJcsm6IUsPGSkV4vp.png)
+<figure><img src="../.gitbook/assets/gatherer-gorev_03_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev İlerlemesi
 
@@ -44,7 +44,7 @@ Göreve sayılan kaynaklar görev belgesine <mark style="color:red;">**otomatik 
 
 • Görev boyunca <mark style="color:red;">**manuel olarak eşya eklemeniz gerekmez**</mark>**.**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/aJOICtgRKBafIzexmbZqaR9r7Ur34Vl5Q5QzluGe.png)
+<figure><img src="../.gitbook/assets/gatherer-gorev_04_gorev-ilerlemesi.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Teslimi ve Ödüller
 
@@ -52,9 +52,9 @@ Görevi tamamlamak için, görev menüsünde yer alan <mark style="color:red;">*
 
 Görev teslim edildikten sonra görev menüsünü tekrar açamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/9nhPsysp2uG4Fh97cWZYh6Jj4L0DAfP9DMJ18tst.png)
+<figure><img src="../.gitbook/assets/gatherer-gorev_05_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/daVagRDKEt876xK01jGDgwE7lI5Rv9c695vR4KiA.png)
+<figure><img src="../.gitbook/assets/gatherer-gorev_06_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
 Görevi başarıyla tamamladığınızda Gatherer XP ve Gold kazanırsınız.
 

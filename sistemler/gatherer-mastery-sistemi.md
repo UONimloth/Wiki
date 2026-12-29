@@ -14,27 +14,27 @@ Gatherer Mastery Sistemi, kazandığınız XP’ler aracılığıyla Fishing, Mi
 
 Gatherer Master Vendorlar, Sosaria’nın çeşitli bölgelerinde bulunur ve Gathering görevleri ile Mastery ilerlemenizi takip etmenizi sağlar. Vendorlarla etkileşime geçmek için yalnızca vendor üzerine çift tıklamanız yeterlidir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1a3hQhSEmnshIW72paA8WbjmC6QL2PETlOjfxZhL.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_01_gatherer-master-vendorlar.png" alt=""><figcaption></figcaption></figure>
 
 ## Gatherer Master Vendor Menüsü
 
 Gatherer Master Vendor’a çift tıklandığınınızda, aşağıdaki gibi bir menü açılır. Bu menüde üç farklı sekme bulunmaktadır:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/mDMo8VCjRbUHllAe3A8UFZW18DsXAjTPBE6eFqU2.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_02_gatherer-master-vendor-menusu.png" alt=""><figcaption></figcaption></figure>
 
 ## Mastery
 
 Mastery sekmesinde, mevcut Gatherer Mastery seviyenizi ve bir sonraki seviyeye geçmek için gereken XP miktarını görebilirsiniz. Eğer yeterli XP’ye sahipseniz, <mark style="color:red;">**Seviye Atla**</mark> butonu aktif olacaktır. Bu butona tıklayarak bir üst seviyeye geçebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UA0PdWsiiIKD9huKcRzKSHKt6P9QwnsMzjPPtllJ.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_03_mastery.png" alt=""><figcaption></figcaption></figure>
 
 ## Ödüller
 
 Ödüller sekmesinde, Gatherer Mastery seviyelerine göre alabileceğiniz ödülleri görebilirsiniz. Her ödülün yanında bir kilit simgesi veya tik işareti bulunur. Ödüller alınmadıysa ödül kutusu üzerinde kilit, alındıysa tik işareti gösterilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/yPkRUUBXmOSQyqoTslwxsCedIuPWTQirrLBGVmx3.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_04_oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/JNd5OUQUEBhunkoevrGwQvbnilhxHczkh2gIx9sq.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_05_oduller.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Seviyelere göre ödüller şu şekildedir:**</mark>
 
@@ -64,9 +64,9 @@ Mastery sekmesinde, mevcut Gatherer Mastery seviyenizi ve bir sonraki seviyeye g
 
 Bu sekmede, mevcut XP’lerini başka bir oyuncuya aktarabilirsiniz. Aktarılmak istenen XP miktarı yazılır ve <mark style="color:red;">**XP Aktar**</mark> butonuna basıldığında, bir XP Deed çantaya düşer.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/gXu0vSVf4EdiNuwuR9kXAEa7T9Q5dICc7JVMtPrf.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_06_xp-aktar.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/mf1WRxXMIyE5g2Kh3YlQTnfTatHyQTV32P6UKEUl.png)
+<figure><img src="../.gitbook/assets/gatherer-mastery_07_xp-aktar.png" alt=""><figcaption></figcaption></figure>
 
 ## Seviye Sınırı
 
