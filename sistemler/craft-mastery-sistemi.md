@@ -12,13 +12,13 @@ Craft Mastery Sistemi, görevlerden kazandığınız XP’ler aracılığıyla c
 
 Craft Master Vendorlar, çeşitli şehirlerde yer almaktadır ve bu vendorlar ile etkileşime girerek Craft Mastery Sistemi'ni kullanabilirsiniz. Vendorlar ile etkileşime geçmek için, vendor üzerine çift tıklamanız gerekmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CuOJ6IGpgbHQxA7AgFk940pxgXZCutd5QFQP125s.png)
+<figure><img src="../.gitbook/assets/craft-mastery_01_craft-master-vendorlar.png" alt=""><figcaption></figcaption></figure>
 
 ## Craft Master Vendor Menüsü
 
 Craft Master Vendor’a çift tıklandığınızda, aşağıdaki gibi bir menü açılır. Bu menüde üç farklı sekme bulunmaktadır:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/W9eIt59kSYhEq2rfCf2NcDseCnKb2WaSc1vtx3OR.png)
+<figure><img src="../.gitbook/assets/craft-mastery_02_craft-master-vendor-menusu.png" alt=""><figcaption></figcaption></figure>
 
 ## Mastery
 
@@ -26,15 +26,15 @@ Mastery sekmesinde, mevcut Craft Mastery seviyenizi ve bir sonraki seviyeye geç
 
 Ayrıca bu menüde seviye atladığınızda bir ödül kazanacaksanız o ödüle dair bilgi mesajı da verilmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CgXOwsyFuu8ZM3dbI9rYkX0eC6v6UMO7k9GbMZYi.png)
+<figure><img src="../.gitbook/assets/craft-mastery_03_mastery.png" alt=""><figcaption></figcaption></figure>
 
 ## Ödüller
 
 Ödüller sekmesinde, Craft Mastery seviyelerine göre alabileceğiniz ödülleri görebilirsiniz. Her ödülün yanında bir kilit simgesi veya tik işareti bulunur. Ödüller alınmadıysa ödül kutusu üzerinde kilit, alındıysa tik işareti gösterilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/17FN1BAKag1ZMNLt2krGy0pVgog54toIKonPoQNd.png)
+<figure><img src="../.gitbook/assets/craft-mastery_04_oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xRO2fGh0rvCDwdYJepWQYDFQw1rOMCbrLvdFmBNT.png)
+<figure><img src="../.gitbook/assets/craft-mastery_05_oduller.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Seviyelere göre ödüller şu şekildedir:**</mark>
 
@@ -64,9 +64,9 @@ Ayrıca bu menüde seviye atladığınızda bir ödül kazanacaksanız o ödüle
 
 Bu sekmede, mevcut XP’lerini başka bir oyuncuya aktarabilirsiniz. Aktarılmak istenen XP miktarı yazılır ve <mark style="color:red;">**XP Aktar**</mark> butonuna basıldığında, bir XP Deed çantaya düşer.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kIfBavz39rjSd8bjPwSGYFwUTYiHA3CBuJK5dteJ.png)
+<figure><img src="../.gitbook/assets/craft-mastery_06_xp-aktar.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VJhyZe4QqG9HzmgL7r1rV1BuQ9tfJmtWLOq4GCGf.png)
+<figure><img src="../.gitbook/assets/craft-mastery_07_xp-aktar.png" alt=""><figcaption></figcaption></figure>
 
 ## Seviye Sınırı
 

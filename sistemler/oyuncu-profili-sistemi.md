@@ -110,7 +110,7 @@ Bu sekme üzerinden [<mark style="color:red;">**Wrestling**</mark>](https://niml
 
 Ancak dikkat! Bu iki bonus <mark style="color:red;">**aynı anda aktif edilemez**</mark>. Dilediğiniz zaman birini devre dışı bırakıp diğerini etkinleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lE4PrLwtJS9Hbgr9R4hkXD6uelulwPzWwN0SqwYl.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_01_bonuslar.png" alt=""><figcaption></figcaption></figure>
 
 ## Evler (Yalnızca Premium Oyuncular İçin)
 
@@ -126,7 +126,7 @@ Bu sekmede sahibi, ortağı ya da dostu olduğunuz evleri görüntüleyebilirsin
 
 Sol tarafta yer alan butona tıklayarak, <mark style="color:red;">**çantanızda bir Rune Marker mevcutsa evin marklanmış Rune'unu elde edebilirsiniz.**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/C7D9wE8dk5xswVtXTFORWBkm0p4nxzeVLjoeZwq9.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_02_evler.png" alt=""><figcaption></figcaption></figure>
 
 ## Büyüler
 
@@ -164,16 +164,16 @@ Bu sekme, karakterinize özel görünürlük sağlayan ünvanları yönetebilece
 
 Yetenek seviyesi <mark style="color:red;">**98.0’ın üzerinde olan**</mark> yeteneklerinize ait ünvanlardan birini seçebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/rZDRxSL9Zi29XYka7ycMeatEgsuhkbYPzakHANqT.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_03_skill-unvanlari.png" alt=""><figcaption></figcaption></figure>
 
 ### Achievement Ünvanları
 
 Oyun içerisindeki başarımlarınıza göre kazandığınız ünvanları bu sekmeden görüntüleyebilir ve istediğinizi aktif edebilirsiniz. [<mark style="color:red;">**Achievement sisteminden**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/achievement-sistemi) elde edilen bu ünvanlar, karakter gelişiminizi ve başarılarınızı yansıtır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/TwAbeIDdOGXgXSFApzGQsXkPzB1ovZbtE32wnada.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_04_achievement-unvanlari.png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery Ünvanları
 
 [<mark style="color:red;">**Craft Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-mastery-sistemi)<mark style="color:red;">**,**</mark> [<mark style="color:red;">**Gatherer Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/gatherer-mastery-sistemi)<mark style="color:red;">**,**</mark> [<mark style="color:red;">**Tamer Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/tamer-mastery-sistemi) veya [<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) seviyeleriniz <mark style="color:red;">**20'yi tamamladığında**</mark>, bu yeteneklere özel ünvanlardan birini seçme hakkı kazanırsınız. Bu ünvanlar, emeğinizin ve ustalığınızın bir göstergesi olarak karakterinizin isminin yanında sergilenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/cdZ1bTopgoK45TbBcONeM4fHNfdc24Qx25omMVmM.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_05_mastery-unvanlari.png" alt=""><figcaption></figcaption></figure>

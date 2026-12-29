@@ -8,7 +8,7 @@ Eğer bu yeteneklerden biri <mark style="color:red;">**100 seviyesinde**</mark> 
 
 Vendor'a <mark style="color:red;">**"gorev"**</mark> yazarak o yeteneğe ait rastgele bir görev alabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4KWMzVUwdpENUu70JFmkfrMC3cFstiioYAbbFHXM.png)
+<figure><img src="../.gitbook/assets/craft-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Detaylarını Görüntüleme
 
@@ -64,7 +64,7 @@ Kazandığınız Craft XP ile [<mark style="color:red;">**Craft Mastery**</mark>
 
 ## Bir Kerede Sadece Bir Görev
 
-Her seferinde yalnızca bir yetenekten görev alabilirsiniz. Görevi iptal ettiğinizde, görev belgesine eklediğiniz eşyalar geri verilmez.&#x20;
+Her seferinde yalnızca bir yetenekten görev alabilirsiniz. Görevi iptal ettiğinizde, görev belgesine eklediğiniz eşyalar geri verilmez.
 
 Aynı yetenekten yeni bir görev alabilmek için <mark style="color:red;">**4 saat**</mark> beklemeniz gerekir. Bu süre içinde başka bir yetenekten görev alabilirsiniz.
 

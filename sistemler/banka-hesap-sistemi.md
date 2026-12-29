@@ -42,13 +42,13 @@ Bu yöntemde altın göndermek istediğiniz kişinin hesap numarasını girmeniz
 
 Hesap numarasını ilgili alana yazın ve <mark style="color:red;">**Kontrol Et**</mark> butonuna tıklayın.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Accppv5u5dfPGZuck1l6hXMug0cpNmBXUab4Eb2y.png)
+<figure><img src="../.gitbook/assets/banka-hesap_01_hesap-no-ile-gonder.png" alt=""><figcaption></figcaption></figure>
 
 Hesap numarası geçerliyse, ikinci bir ekrana yönlendirilirsiniz.
 
 Bu ekranda alıcının karakter adı ve diğer temel bilgileri görüntüleyebilirsiniz. Göndermek istediğiniz altın miktarını girip <mark style="color:red;">**Gönder**</mark> butonuna tıkladığınızda altın transfer işleminiz tamamlanacaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YHktTWgCNoFwhXHderVm2knun1oYwh6SLjtMmj86.png)
+<figure><img src="../.gitbook/assets/banka-hesap_02_hesap-no-ile-gonder.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/hesap 1.gif" alt=""><figcaption></figcaption></figure>
 
