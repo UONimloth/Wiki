@@ -1,5 +1,7 @@
 # Frying Pan
 
+<figure><img src="../../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
+
 Frying Pan, büyük miktarda balığı kısa sürede pişirmenizi sağlayan özel bir üretim aracıdır. Özellikle yüksek miktarda balık işleyen oyuncular için normal pişirme yöntemlerine göre çok daha hızlı bir kullanım sunar.
 
 Bu eşyayı Fisher Vendor üzerinden satın alabilir veya Craft karakterleriniz ile üretebilirsiniz.

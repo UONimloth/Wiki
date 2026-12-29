@@ -1,6 +1,6 @@
 # Roll of String
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/FoRjPQhRCjv61F9TztS2xEoHzLcRaM1V9oUDjV1k.png)
+<figure><img src="../../.gitbook/assets/image (582).png" alt=""><figcaption></figcaption></figure>
 
 Roll of String, çeşitli dekoratif ve yardımcı crafting tariflerinde kullanılan temel bir üretim malzemesidir.
 

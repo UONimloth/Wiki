@@ -1,6 +1,6 @@
 # Silver Hatchet
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/dyGVfeYlBhgi2V7dbKr3LILuhqhZZdIW5TGj0Ema.png)
+<figure><img src="../../.gitbook/assets/image (575).png" alt=""><figcaption></figcaption></figure>
 
 Silver Hatchet, standart baltalara kıyasla <mark style="color:red;">**hem daha dayanıklı**</mark>, hem de <mark style="color:red;">**daha verimli**</mark> kaynak toplama imkânı sağlayan gelişmiş bir madencilik aracıdır.
 

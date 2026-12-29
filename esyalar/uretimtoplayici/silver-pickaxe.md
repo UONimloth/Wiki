@@ -1,6 +1,6 @@
 # Silver Pickaxe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/8RRlU3A5o36nFk8Jl1Y8ApGEhw4X1MEEInBmvp48.png)
+<figure><img src="../../.gitbook/assets/image (579).png" alt=""><figcaption></figcaption></figure>
 
 Silver Pickaxe, standart kazmalara kıyasla hem <mark style="color:red;">**daha dayanıklı**</mark>, hem de <mark style="color:red;">**daha verimli**</mark> kaynak toplama imkânı sağlayan gelişmiş bir madencilik aracıdır.
 

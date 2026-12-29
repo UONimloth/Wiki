@@ -1,6 +1,6 @@
 # Gold Pickaxe
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1UnDDUoClULE1lrakOzWak3ZUKwmipJfVwgRQqXF.png)
+<figure><img src="../../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
 
 Gold Pickaxe, madencilikte en yüksek verimlilik sunan gelişmiş toplama araçlarından biridir.
 

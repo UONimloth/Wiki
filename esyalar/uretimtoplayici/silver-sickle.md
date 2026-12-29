@@ -1,6 +1,6 @@
 # Silver Sickle
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/icUgSOuwxE5GSNosvOhfo4PRHIbRhESd0xUTv03F.png)
+<figure><img src="../../.gitbook/assets/image (577).png" alt=""><figcaption></figcaption></figure>
 
 Silver Sickle, normal Sickle’a kıyasla <mark style="color:red;">**hem daha dayanıklı**</mark>, hem de [<mark style="color:red;">**Rare Flower**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/rare-dye-sistemi) toplama ve [<mark style="color:red;">**Farming**</mark>](https://nimloth-uo.gitbook.io/wiki/yetenekler/farming) mahsul hasadı sırasında çeşitli avantajlar sağlayan gelişmiş bir toplama aracıdır.
 

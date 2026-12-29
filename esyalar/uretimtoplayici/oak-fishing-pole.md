@@ -1,6 +1,6 @@
 # Oak Fishing Pole
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qzJrt38SnBvTISK3uhNhDE6HCwAKGr75mBYBAnWh.png)
+<figure><img src="../../.gitbook/assets/image (573).png" alt=""><figcaption></figcaption></figure>
 
 Oak Fishing Pole, deneyimli balıkçılar için geliştirilmiş özel bir oltadır.
 

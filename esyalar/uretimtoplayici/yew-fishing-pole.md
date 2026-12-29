@@ -1,6 +1,6 @@
 # Yew Fishing Pole
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1hbKhfncfIHOXFrsbBqPFXhPGHPNLi57aPp0nFp0.png)
+<figure><img src="../../.gitbook/assets/image (574).png" alt=""><figcaption></figcaption></figure>
 
 Yew Fishing Pole, deneyimli balıkçılar için geliştirilmiş özel bir oltadır.
 

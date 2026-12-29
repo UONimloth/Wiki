@@ -1,6 +1,6 @@
 # Gold Sickle
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/B6lrS8yujn57eNeTPfBw8Xicp7M0jXvTRVAfmb4j.png)
+<figure><img src="../../.gitbook/assets/image (578).png" alt=""><figcaption></figcaption></figure>
 
 Gold Sickle, Silver Sickle’ın daha gelişmiş bir versiyonu olup hem daha dayanıklı, hem de daha yüksek verimlilikle toplanabilir kaynak sağlamaktadır.
 

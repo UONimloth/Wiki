@@ -1,6 +1,6 @@
 # Gold Hatchet
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/eLQEx7usrCOY428TIOnrY3kAhpFXeJcGSJoKD7i9.png)
+<figure><img src="../../.gitbook/assets/image (576).png" alt=""><figcaption></figcaption></figure>
 
 Gold Hatchet, odun toplayıcılıkta en yüksek verimlilik sunan gelişmiş toplama araçlarından biridir.
 

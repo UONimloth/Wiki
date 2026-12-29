@@ -1,6 +1,6 @@
 # Silica Crystal
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/G9BwBopBMEUiZUUPx0Xr1W8tjcLHyYafERTxUqhb.png)
+<figure><img src="../../.gitbook/assets/G9BwBopBMEUiZUUPx0Xr1W8tjcLHyYafERTxUqhb.png" alt=""><figcaption></figcaption></figure>
 
 Silica Crystal, cam türevi eşyaların üretiminde kullanılan temel bir işlenmiş materyaldir.
 
@@ -18,7 +18,7 @@ Silica Crystal, şehirlerde bulunan Glassblowing Tool yardımıyla üretilebilme
 
 Gerekli malzemeleri temin ettikten sonra, Glassblowing Tool üzerinden üretim işlemini gerçekleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nda8SgCOmbohQENK77ZjB3VqOhgFA5LkgjyW4PCD.png)
+<figure><img src="../../.gitbook/assets/image (572).png" alt=""><figcaption></figcaption></figure>
 
 ## Genel Değerlendirme
 

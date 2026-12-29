@@ -1,5 +1,7 @@
 # Oil Cloth
 
+<figure><img src="../../.gitbook/assets/CgcA1cpbYbKXSbGPnqqwlzdUsZwSQ1Yw9Yux8DKt.png" alt=""><figcaption></figcaption></figure>
+
 Oil Cloth, silahların üzerindeki zehri temizlemek için kullanılan özel bir eşyadır.
 
 Bu eşya sayesinde kendi silahınızdaki zehri silebildiğiniz gibi, başka bir oyuncunun elindeki silahın zehrini de temizleyebilirsiniz.
@@ -7,8 +9,6 @@ Bu eşya sayesinde kendi silahınızdaki zehri silebildiğiniz gibi, başka bir 
 Oil Cloth, yalnızca Tailor karakterler tarafından üretilebilir.
 
 Üretimi için 2 Cloth, 1 Cure Potion ve 84.6 Tailoring yeteneği gerekmektedir.
-
-<figure><img src="../../.gitbook/assets/CgcA1cpbYbKXSbGPnqqwlzdUsZwSQ1Yw9Yux8DKt.png" alt=""><figcaption></figcaption></figure>
 
 ## Kullanım Şartları ve Mekanik
 
