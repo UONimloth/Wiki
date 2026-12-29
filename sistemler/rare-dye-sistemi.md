@@ -16,6 +16,8 @@ Rüzgârın, toprağın ve zamanın etkisiyle biçimlenmiş bu bitkiler, boyalar
 
 ### Desert Bluebless
 
+<figure><img src="../.gitbook/assets/rare-dye_01_desert-bluebless.png" alt=""><figcaption></figcaption></figure>
+
 Bölge: <mark style="color:red;">**Desert of Compassion**</mark>
 
 Renk: <mark style="color:red;">**Mavi**</mark>
@@ -28,9 +30,9 @@ Kuru rüzgârların estiği bu topraklarda, mavi yaprakları adeta gökyüzünü
 
 Onu bulmak, doğanın sessiz bir ödülüdür.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/rVfrA1p49CQB4xpixZzwboZOPOjXrXxYBMr17OJX.png)
-
 ### Swamp Rose
+
+<figure><img src="../.gitbook/assets/rare-dye_02_swamp-rose.png" alt=""><figcaption></figcaption></figure>
 
 Bölge: <mark style="color:red;">**The Fens of the Dead**</mark>
 
@@ -44,9 +46,9 @@ Yoğun nemli hava ve karanlık bataklıklar arasında parlayan kırmızı yaprak
 
 Yalnızca dikkatli toplayıcılar, bu çiçeği zarar vermeden koparabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ARwzxVYWLXSgl5doVjQVYgTsWmnhlrtKC1PCTZZO.png)
-
 ### Tansy Ragwort
+
+<figure><img src="../.gitbook/assets/rare-dye_03_tansy-ragwort.png" alt=""><figcaption></figcaption></figure>
 
 Bölge: <mark style="color:red;">**Windemere Woods**</mark>
 
@@ -59,8 +61,6 @@ Tansy Ragwort, Windemere Woods’un derinliklerinde yetişen narin ama dirençli
 Orman zeminindeki yosunların arasında gizlenir ve yalnızca sabahın erken saatlerinde açar.
 
 Toprakla dost olanlar, bu nadir bitkiyi fark edip toplayabilirler.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/NyKhMkabBt7oGGCstSO1Xje8QIVTU9TcfmSapp1L.png)
 
 ## Toplama Mekaniği
 
@@ -210,7 +210,7 @@ Sağ ve sol ok butonları kullanılarak farklı kıyafet kombinasyonları arası
 
 <figure><img src="../.gitbook/assets/image (273).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (274).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (584).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/rare dye.gif" alt=""><figcaption></figcaption></figure>
 

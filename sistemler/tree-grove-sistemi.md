@@ -6,9 +6,9 @@ Sosaria’nın ormanları artık daha da değerli! Yeni Tree Grove sistemi sayes
 
 Sosaria üzerindeki ormanlık bölgelerde rastgele yerlerde beliren özel ağaçlara <mark style="color:red;">**Tree Grove**</mark> adı verilir. Bu ağaçlar, yalnızca odunculuk yeteneği 100 olan oyuncular tarafından kesilebilir. Ağacın türünü renk tonlarından anlayabilir veya doğrudan ağaca tıklayarak hangi tür olduğunu öğrenebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/v7inqRVgKubXfuKDJzAYukuOn4Y0ePpFfKAwpldP.png)
+<figure><img src="../.gitbook/assets/tree-grove_01_tree-grove-nedir.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4KCEtATG7CmGVoOlXuyIQvjMKgm9CofTbdJJznNy.png)
+<figure><img src="../.gitbook/assets/tree-grove_02_tree-grove-nedir.png" alt=""><figcaption></figcaption></figure>
 
 ### Kesim İçin Gerekenler
 
