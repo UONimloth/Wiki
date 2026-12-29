@@ -1,10 +1,10 @@
 # Weapon Combiner
 
+<figure><img src="../../.gitbook/assets/8c9PuSgQUAEgeedn6bjmvohYqxv8wCYhI3szDdjE.png" alt=""><figcaption></figcaption></figure>
+
 Weapon Combiner, oyuncuların ellerindeki fazla magical silahları kullanarak belirli bir şansla <mark style="color:red;">**+15**</mark> silahlar elde edebildikleri özel bir üretim eşyasıdır.
 
 Çalışma mantığı genel olarak Blueprint Combiner ile benzerlik gösterir, ancak bu sistem tamamen silah seviyeleri ve olasılık mekanikleri üzerine kuruludur.
-
-<figure><img src="../../.gitbook/assets/8c9PuSgQUAEgeedn6bjmvohYqxv8wCYhI3szDdjE.png" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Çalışır?
 

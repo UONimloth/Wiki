@@ -1,5 +1,7 @@
 # Item Storage
 
+<figure><img src="../../.gitbook/assets/image (571).png" alt=""><figcaption></figcaption></figure>
+
 Item Storage, eşyalarınızı tek bir yerde toplayarak düzenli şekilde saklamanızı ve depolama işlemlerini kolaylaştırmanızı sağlayan özel bir depolama sistemidir.
 
 Bu eşyayı Provisioner Vendor üzerinden <mark style="color:red;">**149.500 gold**</mark> karşılığında satın alabilirsiniz.
@@ -9,10 +11,6 @@ Bu eşyayı Provisioner Vendor üzerinden <mark style="color:red;">**149.500 gol
 Satın aldıktan sonra bankadayken eşya üzerine çift tıklayarak Item Storage'ı karakterinize bağlayabilirsiniz.
 
 Bağlandıktan sonra Item Storage yalnızca size özel hale gelir ve başka oyuncular tarafından kullanılamaz.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/cG2F1WshIDYzGo6cABAR1KASgtTjhmT2FVsBIm5I.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/gaQattga2DzYTZqhd2cw1nxR5yzsG0zVR7k2vko1.png)
 
 <mark style="color:red;">**Not: Item Storage yalnızca bankanızın en üst sırasında bulunduğunda kullanılabilir.**</mark>
 
@@ -51,7 +49,7 @@ Ekranın alt kısmında bulunan miktar alanına çıkartmak istediğiniz sayıy�
 
 <figure><img src="../../.gitbook/assets/image (264).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WAnklhFMzMIFJLKZEmzNUhVJ7vgXl8kdNVqZIs67.png)
+<figure><img src="../../.gitbook/assets/image (570).png" alt=""><figcaption></figcaption></figure>
 
 Ek olarak, ekranın alt kısmında yer alan <mark style="color:red;">**“Tümünü Seç”**</mark> butonuna basarak mevcut kategorideki tüm eşyaları hızlıca seçebilirsiniz.
 
@@ -63,7 +61,7 @@ Bu özellik toplu işlem yapmak isteyen oyuncular için büyük kolaylık sağla
 
 Girilen miktar, seçilen eşyanın Item Storage içerisindeki stok miktarından fazla ise sistem otomatik olarak mevcut stok miktarı kadar eşya çıkartır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nXkbVC4j6hizrIO9g4gg3W8Nes3eCYHypmV39hLT.png)
+<figure><img src="../../.gitbook/assets/nXkbVC4j6hizrIO9g4gg3W8Nes3eCYHypmV39hLT.png" alt=""><figcaption></figcaption></figure>
 
 ## Item Storage Ayarları
 

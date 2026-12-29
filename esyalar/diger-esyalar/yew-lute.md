@@ -1,6 +1,6 @@
 # Yew Lute
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/5rnmBCkBbkG7ofjoSOGEuD3Y5xyUGEGqJMcKIGAA.png)
+<figure><img src="../../.gitbook/assets/5rnmBCkBbkG7ofjoSOGEuD3Y5xyUGEGqJMcKIGAA (1).png" alt=""><figcaption></figcaption></figure>
 
 Yew Lute, Discordance yeteneğini icra eden ustalar için özel olarak tasarlanmış eşsiz bir çalgıdır.
 

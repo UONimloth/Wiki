@@ -1,12 +1,12 @@
 # Blueprint Combiner
 
+<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9.png" alt=""><figcaption></figcaption></figure>
+
 Blueprint Combiner, hazine avlarından elde edilebilen özel bir üretim eşyasıdır.
 
 Bu eşya sayesinde, elinizde biriken fazla [<mark style="color:red;">**Blueprintleri**</mark>](../../sistemler/blueprint-sistemi.md) bir araya getirerek yeni ve farklı bir blueprint elde edebilirsiniz.
 
 Sistemin amacı, değer kazandırmakta zorlanan düşük seviye blueprintlerin anlamlı bir şekilde değerlendirilmesini sağlamaktır.
-
-<figure><img src="../../.gitbook/assets/4pPoDgEtFXDslWxf5pC0S2Ridvd33qanjMimgTC9.png" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Çalışır?
 
