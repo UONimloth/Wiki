@@ -9970,7 +9970,7 @@ Eğer bu yeteneklerden biri <mark style="color:red;">**100 seviyesinde**</mark> 
 
 Vendor'a <mark style="color:red;">**"gorev"**</mark> yazarak o yeteneğe ait rastgele bir görev alabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4KWMzVUwdpENUu70JFmkfrMC3cFstiioYAbbFHXM.png)
+<figure><img src="../.gitbook/assets/craft-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Detaylarını Görüntüleme
 
@@ -10026,7 +10026,7 @@ Kazandığınız Craft XP ile [<mark style="color:red;">**Craft Mastery**</mark>
 
 ## Bir Kerede Sadece Bir Görev
 
-Her seferinde yalnızca bir yetenekten görev alabilirsiniz. Görevi iptal ettiğinizde, görev belgesine eklediğiniz eşyalar geri verilmez.&#x20;
+Her seferinde yalnızca bir yetenekten görev alabilirsiniz. Görevi iptal ettiğinizde, görev belgesine eklediğiniz eşyalar geri verilmez.
 
 Aynı yetenekten yeni bir görev alabilmek için <mark style="color:red;">**4 saat**</mark> beklemeniz gerekir. Bu süre içinde başka bir yetenekten görev alabilirsiniz.
 
@@ -10692,13 +10692,13 @@ Craft Mastery Sistemi, görevlerden kazandığınız XP’ler aracılığıyla c
 
 Craft Master Vendorlar, çeşitli şehirlerde yer almaktadır ve bu vendorlar ile etkileşime girerek Craft Mastery Sistemi'ni kullanabilirsiniz. Vendorlar ile etkileşime geçmek için, vendor üzerine çift tıklamanız gerekmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CuOJ6IGpgbHQxA7AgFk940pxgXZCutd5QFQP125s.png)
+<figure><img src="../.gitbook/assets/craft-mastery_01_craft-master-vendorlar.png" alt=""><figcaption></figcaption></figure>
 
 ## Craft Master Vendor Menüsü
 
 Craft Master Vendor’a çift tıklandığınızda, aşağıdaki gibi bir menü açılır. Bu menüde üç farklı sekme bulunmaktadır:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/W9eIt59kSYhEq2rfCf2NcDseCnKb2WaSc1vtx3OR.png)
+<figure><img src="../.gitbook/assets/craft-mastery_02_craft-master-vendor-menusu.png" alt=""><figcaption></figcaption></figure>
 
 ## Mastery
 
@@ -10706,15 +10706,15 @@ Mastery sekmesinde, mevcut Craft Mastery seviyenizi ve bir sonraki seviyeye geç
 
 Ayrıca bu menüde seviye atladığınızda bir ödül kazanacaksanız o ödüle dair bilgi mesajı da verilmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CgXOwsyFuu8ZM3dbI9rYkX0eC6v6UMO7k9GbMZYi.png)
+<figure><img src="../.gitbook/assets/craft-mastery_03_mastery.png" alt=""><figcaption></figcaption></figure>
 
 ## Ödüller
 
 Ödüller sekmesinde, Craft Mastery seviyelerine göre alabileceğiniz ödülleri görebilirsiniz. Her ödülün yanında bir kilit simgesi veya tik işareti bulunur. Ödüller alınmadıysa ödül kutusu üzerinde kilit, alındıysa tik işareti gösterilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/17FN1BAKag1ZMNLt2krGy0pVgog54toIKonPoQNd.png)
+<figure><img src="../.gitbook/assets/craft-mastery_04_oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xRO2fGh0rvCDwdYJepWQYDFQw1rOMCbrLvdFmBNT.png)
+<figure><img src="../.gitbook/assets/craft-mastery_05_oduller.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Seviyelere göre ödüller şu şekildedir:**</mark>
 
@@ -10744,9 +10744,9 @@ Ayrıca bu menüde seviye atladığınızda bir ödül kazanacaksanız o ödüle
 
 Bu sekmede, mevcut XP’lerini başka bir oyuncuya aktarabilirsiniz. Aktarılmak istenen XP miktarı yazılır ve <mark style="color:red;">**XP Aktar**</mark> butonuna basıldığında, bir XP Deed çantaya düşer.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kIfBavz39rjSd8bjPwSGYFwUTYiHA3CBuJK5dteJ.png)
+<figure><img src="../.gitbook/assets/craft-mastery_06_xp-aktar.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VJhyZe4QqG9HzmgL7r1rV1BuQ9tfJmtWLOq4GCGf.png)
+<figure><img src="../.gitbook/assets/craft-mastery_07_xp-aktar.png" alt=""><figcaption></figcaption></figure>
 
 ## Seviye Sınırı
 
@@ -10799,13 +10799,13 @@ Bu yöntemde altın göndermek istediğiniz kişinin hesap numarasını girmeniz
 
 Hesap numarasını ilgili alana yazın ve <mark style="color:red;">**Kontrol Et**</mark> butonuna tıklayın.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Accppv5u5dfPGZuck1l6hXMug0cpNmBXUab4Eb2y.png)
+<figure><img src="../.gitbook/assets/banka-hesap_01_hesap-no-ile-gonder.png" alt=""><figcaption></figcaption></figure>
 
 Hesap numarası geçerliyse, ikinci bir ekrana yönlendirilirsiniz.
 
 Bu ekranda alıcının karakter adı ve diğer temel bilgileri görüntüleyebilirsiniz. Göndermek istediğiniz altın miktarını girip <mark style="color:red;">**Gönder**</mark> butonuna tıkladığınızda altın transfer işleminiz tamamlanacaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YHktTWgCNoFwhXHderVm2knun1oYwh6SLjtMmj86.png)
+<figure><img src="../.gitbook/assets/banka-hesap_02_hesap-no-ile-gonder.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/hesap 1.gif" alt=""><figcaption></figcaption></figure>
 
@@ -11080,7 +11080,7 @@ Bu sekme üzerinden [<mark style="color:red;">**Wrestling**</mark>](https://niml
 
 Ancak dikkat! Bu iki bonus <mark style="color:red;">**aynı anda aktif edilemez**</mark>. Dilediğiniz zaman birini devre dışı bırakıp diğerini etkinleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lE4PrLwtJS9Hbgr9R4hkXD6uelulwPzWwN0SqwYl.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_01_bonuslar.png" alt=""><figcaption></figcaption></figure>
 
 ## Evler (Yalnızca Premium Oyuncular İçin)
 
@@ -11096,7 +11096,7 @@ Bu sekmede sahibi, ortağı ya da dostu olduğunuz evleri görüntüleyebilirsin
 
 Sol tarafta yer alan butona tıklayarak, <mark style="color:red;">**çantanızda bir Rune Marker mevcutsa evin marklanmış Rune'unu elde edebilirsiniz.**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/C7D9wE8dk5xswVtXTFORWBkm0p4nxzeVLjoeZwq9.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_02_evler.png" alt=""><figcaption></figcaption></figure>
 
 ## Büyüler
 
@@ -11134,19 +11134,19 @@ Bu sekme, karakterinize özel görünürlük sağlayan ünvanları yönetebilece
 
 Yetenek seviyesi <mark style="color:red;">**98.0’ın üzerinde olan**</mark> yeteneklerinize ait ünvanlardan birini seçebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/rZDRxSL9Zi29XYka7ycMeatEgsuhkbYPzakHANqT.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_03_skill-unvanlari.png" alt=""><figcaption></figcaption></figure>
 
 ### Achievement Ünvanları
 
 Oyun içerisindeki başarımlarınıza göre kazandığınız ünvanları bu sekmeden görüntüleyebilir ve istediğinizi aktif edebilirsiniz. [<mark style="color:red;">**Achievement sisteminden**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/achievement-sistemi) elde edilen bu ünvanlar, karakter gelişiminizi ve başarılarınızı yansıtır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/TwAbeIDdOGXgXSFApzGQsXkPzB1ovZbtE32wnada.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_04_achievement-unvanlari.png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery Ünvanları
 
 [<mark style="color:red;">**Craft Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-mastery-sistemi)<mark style="color:red;">**,**</mark> [<mark style="color:red;">**Gatherer Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/gatherer-mastery-sistemi)<mark style="color:red;">**,**</mark> [<mark style="color:red;">**Tamer Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/tamer-mastery-sistemi) veya [<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) seviyeleriniz <mark style="color:red;">**20'yi tamamladığında**</mark>, bu yeteneklere özel ünvanlardan birini seçme hakkı kazanırsınız. Bu ünvanlar, emeğinizin ve ustalığınızın bir göstergesi olarak karakterinizin isminin yanında sergilenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/cdZ1bTopgoK45TbBcONeM4fHNfdc24Qx25omMVmM.png)
+<figure><img src="../.gitbook/assets/oyuncu-profili_05_mastery-unvanlari.png" alt=""><figcaption></figcaption></figure>
 
 
 --- Dosya: ./sistemler/tamer-mastery-sistemi.md ---
