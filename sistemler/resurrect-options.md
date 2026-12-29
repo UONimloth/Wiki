@@ -4,7 +4,7 @@
 
 Oyunda öldüğünüzde karakterinizin üzerinde bir Ankh simgesi belirir. Bu simgeye tıkladığınızda karşınıza bir canlanma seçenekleri menüsü çıkar. Bu menüde toplam 6 farklı seçenek sunulur:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LA4TRUqFWrsN4zPNYCNN6TcQGJIsR6NR9zZYk85Y.png)
+<figure><img src="../.gitbook/assets/resurrect-options_01_resurrect-options (1).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,9 +36,9 @@ Kullanım için:
 
 Bu seçeneği kullanabilmek için <mark style="color:red;">**1 adet**</mark> Resurrection Stone gereklidir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/eZjLo5LseRrqBY4shrRjs0a8BZUWpcZEn1gm2ReC.png)
+<figure><img src="../.gitbook/assets/resurrect-options_02_kayitli-oldugum-sehre-isinlan.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/GhRp1nqeQ3nmKOEeuchqYp1mQ0HxzoQYxAvWHGUG.png)
+<figure><img src="../.gitbook/assets/resurrect-options_03_kayitli-oldugum-sehre-isinlan.png" alt=""><figcaption></figcaption></figure>
 
 ## Evime Işınlan ve Canlan
 
@@ -88,7 +88,7 @@ Bu işlem sonrasında Resurrection Stone sayınız sistemde tanımlanır ve Resu
 
 Dikkat: Bu kullanım işlemi geri alınamaz. Taşı kullandıktan sonra tekrar geri alamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0g78q2IxdAZ5QBIRGuXt5GP8KNjdEaN2obIce2RT.png)
+<figure><img src="../.gitbook/assets/resurrect-options_04_resurrection-stone-nedir-ve-nasil-kullanilir.png" alt=""><figcaption></figcaption></figure>
 
 ## Canlanma Penceresini Yeniden Açmak
 

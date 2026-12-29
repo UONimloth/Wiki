@@ -4,9 +4,9 @@ Sosaria'nın yer altı zenginlikleri artık daha değerli!
 
 Maden bölgelerinde rastgele beliren cevher yığınlarına Mining Vein adı verilir. Bu cevherler, yalnızca madencilik yeteneği 100 olan oyuncular tarafından kazılabilir. Cevhere tıkladığınızda hangi tür madeni içerdiğini görebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WMbieVjBly4WAjTm7SBt7FJysF1B2SRyF3AG5tVr.png)
+<figure><img src="../.gitbook/assets/image (586).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/q16UQdMLsmQ3MXOCSL5VkGjwbphAyffOzmpVBCsY.png)
+<figure><img src="../.gitbook/assets/mining-vein_01_mining-vein.png" alt=""><figcaption></figcaption></figure>
 
 ## Kazım İçin Gerekenler
 

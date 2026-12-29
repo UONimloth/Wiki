@@ -22,7 +22,7 @@ Aileyi kurduktan sonra <mark style="color:red;">**.ailem**</mark> komutunu kulla
 
 Bu menü, ailedeki rolünüze göre farklılık gösterebilir. Menü ilk açıldığında sistem hakkında kısa bir bilgilendirme mesajı görüntülenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jEtGK89sQwHqtItPeMNpPqc1DeYhpatyIvoQ3TWy.png)
+<figure><img src="../.gitbook/assets/aile_01_aile-sistemi.png" alt=""><figcaption></figcaption></figure>
 
 ## Üye Listesi
 
@@ -50,15 +50,15 @@ Bu menü, ailedeki rolünüze göre farklılık gösterebilir. Menü ilk açıld
 
 • Premium durumu
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zIFGbxeXqxX0WtOatTNgrKw4nXuQ59J97nESitun.png)
+<figure><img src="../.gitbook/assets/aile_02_uye-listesi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SCpgcW60vhrz9MfYI0pU8GmQ7cQTHEXGcfzOuy1n.png)
+<figure><img src="../.gitbook/assets/aile_03_uye-listesi.png" alt=""><figcaption></figcaption></figure>
 
 Aile reisi, üyenin sağındaki X butonunu kullanarak ve açılan onay penceresini onaylayarak üyeyi aileden çıkarabilir.
 
 Bu özellik sayesinde aile içi düzenlemeleri daha sağlıklı bir şekilde gerçekleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zF5XeGJtVPeDP6MCBKjcHt7Amor9mgF9439XX9yg.png)
+<figure><img src="../.gitbook/assets/aile_04_uye-listesi.png" alt=""><figcaption></figcaption></figure>
 
 ## Aileyi Yık / Aileden Ayrıl
 
@@ -70,9 +70,9 @@ Menüde yer alan bir diğer önemli sekme ise <mark style="color:red;">**Aileyi 
 
 Bu butona tıkladığınızda ayrıca bir onay ekranı çıkacaktır. Bu ekran, işlem gerçekleştirilmeden önce son bir kez kararınızı gözden geçirmenize olanak tanır. İşlemler geri alınamaz olduğundan, butona tıklamadan önce emin olmanız tavsiye edilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/acKg48ybVOnbxGP6WClHJmk3cG090K1UQXGxNz66.png)
+<figure><img src="../.gitbook/assets/aile_05_aileyi-yik-aileden-ayril.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LgFhST2vZM06zM19rIZt4fCBW9e5wiKNmlCiO4rc.png)
+<figure><img src="../.gitbook/assets/aile_06_aileyi-yik-aileden-ayril.png" alt=""><figcaption></figcaption></figure>
 
 ## Üye Ekle
 
@@ -80,7 +80,7 @@ Aile menüsündeki Üye Ekle butonu yalnızca aile reisi tarafından kullanılab
 
 Bu butona tıkladığınızda, aileye dahil etmek istediğiniz oyuncuyu seçmeniz istenir. Seçilen oyuncuya bir mesaj gönderilir ve bu mesajda aileye katılmak isteyip istemediği sorulur. Oyuncu onay verirse, üyelik işlemi gerçekleşir. Aileye katılım için herhangi bir ücret ödenmez.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7T7fiy3fXjfxncdDf4CG9G87rLU67UTsuUJdzzbB.png)
+<figure><img src="../.gitbook/assets/aile_07_uye-ekle.png" alt=""><figcaption></figcaption></figure>
 
 Aile üye sınırı, aile reisi dahil <mark style="color:red;">**50 karakterdir**</mark>. Davet edeceğiniz oyuncu en fazla 5 kare uzağınızda bulunmalıdır. Oyuncuya gönderilen davet penceresi 60 saniye sonra kapanır.
 
@@ -92,6 +92,6 @@ Eğer aile reisi, kendi hesabındaki başka bir karakteri aileye eklemek isterse
 
 İsimlerin sol tarafında yer alan butonlara tıklayarak bu karakterleri doğrudan aileye dahil edebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sZregOn6QJURrMmXzxQt1ZaXp9ganjIkyPYkn7uB.png)
+<figure><img src="../.gitbook/assets/aile_08_uye-ekle.png" alt=""><figcaption></figcaption></figure>
 
 Bu sistem sayesinde hem karakter gelişiminizi daha yakından takip edebilir hem de oyundaki sosyal bağlarınızı güçlendirebilirsiniz. Başarılarınızı sergilemenin ve topluluğunuzla birlikte yükselmenin keyfini çıkarın!
