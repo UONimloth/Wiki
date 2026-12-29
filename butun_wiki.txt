@@ -16182,7 +16182,7 @@ Bleed bonusunun etkili olabilmesi için, <mark style="color:red;">**Swordsmanshi
 
 Bu koşulu sağladığınızda ve Bleed bonusuna sahip bir silah kuşandığınızda, ekranın sol kısmında <mark style="color:red;">**“Bleed bonusu aktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/uFSVLgJglSaNwq8eYo3zP74kPUk68IY16CzKMOLW.png)
+<figure><img src="../.gitbook/assets/bonuslar_01_bleed.png" alt=""><figcaption></figcaption></figure>
 
 Bu bonusun hedef üzerinde aktif olabilmesi için iki temel koşul vardır: <mark style="color:red;">**hedefin zırh değeri (armor) ve vurma şansı**</mark>**.**
 
@@ -16194,17 +16194,17 @@ Anatomy seviyesi yükseldikçe Bleed’in aktif olma ihtimali de artar.
 
 Bonus etkinleştiğinde, hedefin üzerinde belirgin bir şekilde <mark style="color:red;">**“Ölümcül Yara Alır”**</mark> ibaresi görünür. Hedef <mark style="color:red;">**5 saniye aralıklarla toplam 5 defa kan kaybeder**</mark> ve her seferinde <mark style="color:red;">**4 ila 6 arasında**</mark> hasar alır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/FGa286bjqgPZCLewFbJuzJbMd6Gdalg8LEpZv5eX.png)
+<figure><img src="../.gitbook/assets/bonuslar_02_bleed.png" alt=""><figcaption></figcaption></figure>
 
 Bleed etkisi başladığında ve her kanama hasarı gerçekleştiğinde, hedef o sırada büyü hazırlıyorsa büyüsü kesilir ve başarısız olur. Kanama etkisi, bu anların dışında büyü yapılmasını engellemez.
 
 Bonus her etki ettiğinde hedefin üzerinde <mark style="color:red;">**“Kan Kaybeder”**</mark> ibaresi görünür.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Ax0XsQYtDNuYbj8sYrhtPYs0pmDQBwBTt7X0K43x.png)
+<figure><img src="../.gitbook/assets/bonuslar_03_bleed.png" alt=""><figcaption></figcaption></figure>
 
 Bleed etkisi, toplam 5 defa kan kaybı gerçekleştiğinde ya da hedef Bleed Potion içtiğinde sona erer.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/8BoIB9xj43rJvgOm69LaQDMPSDcgTlFJPcLmOUEe.png)
+<figure><img src="../.gitbook/assets/bonuslar_04_bleed.png" alt=""><figcaption></figcaption></figure>
 
 ## Dismount
 
@@ -16214,7 +16214,7 @@ Dismount bonusunun etkili olabilmesi için, <mark style="color:red;">**silaha ai
 
 Bu koşulu sağladığınızda ve Dismount bonusuna sahip bir silah kuşandığınızda, ekranın sol kısmında <mark style="color:red;">**“Dismount bonusu aktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4iAWPqpHvHokstRanS2IvZ8knsYElby4XYZ5IvF4.png)
+<figure><img src="../.gitbook/assets/bonuslar_05_dismount.png" alt=""><figcaption></figcaption></figure>
 
 Bu bonusun etkinleşmesi, tıpkı Bleed bonusunda olduğu gibi iki koşula bağlıdır: <mark style="color:red;">**hedefin armor değeri ve bonus vurma şansı**</mark>.
 
@@ -16232,7 +16232,7 @@ Hedef oyuncu binekten düştüğünde, <mark style="color:red;">**1 saniye**</ma
 
 Ayrıca bu olay gerçekleştiğinde, karakterin üzerinde <mark style="color:red;">**“Binekten Düşer”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ec0ZRayoruINKSBxGqnhKBJhKEgUOvp5MNhL1XeD.png)
+<figure><img src="../.gitbook/assets/bonuslar_06_dismount.png" alt=""><figcaption></figcaption></figure>
 
 ## Paradarbe
 
@@ -16244,7 +16244,7 @@ Paradarbe bonusunun etkili olabilmesi için, <mark style="color:red;">**Fencing 
 
 Bu koşulu sağladığınızda ve Paradarbe bonusuna sahip bir silah kuşandığınızda, ekranın sol kısmında <mark style="color:red;">**“Paradarbe bonusu aktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/q9xfyU5uV2juaLkx2QLwsPDuiMEdbMYDQJ8Lh4yw.png)
+<figure><img src="../.gitbook/assets/bonuslar_07_paradarbe.png" alt=""><figcaption></figcaption></figure>
 
 Tıpkı diğer bonuslarda olduğu gibi, etkinleşme koşulları <mark style="color:red;">**hedefin armor değerine ve saldıranın durumuna göre belirlenir**</mark>:
 
@@ -16258,7 +16258,7 @@ Paradarbe etkisi altındaki oyuncu, <mark style="color:red;">**2 saniye**</mark>
 
 Etkilenen oyuncunun üzerinde <mark style="color:red;">**“Paradarbe Alır”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YOdiEkfoni9nXIEPijBNGBG9fyx9eHoY14nAC4kZ.png)
+<figure><img src="../.gitbook/assets/bonuslar_08_paradarbe (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Armor Ignore
 
@@ -16270,13 +16270,13 @@ Armor Ignore bonusunun etkili olabilmesi için, <mark style="color:red;">**Fenci
 
 Bu koşulu sağladığınızda ve Armor Ignore bonusuna sahip bir silah kuşandığınızda, ekranın sol kısmında <mark style="color:red;">**“Armor Ignore bonusu aktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/6mklrck0GHOsSOKdVcLhNoPCOXOxjiqTUuTk0Z9M.png)
+<figure><img src="../.gitbook/assets/bonuslar_09_armor-ignore.png" alt=""><figcaption></figcaption></figure>
 
 Bonusun gerçekleşme ihtimali Anatomy yeteneğinize bağlıdır; Anatomy yükseldikçe ihtimal artar. Hedefin armor değeri bu ihtimali değiştirmez.
 
 Bonus devreye girdiğinde, hedef oyuncuya verilen hasar hiç zırhı yokmuş gibi hesaplanır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/61YetZeRRtRsan2eWOnd5aROWon1C4aUztECbcrS.png)
+<figure><img src="../.gitbook/assets/bonuslar_10_armor-ignore.png" alt=""><figcaption></figcaption></figure>
 
 Bonus devreye girdiğinde etkilenen oyuncunun üzerinde <mark style="color:red;">**“Armor Ignored”**</mark> ibaresi belirir.
 
@@ -16290,7 +16290,7 @@ Stam Shot bonusunun etkili olabilmesi için, <mark style="color:red;">**Macefigh
 
 Bu koşulu sağladığınızda ve Stam Shot bonusuna sahip bir silah kuşandığınızda, ekranın sol kısmında <mark style="color:red;">**“Stam Shot bonusu aktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1gaseRTaY13mQ2ugo4359WJ59mARBBDwPi7gjOTf.png)
+<figure><img src="../.gitbook/assets/bonuslar_11_stam-shot.png" alt=""><figcaption></figcaption></figure>
 
 Diğer bonuslarda olduğu gibi, etkinleşme koşulları hedefin <mark style="color:red;">**armor değerine ve saldırganın durumuna göre**</mark> belirlenir:
 
@@ -16317,7 +16317,7 @@ Ancak Stam Shot bonusu aktif hale geldiğinde, bu oran <mark style="color:red;">
 
 Bonustan etkilenen oyuncunun üzerinde <mark style="color:red;">**“Stam Shot”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xMxQtignfp7I4aia6C7CgpB63JuggKS56DniSVTq.png)
+<figure><img src="../.gitbook/assets/bonuslar_12_stam-shot-hasar-oranlari.png" alt=""><figcaption></figcaption></figure>
 
 ## Perfect Shot
 
@@ -16329,7 +16329,7 @@ Perfect Shot bonusunun etkili olabilmesi için, <mark style="color:red;">**Arche
 
 Bu koşulu sağladığınızda ve Perfect Shot bonusuna sahip bir silah kuşandığınızda, ekranın sol kısmında <mark style="color:red;">**“Perfect Shot bonusu aktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/6uzjZpPfouyAIikN7lxGnMr2eauSbIozE2fNhwji.png)
+<figure><img src="../.gitbook/assets/bonuslar_13_perfect-shot.png" alt=""><figcaption></figcaption></figure>
 
 Perfect Shot bonusu herhangi bir armor kontrolüne tabi değildir.
 
@@ -16343,7 +16343,7 @@ Bonus aktif olduğunda:
 
 Bonus aktif olduğunda saldıran oyuncunun üzerinde <mark style="color:red;">**“Perfect Shot”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/u1IVS83EmGuTf7R6870euAxut2kqdullmXGON80n.png)
+<figure><img src="../.gitbook/assets/bonuslar_14_perfect-shot.png" alt=""><figcaption></figcaption></figure>
 
 ## Stun
 
@@ -16355,11 +16355,11 @@ Stun bonusunun etkili olabilmesi için, <mark style="color:red;">**Wrestling ve 
 
 Eğer bu yeteneklere sahipseniz oyun içerisinde .stun yazarak ya da Profile menüsünde yer alan bonuslar sekmesinden bonusu aktif-deaktif edebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/q1uBSrwFJLaew7A8p3oDYCeW4J80sXikIYsMWEXC.png)
+<figure><img src="../.gitbook/assets/bonuslar_15_stun.png" alt=""><figcaption></figcaption></figure>
 
 Bonus aktif veya deaktif edildiğinde ekranın sol kısmında <mark style="color:red;">**“Stun bonusu aktif/deaktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YVsjAaZ9iWN7T2nXmsIUrOFRskwIlpNxmBcdFIj0.png)
+<figure><img src="../.gitbook/assets/bonuslar_16_stun.png" alt=""><figcaption></figcaption></figure>
 
 Diğer bir çok bonusta olduğu gibi, etkinleşme koşulları hedefin <mark style="color:red;">**armor değerine ve saldıranın durumuna göre**</mark> belirlenir:
 
@@ -16373,7 +16373,7 @@ Eğer hedef oyuncunun elinde kalkan varsa, bonusun aktif olma şansı bir miktar
 
 Bonus aktif olduğunda etkilenen oyuncunun üzerinde <mark style="color:red;">**“Sersemler”**</mark> ibaresi belirir ve oyuncu <mark style="color:red;">**2 saniye**</mark> boyunca hareket edemez ve büyü yapamaz hale gelir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/hofB2Y4Q5PrqzugkTjJHJr4nFD8dZ51EsgPKOTRT.png)
+<figure><img src="../.gitbook/assets/bonuslar_17_stun.png" alt=""><figcaption></figcaption></figure>
 
 NOT: Disarm bonusu ile birlikte <mark style="color:red;">**kullanılamaz**</mark>**.**
 
@@ -16381,11 +16381,11 @@ NOT: Disarm bonusu ile birlikte <mark style="color:red;">**kullanılamaz**</mark
 
 Disarm, silahsız saldırılarla hedef oyuncunun elindeki silahı düşürmenizi sağlayan bir bonustur. Aktifleştirmek için <mark style="color:red;">**Wrestling ve Armslore yeteneklerinizin en az 80.0 olması gerekir**</mark>.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/J296fACfGJ1KSD2mqmn9482kybKRToHH9joKH8QI.png)
+<figure><img src="../.gitbook/assets/bonuslar_18_disarm.png" alt=""><figcaption></figcaption></figure>
 
 Bonus aktif veya deaktif edildiğinde ekranın sol kısmında <mark style="color:red;">**“Disarm bonusu aktif/deaktif”**</mark> ibaresi belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/GODrTvBv7mmkCgn0ge9rCnvDIsFqS3L1bFKmFpvg.png)
+<figure><img src="../.gitbook/assets/bonuslar_19_disarm.png" alt=""><figcaption></figcaption></figure>
 
 Diğer bir çok bonusta olduğu gibi, etkinleşme koşulları hedefin <mark style="color:red;">**armor değerine ve saldıranın durumuna göre**</mark> belirlenir:
 
@@ -16397,7 +16397,7 @@ Armslore seviyesi yükseldikçe Disarm bonusunun aktif olma ihtimali de artar.
 
 Bonus aktif olduğunda etkilenen oyuncunun üzerinde <mark style="color:red;">**“Silahı Düşer”**</mark> ibaresi belirir ve oyuncu <mark style="color:red;">**1 saniye boyunca**</mark> silahını eline alamaz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/J94ti4GCGEkUUcL72oSBupSohFUu3gREHO5VDeNX.png)
+<figure><img src="../.gitbook/assets/bonuslar_20_disarm.png" alt=""><figcaption></figcaption></figure>
 
 NOT: Stun bonusu ile birlikte <mark style="color:red;">**kullanılamaz**</mark>**.**
 
