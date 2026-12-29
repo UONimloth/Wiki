@@ -4,7 +4,7 @@ Sosaria’nın denizlerinde ve yer altı madenlerinde, maceracıları bekleyen s
 
 Hazine Sistemi sayesinde, denizlerden ağ ile yakaladığınız <mark style="color:red;">**Sos Bottle**</mark>’lar veya madenlerden çıkan <mark style="color:red;">**Treasure Container**</mark>'lar, çantanızda bir hazine haritasına dönüşebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xqgIYthqDd16Q12lSgYjxnjgMB3SZRpj7jbkMKd9.png)
+<figure><img src="../.gitbook/assets/hazine_01_hazine-sistemi.png" alt=""><figcaption></figcaption></figure>
 
 ## Hazine Haritaları
 
@@ -44,7 +44,7 @@ Ayrıca, hazine kazıldıktan sonra 30 dakika içerisinde açılmalıdır; aksi 
 
 <mark style="color:red;">**Not: Hazine kasasını yüzeye çıkartmak için Mining yeteneğine ihtiyacınız yoktur.**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/tyy6GCku81dB2ZMAhwQfCnrmoFjLgDYLd6YfPwbD.png)
+<figure><img src="../.gitbook/assets/hazine_02_hazineyi-kazmak.png" alt=""><figcaption></figcaption></figure>
 
 ## Hazine Kasası İçeriği
 

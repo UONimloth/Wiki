@@ -34,6 +34,6 @@ Toplamda <mark style="color:red;">**9 farklı Exotic Fish türü**</mark> bulunm
 
 Bu balıklar yalnızca liman bölgelerinde yer alan <mark style="color:red;">**Exotic Fish Trader'a**</mark> satılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4QKdHIEJwp225CVLXdZEtbDsermLjUasqpKCQDXE.png)
+<figure><img src="../.gitbook/assets/kGmmE7dlU14cUQ90V1puMGUYhUARvWO3G12egH44.png" alt=""><figcaption></figcaption></figure>
 
 Hem Special hem de Exotic Fish türleri yalnızca <mark style="color:red;">**olta ile tutulabilir**</mark>; ağ (Fishing Net) kullanılarak yakalanamazlar.

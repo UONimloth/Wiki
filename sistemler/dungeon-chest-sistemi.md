@@ -20,7 +20,7 @@ Bir zindanda <mark style="color:red;">**aynı anda en fazla 3 sandık**</mark> b
 
 Yani, bir zindanda tüm sandıklar 1. seviye olabileceği gibi, tamamı 3. seviye de olabilir. Bu durum, keşif sürecine hem çeşitlilik hem de sürpriz unsuru katar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/v1vQ2z3jdsWNH62WlGY5LZFUn9d0xWLaJ7FWrDPL.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_01_genel-bilgi.png" alt=""><figcaption></figcaption></figure>
 
 ## Tuzaklar ve Remove Trap Yeteneği
 
@@ -40,7 +40,7 @@ Tuzak başarılı şekilde etkisiz hale getirildiğinde sandık güvenle açıl�
 
 Patlayan tuzaklar yalnızca hafif hasar verir, ancak dikkatsiz davranırsanız bu bile can yakıcı olabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/m28xBqBPQXilBrpYUqBuRny14nrOgoRwoLpQqcUi.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_02_l1-sandiklar.png" alt=""><figcaption></figcaption></figure>
 
 ## L1 Sandık İçeriği
 
@@ -72,7 +72,7 @@ Tuzak başarıyla etkisiz hâle getirilirse sandık güvenle açılır; aksi hâ
 
 Patlayan tuzaklar orta düzeyde hasar verir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/i6q14SxjnmMKKxr00cFoEghvLGCQyKkWsTRzQx9X.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_03_l2-sandiklar.png" alt=""><figcaption></figcaption></figure>
 
 ## L2 Sandık İçeriği
 
@@ -108,7 +108,7 @@ Tuzak başarıyla çözülürse sandığı güvenle açabilir ve hiçbir koruyuc
 
 Başarısız olursanız, tuzak yüksek hasar verir ve birden fazla güçlü yaratık sandığın etrafında belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PZaHS8WRXVydVnbo3KyoLzpWBhD1YbyYsjMDuIpF.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_04_l3-sandiklar.png" alt=""><figcaption></figcaption></figure>
 
 ## L3 Sandık İçeriği
 

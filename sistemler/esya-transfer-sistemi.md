@@ -24,7 +24,7 @@ Eşya göndermek istediğiniz oyuncunun hesap numarasını ilgili alana yazın v
 
 Hesap numarası geçerliyse, ikinci bir ekrana yönlendirilirsiniz.
 
-<figure><img src="../.gitbook/assets/esya-transfer_04_hesap-numarasi-ile-gonder.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/esya-transfer_12_aileden-sec.png" alt=""><figcaption></figcaption></figure>
 
 Bu ekranda alıcının karakter adını görüntüleyebilirsiniz.
 
@@ -46,15 +46,13 @@ Ekranda bir hedef seçim aracı açılır.
 
 Kendiniz dışında bir oyuncuyu hedef aldığınızda, sistem sizi Eşya seçme ekranına yönlendirir.
 
-<figure><img src="../.gitbook/assets/esya-transfer_06_oyuncu-secerek-gonder.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/esya-transfer_12_aileden-sec.png" alt=""><figcaption></figcaption></figure>
 
 Buradan <mark style="color:red;">**Eşya Seç**</mark> butonuna tıkladığınızda bankanız açılacaktır. Bu adımda göndermek istediğiniz eşyayı seçmeniz gerekmektedir
 
 Son adımda bir onay ekranı gelir. Bu ekranda gönderilecek olan eşya ve gönderilecek olan oyuncuya ait bilgiler yer almaktadır.
 
 Onay ekranında bulunan <mark style="color:red;">**Transfer Et**</mark> butonuna tıklayarak gönderim işlemini tamamlayabilirsiniz.
-
-
 
 <figure><img src="../.gitbook/assets/esya-transfer_07_oyuncu-secerek-gonder.png" alt=""><figcaption></figcaption></figure>
 
