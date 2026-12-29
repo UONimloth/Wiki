@@ -20,7 +20,7 @@ Night Eye, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir
 
 • 5 Verite Ingot
 
-• 1 [<mark style="color:red;">**Cut Star Sapphire**</mark>](https://uo-nimloth.net/wiki/esyalar/gemstonelar)
+• 1 [<mark style="color:red;">**Cut Star Sapphire**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/gemstonelar)
 
 • 10 [<mark style="color:red;">**Virtue Stone**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/virtue-stone)
 
