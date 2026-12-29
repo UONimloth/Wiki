@@ -18,17 +18,19 @@ Armor Bundler’a çift tıkladığınızda karşınıza bir arayüz açılır. 
 
 Varsayılan olarak sistem, <mark style="color:red;">**6 parça eklenebilecek**</mark> şekilde açılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nLo19hYMxoCNnHxLG6AIGx4BGWGHsHB5p0NgtYnI.png)
+<figure><img src="../../.gitbook/assets/image (566).png" alt=""><figcaption></figcaption></figure>
 
 İlk parça eklendiği anda:
 
 • Bundler’ın rengi, eklediğiniz eşyaya göre değişir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wxXYgj8FmHy8qV0ubMv9XBY27HI1d6VJpyXbYPBA.png)
-
 • Eklenebilecek toplam parça sayısı, ilgili sete göre otomatik olarak güncellenir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qNhpledd34FentiB1yrQqskC1wXB56MRE4eDUovs.png)
+• En altta "Kalanları Ekle" butonu aktif olur
+
+<figure><img src="../../.gitbook/assets/image (569).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (568).png" alt=""><figcaption></figcaption></figure>
 
 Setlere göre eklenebilecek parça sayıları şu şekildedir:
 
@@ -39,6 +41,8 @@ Setlere göre eklenebilecek parça sayıları şu şekildedir:
 • <mark style="color:red;">**Platemail**</mark> setleri: 7 parça
 
 Parça ekleme işlemi sırasında herhangi bir sıralama zorunluluğu bulunmaz. Dilediğiniz parçayı istediğiniz sırayla ekleyebilirsiniz.
+
+Parçaları tek tek ekleyebileceğiniz gibi <mark style="color:red;">**"Kalanları Ekle"**</mark> butonu ile eklediğiniz parçaya ait setin kalan parçalarını Bundle'a ekleyebilirsiniz.
 
 Eklediğiniz parçaları dilediğiniz zaman Bundler içerisinden çıkarabilirsiniz.
 
@@ -64,6 +68,10 @@ Bu butona tıkladığınızda, oluşturduğunuz set tek bir eşya (bundle) halin
 
 Ancak bundle oluşturabilmek için ayrıca 20 adet [<mark style="color:red;">**Virtue Stone**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/virtue-stone) gerekmektedir. Virtue Stone’ları, magical silahları eriterek elde edebilirsiniz.
 
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FSkdi9UevtPOTPt55Wl36%2Fbundler.mp4?alt=media&token=d5fe5903-0abf-4be7-b61a-9fe335ef2808" %}
+
+{% file src="../../.gitbook/assets/bundler.mp4" %}
+
 <figure><img src="../../.gitbook/assets/bundler.gif" alt=""><figcaption></figcaption></figure>
 
 ## Platemail Bundle
@@ -80,8 +88,4 @@ Eğer yalnızca 6 parça eklerseniz ve bu parçalar arasında kalkan bulunmuyors
 
 Her iki durumda da, gerekli parça sayısına ulaşıldığında Bundle Yap butonu aktif hale gelir. Tercihinize göre kalkanlı veya kalkansız bundle üretimi gerçekleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/MLbr5zqJkAerSrQqMuQGDFdCGhSaGNzUp4IMqQHQ.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7psFFjbKr8F8uvOEYV2ZeSenMXF3cOADmI15kVA9.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1Wxa1Oi6j0gyKYt4GZfooy1akhFamkg3BEMW4wrj.png)
+{% embed url="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FsfsUbVM9k2zNqazagdML%2Fuploads%2FbejgVMaCh07mTdB1fCHS%2Fbundle%202.mp4?alt=media&token=54996b4c-02f3-4d9e-bd68-50d86d6e7d6f" %}
