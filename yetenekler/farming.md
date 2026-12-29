@@ -120,7 +120,7 @@ Bitki ve ağaçlar yalnızca <mark style="color:red;">**1 defa**</mark> gübrele
 
 Gübreleme işlemi büyüme süresini etkilemez, ancak bitki ve ağacın sağlığını %20 oranında artırır.
 
-Ağaçlar için büyüme aşamasında gübreleme yapılması önerilmez, çünkü bu dönemde ağaç henüz ürün oluşturma evresine geçmemiştir.
+Ağaçlar için büyüme aşamasında gübreleme yapılamaz, çünkü bu dönemde ağaç henüz ürün oluşturma evresine geçmemiştir.
 
 <figure><img src="../.gitbook/assets/0k9j97pUBtLCFN3nzYoP2m8VlgC0gRYhTecNEaoP.gif" alt=""><figcaption></figcaption></figure>
 

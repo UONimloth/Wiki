@@ -22,4 +22,4 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark> ](https
 
 ## Blueprint Elde Etme
 
-Vaccine Potion üretimi için gereken Blueprint'i [<mark style="color:red;">**Blueprint Trader**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-trader) vendorlarından 5 adet Blueprint karşılığında temin edilebilmektedir.
+Vaccine Potion üretimi için gereken Blueprint'i [<mark style="color:red;">**Blueprint Vendor'dan**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) 5 adet Blueprint karşılığında temin edebilirsiniz.

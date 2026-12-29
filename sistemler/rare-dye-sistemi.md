@@ -120,7 +120,7 @@ Boyaların üretimi için <mark style="color:red;">**Dye Creator Tool**</mark> v
 
 Dye Creator Tool, Provisioner Vendor tarafından 299.000 altın karşılığında satılmaktadır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sNBer1A36tYnzW38u09oaoqtxD7aJ3liYWBf3Uub.png)
+<figure><img src="../.gitbook/assets/image (583).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (267).png" alt=""><figcaption></figcaption></figure>
 
@@ -424,7 +424,7 @@ Bu önizleme sayesinde üretim veya uygulama yapmadan önce istediğiniz rengin 
 
 ### Ev Üzerinden Uygulama
 
-Ev sistemindeki <mark style="color:red;">**Ayarlar**</mark> sekmesinde bulunan [<mark style="color:red;">Boyalar</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/ev-sistemi#boyalar-sekmesi) butonu aracılığıyla, sahip olunan boyalar doğrudan uygulanabilir.
+Ev sistemindeki <mark style="color:red;">**Ayarlar**</mark> sekmesinde bulunan [<mark style="color:red;">**Boyalar**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/ev-sistemi#boyalar) butonu aracılığıyla, sahip olunan boyalar doğrudan uygulanabilir.
 
 Bu menü üzerinden hem mevcut renkleri ev üzerinde önizleyebilir, hem de beğendiğiniz rengi tek tıklamayla evinize uygulayabilirsiniz.
 
