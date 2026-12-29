@@ -4168,7 +4168,7 @@ Virtue Stone, çeşitli sistemlerde kullanılan değerli bir materyaldir. Özell
 
 ## Kullanım Alanları
 
-Virtue Stone, oyun içerisinde üç farklı sistemde kullanılmaktadır:
+Virtue Stone, oyun içerisinde beş farklı sistemde kullanılmaktadır:
 
 [<mark style="color:red;">**Magical Silah Tamiri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/esya-tamir-sistemi)
 
@@ -4181,6 +4181,14 @@ Virtue Stone, oyun içerisinde üç farklı sistemde kullanılmaktadır:
 [<mark style="color:red;">**Weapon Combiner**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/weapon-combiner)
 
 • 6 adet magical silahı Weapon Combiner ile birleştirerek +15 seviyesinde bir magical silah elde etme şansınızı deneyebilirsiniz. Birleştirme işlemini gerçekleştirmek için 20 adet Virtue Stone gerekmektedir.
+
+[<mark style="color:red;">**Takı Üretimi**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/takilar)
+
+• Bracelet of Clarity, Bracelet of Endurance, Bracelet of Vitality, Earrings of Warding, Necklace of Spellchant ve Night Eye üretirken her takı için 10 adet Virtue Stone gerekmektedir.
+
+<mark style="color:red;">**Silver ve Golden alet tamiri**</mark>
+
+Silver ve Golden Pickaxe, Sickle ve Hatchet tamirinde, aletin kendi malzemesine ek olarak hasar oranına göre 1 ile 10 adet arasında Virtue Stone gerekmektedir.
 
 ## Virtue Stone Elde Etme
 
@@ -4494,7 +4502,7 @@ Bunun için, listede yer alan Blueprintin yanındaki <mark style="color:red;">**
 
 6 adet blueprint eklendikten sonra <mark style="color:red;">**"Birleştir"**</mark> butonuna tıklayarak yeni bir Blueprint elde edebilirsiniz.
 
-Sistem tüm Blueprintleri değerlendirir ve oyuncuya <mark style="color:red;">**39 adet**</mark> Blueprintten birini rastgele olarak verir.
+Sistem tüm Blueprintleri değerlendirir ve oyuncuya <mark style="color:red;">**40 adet**</mark> Blueprintten birini rastgele olarak verir.
 
 Bu işlem Blueprintlerin geri dönüşümünü sağlar ve oyuncuların farklı üretim tarifleri elde etmesine yardımcı olur.
 
@@ -5822,7 +5830,7 @@ Faster Casting Robe, giyen oyuncuya 7 armor sağlamaktadır.
 
 ## Üretim
 
-Wizard Robe, Tailoring yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
+Faster Casting Robe, Tailoring yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
 • <mark style="color:red;">**2**</mark> [<mark style="color:red;">**Magic Crystal**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/magic-crystal)
 
@@ -6347,7 +6355,7 @@ Eşyayı kullandıktan sonra kendinizi hedef aldığınızda, karakterinizin 2 k
 
 Bu yöntem, özellikle yoğun ekim alanlarında büyük kolaylık sağlar.
 
-Watering Can ile yapılan sulamalarda <mark style="color:red;">**başarısızlık ihtimali yoktur**</mark>.
+Watering Can ile kendinizi seçerek yaptığınız sulamalarda <mark style="color:red;">**başarısızlık ihtimali yoktur**</mark>.
 
 Şartlar sağlandığı sürece her sulama işlemi kesin olarak başarılı olur.
 
@@ -6617,7 +6625,7 @@ Gatherer Apron üretimi için gereken Blueprint'i Tailor vendorlardan alabilece�
 
 ## Kullanım Gereksinimleri
 
-Gatherer Apron kullanımı için [<mark style="color:red;">**Gatherer Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/gatherer-mastery-sistemi#oduller) seviyenizin 17 olması gerekmektedir. Gatherer yeteneklere ait görevler alarak Gatherer Mastery seviyenizi yükseltebilirsiniz.
+Gatherer Apron kullanımı için [<mark style="color:red;">**Gatherer Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/gatherer-mastery-sistemi#oduller) seviyenizin 18 olması gerekmektedir. Gatherer yeteneklere ait görevler alarak Gatherer Mastery seviyenizi yükseltebilirsiniz.
 
 
 --- Dosya: ./esyalar/uretimtoplayici/silver-pickaxe.md ---
