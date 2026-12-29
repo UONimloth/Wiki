@@ -3608,7 +3608,7 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https:
 
 ## Blueprint Elde Etme
 
-Bracelet of Endurance üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://uo-nimloth.net/wiki/sistemler/craft-gorev-sistemi) veya [<mark style="color:red;">**Blueprint Vendor**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) aracılığı ile elde edebilirsiniz.
+Bracelet of Endurance üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) veya [<mark style="color:red;">**Blueprint Vendor**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) aracılığı ile elde edebilirsiniz.
 
 
 --- Dosya: ./esyalar/takilar/bracelet-of-clarity.md ---
@@ -3645,7 +3645,7 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https:
 
 ## Blueprint Elde Etme
 
-Bracelet of Clarity üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://uo-nimloth.net/wiki/sistemler/craft-gorev-sistemi) veya [<mark style="color:red;">**Blueprint Vendor**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) aracılığı ile elde edebilirsiniz.
+Bracelet of Clarity üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) veya [<mark style="color:red;">**Blueprint Vendor**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) aracılığı ile elde edebilirsiniz.
 
 
 --- Dosya: ./esyalar/takilar/bracelet-of-vitality.md ---
@@ -3719,7 +3719,7 @@ Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https:
 
 ## Blueprint Elde Etme
 
-Necklace of Spellchant üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://uo-nimloth.net/wiki/sistemler/craft-gorev-sistemi) veya [<mark style="color:red;">**Blueprint Vendor**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) aracılığı ile elde edebilirsiniz.
+Necklace of Spellchant üretimi için gereken Blueprint'i Tinker vendorlardan alabileceğiniz [<mark style="color:red;">**Craft görevleri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/craft-gorev-sistemi) veya [<mark style="color:red;">**Blueprint Vendor**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi#blueprint-vendor) aracılığı ile elde edebilirsiniz.
 
 
 --- Dosya: ./esyalar/takilar/night-eye.md ---
@@ -3746,7 +3746,7 @@ Night Eye, Tinkering yeteneğine sahip oyuncular tarafından üretilebilmektedir
 
 • 5 Verite Ingot
 
-• 1 [<mark style="color:red;">**Cut Star Sapphire**</mark>](https://uo-nimloth.net/wiki/esyalar/gemstonelar)
+• 1 [<mark style="color:red;">**Cut Star Sapphire**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/gemstonelar)
 
 • 10 [<mark style="color:red;">**Virtue Stone**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/virtue-stone)
 
