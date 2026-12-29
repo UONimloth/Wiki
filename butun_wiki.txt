@@ -11254,7 +11254,7 @@ Eşya göndermek istediğiniz oyuncunun hesap numarasını ilgili alana yazın v
 
 Hesap numarası geçerliyse, ikinci bir ekrana yönlendirilirsiniz.
 
-<figure><img src="../.gitbook/assets/esya-transfer_04_hesap-numarasi-ile-gonder.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/esya-transfer_12_aileden-sec.png" alt=""><figcaption></figcaption></figure>
 
 Bu ekranda alıcının karakter adını görüntüleyebilirsiniz.
 
@@ -11276,15 +11276,13 @@ Ekranda bir hedef seçim aracı açılır.
 
 Kendiniz dışında bir oyuncuyu hedef aldığınızda, sistem sizi Eşya seçme ekranına yönlendirir.
 
-<figure><img src="../.gitbook/assets/esya-transfer_06_oyuncu-secerek-gonder.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/esya-transfer_12_aileden-sec.png" alt=""><figcaption></figcaption></figure>
 
 Buradan <mark style="color:red;">**Eşya Seç**</mark> butonuna tıkladığınızda bankanız açılacaktır. Bu adımda göndermek istediğiniz eşyayı seçmeniz gerekmektedir
 
 Son adımda bir onay ekranı gelir. Bu ekranda gönderilecek olan eşya ve gönderilecek olan oyuncuya ait bilgiler yer almaktadır.
 
 Onay ekranında bulunan <mark style="color:red;">**Transfer Et**</mark> butonuna tıklayarak gönderim işlemini tamamlayabilirsiniz.
-
-
 
 <figure><img src="../.gitbook/assets/esya-transfer_07_oyuncu-secerek-gonder.png" alt=""><figcaption></figcaption></figure>
 
@@ -12662,7 +12660,7 @@ Sosaria’nın denizlerinde ve yer altı madenlerinde, maceracıları bekleyen s
 
 Hazine Sistemi sayesinde, denizlerden ağ ile yakaladığınız <mark style="color:red;">**Sos Bottle**</mark>’lar veya madenlerden çıkan <mark style="color:red;">**Treasure Container**</mark>'lar, çantanızda bir hazine haritasına dönüşebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xqgIYthqDd16Q12lSgYjxnjgMB3SZRpj7jbkMKd9.png)
+<figure><img src="../.gitbook/assets/hazine_01_hazine-sistemi.png" alt=""><figcaption></figcaption></figure>
 
 ## Hazine Haritaları
 
@@ -12702,7 +12700,7 @@ Ayrıca, hazine kazıldıktan sonra 30 dakika içerisinde açılmalıdır; aksi 
 
 <mark style="color:red;">**Not: Hazine kasasını yüzeye çıkartmak için Mining yeteneğine ihtiyacınız yoktur.**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/tyy6GCku81dB2ZMAhwQfCnrmoFjLgDYLd6YfPwbD.png)
+<figure><img src="../.gitbook/assets/hazine_02_hazineyi-kazmak.png" alt=""><figcaption></figcaption></figure>
 
 ## Hazine Kasası İçeriği
 
@@ -13418,7 +13416,7 @@ Bir zindanda <mark style="color:red;">**aynı anda en fazla 3 sandık**</mark> b
 
 Yani, bir zindanda tüm sandıklar 1. seviye olabileceği gibi, tamamı 3. seviye de olabilir. Bu durum, keşif sürecine hem çeşitlilik hem de sürpriz unsuru katar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/v1vQ2z3jdsWNH62WlGY5LZFUn9d0xWLaJ7FWrDPL.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_01_genel-bilgi.png" alt=""><figcaption></figcaption></figure>
 
 ## Tuzaklar ve Remove Trap Yeteneği
 
@@ -13438,7 +13436,7 @@ Tuzak başarılı şekilde etkisiz hale getirildiğinde sandık güvenle açıl�
 
 Patlayan tuzaklar yalnızca hafif hasar verir, ancak dikkatsiz davranırsanız bu bile can yakıcı olabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/m28xBqBPQXilBrpYUqBuRny14nrOgoRwoLpQqcUi.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_02_l1-sandiklar.png" alt=""><figcaption></figcaption></figure>
 
 ## L1 Sandık İçeriği
 
@@ -13470,7 +13468,7 @@ Tuzak başarıyla etkisiz hâle getirilirse sandık güvenle açılır; aksi hâ
 
 Patlayan tuzaklar orta düzeyde hasar verir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/i6q14SxjnmMKKxr00cFoEghvLGCQyKkWsTRzQx9X.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_03_l2-sandiklar.png" alt=""><figcaption></figcaption></figure>
 
 ## L2 Sandık İçeriği
 
@@ -13506,7 +13504,7 @@ Tuzak başarıyla çözülürse sandığı güvenle açabilir ve hiçbir koruyuc
 
 Başarısız olursanız, tuzak yüksek hasar verir ve birden fazla güçlü yaratık sandığın etrafında belirir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PZaHS8WRXVydVnbo3KyoLzpWBhD1YbyYsjMDuIpF.png)
+<figure><img src="../.gitbook/assets/dungeon-chest_04_l3-sandiklar.png" alt=""><figcaption></figcaption></figure>
 
 ## L3 Sandık İçeriği
 
@@ -15286,7 +15284,7 @@ Toplamda <mark style="color:red;">**9 farklı Exotic Fish türü**</mark> bulunm
 
 Bu balıklar yalnızca liman bölgelerinde yer alan <mark style="color:red;">**Exotic Fish Trader'a**</mark> satılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4QKdHIEJwp225CVLXdZEtbDsermLjUasqpKCQDXE.png)
+<figure><img src="../.gitbook/assets/kGmmE7dlU14cUQ90V1puMGUYhUARvWO3G12egH44.png" alt=""><figcaption></figcaption></figure>
 
 Hem Special hem de Exotic Fish türleri yalnızca <mark style="color:red;">**olta ile tutulabilir**</mark>; ağ (Fishing Net) kullanılarak yakalanamazlar.
 
