@@ -14,11 +14,11 @@ Guild, iki farklı yöntemle kurulabilir:
 
 Guild kurulduktan sonra, Guild Master ilgili guild taşına (Guildstone) tıklayarak guildi resmi olarak aktif eder.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kFuXgvMqjMyo9R4dVrlqz1w4eZcT1p84HC0lRUl5.png)
+<figure><img src="../.gitbook/assets/guild_01_guild-kurulumu.png" alt=""><figcaption></figcaption></figure>
 
 Yeni oluşturulan guildin adı varsayılan olarak “Guildstone” şeklinde olur; bu isim daha sonra Master sekmesi üzerinden değiştirilebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/de9UcAgjwL6qMlvDwdvpCBqMDYbM3vxiZw0SbEJA.png)
+<figure><img src="../.gitbook/assets/guild_02_guild-kurulumu.png" alt=""><figcaption></figcaption></figure>
 
 ## Guild Taşı Arayüzü
 
@@ -54,7 +54,7 @@ Guildin çeşitli aktiviteler, görevler veya savaşlar sonucunda kazandığı p
 
 Bu puanlar, guildin büyümesi, avantajlı özellikler kazanması veya ödüller elde etmesi için kullanılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/OM3f8RCIudLZrs9oCFR1BdWcJnrqQl93UYQd5Ur4.png)
+<figure><img src="../.gitbook/assets/guild_03_genel.png" alt=""><figcaption></figcaption></figure>
 
 ## Üyeler
 
@@ -62,7 +62,7 @@ Bu puanlar, guildin büyümesi, avantajlı özellikler kazanması veya ödüller
 
 Bu bölümden guild master; üye ekleme, çıkarma, ünvan düzenleme ve adaylık onaylama/reddetme gibi tüm üye yönetim işlemlerini gerçekleştirebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ua11nJVlzDw21eQernAgtT5q35Kp3nTL7MtDD1gh.png)
+<figure><img src="../.gitbook/assets/guild_04_uyeler.png" alt=""><figcaption></figcaption></figure>
 
 ### Üye Yönetimi
 
@@ -72,9 +72,11 @@ Bu işlem sonrasında seçilen oyuncuya bir onay penceresi gönderilir.
 
 Oyuncu, bu pencerede yer alan soruyu onayladığında guild üyesi olarak eklenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0eBpJSNgm3qmCMHCJETfKbXFCVJcmfm3lrnCCAIy.png)
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/bZIkUWRGVFin4EhVRrYINLazA6GkBpYGfjRxlugD.png)
+
+<figure><img src="../.gitbook/assets/guild_05_uye-yonetimi.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/guild_06_uye-yonetimi.png" alt=""><figcaption></figcaption></figure>
 
 ### Üye Çıkarma
 
@@ -84,19 +86,19 @@ Bu işlem yapıldığında bir onay ekranı açılır; onaylandığı takdirde i
 
 Bu süre içinde üyenin üyeliği aktif olarak kalmaya devam eder.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nE5jOA0ierPd6HtcrWY7Y1iN7aWJaa1LDNlTvn6x.png)
+<figure><img src="../.gitbook/assets/guild_07_uye-cikarma.png" alt=""><figcaption></figcaption></figure>
 
 Guildden ayrılma süreci Master tarafından başlatıldığında Guild Master'a sürecin başlatıldığına dair bilgi verilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jynQ77vNtMxn81uNvfiQIh0o4n3x36rpdHJnlKwD.png)
+<figure><img src="../.gitbook/assets/guild_08_uye-cikarma.png" alt=""><figcaption></figcaption></figure>
 
 Guildden ayrılma süreci tamamlandığında tüm guild üyelerine üyenin guildden çıkartıldığına dair bilgi verilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7oaOzqptoxwp9FEy3evp99oZeHeKrRrpyRT2q35K.png)
+<figure><img src="../.gitbook/assets/guild_09_uye-cikarma.png" alt=""><figcaption></figcaption></figure>
 
 Ayrıca guildden çıkartılan üyeye de guildden çıkartıldığına dair bilgi verilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/XG8WBEnDUFDQ6J3do5WpB6YQ8EXFs2rCxwdFmppK.png)
+<figure><img src="../.gitbook/assets/guild_10_uye-cikarma.png" alt=""><figcaption></figcaption></figure>
 
 ### Üye Ünvanı Değiştirme
 
@@ -106,9 +108,9 @@ Bu simgeye tıklandığında açılan dialog üzerinden yeni bir ünvan belirlen
 
 Onaylandığında, bu ünvan oyuncuya otomatik olarak tanımlanır ve guild listesinde görünür.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sQz6Hk82HtDYY5Go5SEVycFUToONgfWBRoT1euQK.png)
+<figure><img src="../.gitbook/assets/guild_11_uye-unvani-degistirme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/FrvaaTeBnvnMaySXKlGfnO7zEBxJAKNxocsihx6r.png)
+<figure><img src="../.gitbook/assets/guild_12_uye-unvani-degistirme.png" alt=""><figcaption></figcaption></figure>
 
 ### Üye Detaylarını Görüntüleme
 
@@ -128,9 +130,9 @@ Bu işlem sonrasında seçilen oyuncuya bir onay penceresi gönderilir.
 
 Oyuncu, bu pencerede yer alan soruyu onayladığında guild adayı olarak eklenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zUXSBNI0qxwNHLrmE3jx38Vk20ZbAK3BiuEum32L.png)
+<figure><img src="../.gitbook/assets/guild_13_aday-ekleme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/K1xqgU1utgWMS6kq9aVA3nPnKmqKgNEf61JaEMR6.png)
+<figure><img src="../.gitbook/assets/guild_14_aday-ekleme.png" alt=""><figcaption></figcaption></figure>
 
 ### Aday Yönetimi
 
@@ -146,13 +148,13 @@ Her adayın yanında iki buton bulunur:
 
 • Çarpı butonu, adayın guild üyeliğini reddeder.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Cxj4uyQLMkP3E2Dcw7USLEPY5xZ98IPwG4gsBVss.png)
+<figure><img src="../.gitbook/assets/guild_15_aday-yonetimi.png" alt=""><figcaption></figcaption></figure>
 
 Adayın üyeliği kabul edildiğinde veya reddedildiğinde guilddeki tüm oyunculara kabul/red durumu ile ilgili bilgilendirilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1Ar5ucaYqk7PoY3u1OAcBNO7VwMBzhOweSyIpbjc.png)
+<figure><img src="../.gitbook/assets/guild_16_aday-yonetimi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/5ulU0Ew9Gr4tS1R0gNMlUEQ42EhdgBNbMm6kOaHk.png)
+<figure><img src="../.gitbook/assets/guild_17_aday-yonetimi.png" alt=""><figcaption></figcaption></figure>
 
 ## Kurallar
 
@@ -164,7 +166,7 @@ Kurallar sekmesinde oyuncular yalnızca okuma yetkisine sahiptir.
 
 Değişiklik yapma veya yeni kural ekleme işlemleri yalnızca guild master tarafından gerçekleştirilebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/uuB9u3REGVkEQktTyy1c1cTeFzqcT8BrT6mcYv5t.png)
+<figure><img src="../.gitbook/assets/guild_18_kurallar.png" alt=""><figcaption></figcaption></figure>
 
 ## Ayarlar
 
@@ -174,21 +176,21 @@ Bu sekmede oyuncular kendi guild işlemlerini yönetebilir, kişisel ayarlamalar
 
 Bu sekmede üç temel özellik yer almaktadır:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VaYNRK6oWXcwsVqWlpK8apjZrwRwz9BJaSyobzFV.png)
+<figure><img src="../.gitbook/assets/guild_19_ayarlar.png" alt=""><figcaption></figcaption></figure>
 
 Kalkan Al butonuna tıklayarak guildin tarafına göre bir guild kalkanı alabilirsiniz. Her oyuncu <mark style="color:red;">**haftada 1 defa**</mark> guild kalkanı alabilir.
 
 Ünvan değiştir butonuna tıklayarak Guild ünvanınızı değiştirebilirsiniz. Bu işlem <mark style="color:red;">**24 saatte bir defa**</mark> yapılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/21Q5tQRHRAmeVrhBvyrgk4B07LTNhrJYEma9ET4M.png)
+<figure><img src="../.gitbook/assets/guild_20_ayarlar.png" alt=""><figcaption></figcaption></figure>
 
 Guildden ayrılma onaylandığında, oyuncunun guildden ayrılma süreci başlatılır ve oyuncu guildden ayrılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3yetw6s4EdDHdLIMDaznCsApqeAxVBkRLh5OYO00.png)
+<figure><img src="../.gitbook/assets/guild_21_ayarlar.png" alt=""><figcaption></figcaption></figure>
 
 Eğer guildden ayrılan oyuncu Guildin Master'ı ise, gelen onay ekranı değişecektir. Guild Master guildden ayrıldığında guild listesindeki ilk oyuncu Master olacaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lxuRGUxeFavn3uWQoJ1MpjP4FoL0C19uchdg9d6Z.png)
+<figure><img src="../.gitbook/assets/guild_22_ayarlar.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Guildden ayrılma işleminin geri dönüşü yoktur.**</mark>
 
@@ -216,7 +218,7 @@ Guild Master, guildin ismini bu menüden değiştirebilir.
 
 Bu özellik, guildin kimliğini belirlemede en önemli unsurdur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/XH985KxNtpZXKgWsE0A2Ii3id10LkiPQ9rNPynbJ.png)
+<figure><img src="../.gitbook/assets/guild_23_guild-adi.png" alt=""><figcaption></figcaption></figure>
 
 ### Guild Kısaltması
 
@@ -232,7 +234,7 @@ Guild Master, guildin oyun içi kısaltmasını bu menüden güncelleyebilir.
 
 Kısaltma, oyuncuların isimlerinin üzerinde görüntülenir ve guildin sembolik tanıtımı olarak işlev görür.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0K9CvIPplADXAv1LjWxBxxyC7FP3VDEsomRiRZ2e.png)
+<figure><img src="../.gitbook/assets/guild_24_guild-kisaltmasi.png" alt=""><figcaption></figcaption></figure>
 
 ### Guild Tarafı
 
@@ -242,7 +244,7 @@ Guild tarafı Order, Tarafsız veya Chaos seçilebilir.
 
 Bu işlem <mark style="color:red;">**7 günde bir**</mark> yapılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/BmPjHeT8tgClldFahNJoS5FT7rgNABXo3AuSHFQU.png)
+<figure><img src="../.gitbook/assets/guild_25_guild-tarafi.png" alt=""><figcaption></figcaption></figure>
 
 ### Guild Bayrağı
 
@@ -264,15 +266,11 @@ Seçilen bayraklar tamamen benzersizdir; bir bayrak bir guild tarafından seçil
 
 Toplamda <mark style="color:red;">**20 farklı bayrak**</mark> seçeneği bulunmakta ve her bayrak için <mark style="color:red;">**6 farklı tasarım**</mark> mevcuttur. Guild Master, bu tasarımlar arasından birliğini en iyi temsil ettiğini düşündüğü modeli seçebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YucbO3fWtrdpVpwE9W5QjWtlf24yZCoSfDx7zdH0.png)
+<figure><img src="../.gitbook/assets/guild_26_bayrak-secimi-ve-bayraklarin-onemi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/HoLHgPysOnkEJo5UaRgl5HH8G5oJW9n9elO0eLm2.png)
+<figure><img src="../.gitbook/assets/guild_27_bayrak-secimi-ve-bayraklarin-onemi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lHGQVHwXkqkmFJ4loMzNHb4nKuO7o2wRLnwe8dbo.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/YE9hGUcrB9gtv3UqfmIf9nC2mDnU23WWKzl9to0n.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/oHnEB66QwUcjQlG7g6dCDeke8YwhP6onWVl4gQLF.png)
+<figure><img src="../.gitbook/assets/guild_28_bayrak-secimi-ve-bayraklarin-onemi.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/guild flag.gif" alt=""><figcaption></figcaption></figure>
 
@@ -280,15 +278,15 @@ Bayrak seçimi tamamlandığında, guildin kalesinin dört bir yanında bu bayra
 
 Bu bayraklar yalnızca görsel bir detay değil, aynı zamanda guildin gücünü, bağımsızlığını ve dünyadaki yerini simgeleyen önemli bir prestij göstergesidir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/M7vijIVblOEXYTeLXwAzhYprMMKcOBh4zTFS1Yy5.png)
+<figure><img src="../.gitbook/assets/guild_31_bayrak-secimi-ve-bayraklarin-onemi.png" alt=""><figcaption></figcaption></figure>
 
 Bayrak seçimi yapıldıktan sonra Guild bayrağı butonuna tekrar tıkladığınızda aktif bayrağı görüntüleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/otowa5tIvBMOVL7BRrw4XGsNvEmb9go5V5QuDRWf.png)
+<figure><img src="../.gitbook/assets/guild_32_bayrak-secimi-ve-bayraklarin-onemi.png" alt=""><figcaption></figcaption></figure>
 
 Bayrak başka bir guild tarafından seçili ise gri olarak gözükür ve üzerinde <mark style="color:red;">**“X”**</mark> işareti bulunur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/BuspwKLCQoeIEIAKw6sVqfHzqjU2nT5cqGIpIaUj.png)
+<figure><img src="../.gitbook/assets/guild_33_bayrak-secimi-ve-bayraklarin-onemi.png" alt=""><figcaption></figcaption></figure>
 
 ### Guild Kuralları
 
@@ -296,7 +294,7 @@ Guild Master bu sekmede oyuncuların uyması gereken kuralları belirler.
 
 Bu ekranda kuralları HTML biçiminde düzenleyebilir. HTML ile giriş zorunlu değildir, düz metin girişi de yapılabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/c2RGISJuEu85H27dd3Wo0F79dgPrEj3yQxJblvxk.png)
+<figure><img src="../.gitbook/assets/guild_34_guild-kurallari.png" alt=""><figcaption></figcaption></figure>
 
 Guild içinde saygı, dayanışma ve adil oyun esastır. Her üye, topluluğun bir parçası olduğunu unutmamalıdır.
 
@@ -306,7 +304,7 @@ Kurallara uymayanlar uyarılabilir veya guildden çıkarılabilir. Birlikte gü�
 
 Örnek olarak şu şekilde yazılmış olan kurallar oyuncular tarafından şu şekilde görüntülenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/KDRg2gsEneyXc7eLzoSv0Icv1uJ86adcDfea3duW.png)
+<figure><img src="../.gitbook/assets/guild_35_guild-kurallari.png" alt=""><figcaption></figcaption></figure>
 
 ### Guildi Transfer Et
 
@@ -340,11 +338,11 @@ Bu sekme tüm oyunculara açıktır ve o an Esyria şehrinin kaç gündür hangi
 
 Bu sistemle ilgili detaylı bilgi Guildwars Sistemi altında verilecektir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/10hW4bdu8XKecWiIbyHGt3nOkQeqt2sl1QAU13CF.png)
+<figure><img src="../.gitbook/assets/guild_36_guildwars.png" alt=""><figcaption></figcaption></figure>
 
 ## War Zone
 
 [<mark style="color:red;">**War Zone**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/war-zone) sekmesi, <mark style="color:red;">**tamamen eşit koşullar altında, dış etkenlerden bağımsız şekilde**</mark> başka guildler ile karşı karşıya gelmesini sağlar.\
 Bu sekme altından diğer guildler ile <mark style="color:red;">**Last Stand**</mark> ve <mark style="color:red;">**Team Deathmatch**</mark> etkinliklerine katılabilir veya daha önce yapmış olduğunuz savaşları görüntüleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/image (351).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (587).png" alt=""><figcaption></figcaption></figure>

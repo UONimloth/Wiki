@@ -14,7 +14,7 @@ Bu özel araç, Craft Mastery sisteminde <mark style="color:red;">**14. seviyeyi
 
 Bu eşyayı kullanabilmek için <mark style="color:red;">**Craft Mastery seviyenizin 15**</mark> olması gerekmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/XUlMXzxfUBpHI45AyXdAAaCjqZb0W8uOcNvVv4I3.png)
+<figure><img src="../.gitbook/assets/image (589).png" alt=""><figcaption></figcaption></figure>
 
 ### Gemi Üretim Arayüzü
 
@@ -40,7 +40,7 @@ Bu menüde altı farklı sekme yer alır:
 
 Ayrıca menüde yer alan ileri ve geri butonları ile diğer gemi türlerinin üretim gereksinimlerine ve gemilerin özelliklerine göz atabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/R7TaZDQrIXGp1uP9gdeLw2AfX3hYqB0dZu7o4aNY.png)
+<figure><img src="../.gitbook/assets/gemi-ev-uretimi_02_gemi-uretim-arayuzu.png" alt=""><figcaption></figcaption></figure>
 
 ### Woodstone ve Diğer Gemi Malzemeleri
 
@@ -94,7 +94,7 @@ Ev üretimi için <mark style="color:red;">**Craft Mastery seviyenizin 18**</mar
 
 Bu seviyeye ulaştığınızda, <mark style="color:red;">**House Crafting Tool**</mark> adlı özel eşyayı kullanarak üretim arayüzüne erişebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zQyS1TRepImn9J78DC6lup6l8WiaLa1x6YE4937v.png)
+<figure><img src="../.gitbook/assets/image (590).png" alt=""><figcaption></figcaption></figure>
 
 ### Ev Üretim Arayüzü
 
@@ -132,9 +132,9 @@ Bir Woodstone üretmek için şu malzemeler gerekir:
 
 Ev üretiminde, malzemelere ek olarak üretim ekranında belirtilen miktarda <mark style="color:red;">**Craft Mastery XP**</mark> harcanır. Ayrıca bazı ev modellerini üretebilmek için ilgili [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi)’i önceden öğrenmiş olmanız gerekir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UBYtu7QaYK6ZlwlvTOTQYvHZPIdl2ezrCgRYXXNF.png)
+<figure><img src="../.gitbook/assets/gemi-ev-uretimi_04_gerekli-malzemeler.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1Z0acDFKGxIQZAURPjggBjDHaikht8eCSz0H2ybj.png)
+<figure><img src="../.gitbook/assets/gemi-ev-uretimi_05_gerekli-malzemeler.png" alt=""><figcaption></figcaption></figure>
 
 ### Üretim Süreci
 

@@ -14,13 +14,13 @@ Guildwars sistemine yalnızca aşağıdaki şartları sağlayan guildler katıla
 
 Bu koşulları sağlayan tüm guildler Esyria mücadelesine dahil olabilir
 
-## Savaş Zamanı & İşleyiş
+## Savaş Zamanı ve İşleyiş
 
 Her gün 21:00 – 01:00 saatleri arasında Esyria şehrinde <mark style="color:red;">**“Town Resistance”**</mark> adlı özel bir NPC ortaya çıkar.
 
 Guildler bu NPC’yi öldürerek şehir yönetimini ele geçirmeye çalışırlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/cXYiKfaZ5gRPwGEeitMgeSZkFBGZA8YuQDKvbKiw.png)
+<figure><img src="../.gitbook/assets/guildwars_01_savas-zamani-isleyis.png" alt=""><figcaption></figcaption></figure>
 
 ## Önemli Kurallar
 
@@ -38,7 +38,7 @@ Town Resistance öldürüldüğünde şehir kontrolü, <mark style="color:red;">
 
 <mark style="color:red;">**Esyria’ya Recall ile sadece şehri elinde bulunduran guild üyeleri giriş yapabilir**</mark>**.**
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/klkyh6nQp3JQhdzrRt3QN0if71fI6eSqaXkibxCo.png)
+<figure><img src="../.gitbook/assets/guildwars_02_onemli-kurallar.png" alt=""><figcaption></figcaption></figure>
 
 ## Ödüller & Guild Puanları
 

@@ -6,7 +6,7 @@ Bu eşya, Mage Vendordan 50.600 altın karşılığında satın alınabilir.
 
 Eşyayı satın aldıktan sonra, Runebook Copier’a çift tıklayarak kopyalamak istediğiniz runebook’u seçmeniz gerekir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/he3NF6A5WLrUZ6tOlHpLrDOuMqPLogJOqloILk0u.png)
+<figure><img src="../.gitbook/assets/image (588).png" alt=""><figcaption></figcaption></figure>
 
 Runebook seçildikten sonra ekrana bir bilgilendirme penceresi gelir. Bu pencerede:
 
@@ -16,13 +16,13 @@ Runebook seçildikten sonra ekrana bir bilgilendirme penceresi gelir. Bu pencere
 
 • Toplam maliyet bilgisi görüntülenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1jEoyH8RdDqvfYvRSRNuk8UOinFhQXb50esm0qXz.png)
+<figure><img src="../.gitbook/assets/runebook-kopyalama_02_runebook-kopyalama.png" alt=""><figcaption></figcaption></figure>
 
 Kopyala butonuna bastığınızda, bankanızda yeterli miktarda altın bulunuyorsa kopyalama işlemi başarıyla tamamlanır ve yeni bir runebook oluşturulur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lviuUlgVoKsS0uuOTlxQhUDlpmnPlX6wI7NFAG4s.png)
+<figure><img src="../.gitbook/assets/runebook-kopyalama_03_runebook-kopyalama.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7bMW5nZFjqaOFaZ8duq1Ymkj9JdELYF25B3PX3Km.png)
+<figure><img src="../.gitbook/assets/runebook-kopyalama_04_runebook-kopyalama.png" alt=""><figcaption></figcaption></figure>
 
 Dikkat edilmesi gerekenler:
 
