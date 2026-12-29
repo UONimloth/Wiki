@@ -18,7 +18,7 @@ Bu süre yalnızca karakteriniz aktif şekilde oyundayken işler ve oyundan çı
 
 Nimloth şehirlerinde görev yapan Priest vendorlar, günahkâr ruhlara kurtuluş fırsatı sunar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CVe0pBHBu13cpeUrLLY95hylWW3ubhazaW20EVFZ.png)
+<figure><img src="../.gitbook/assets/kill-dusurme_01_priest-vendorlar.png" alt=""><figcaption></figcaption></figure>
 
 Onlara yaklaştığınızda iki tür arınma seçeneğiyle karşılaşırsınız:
 
@@ -30,7 +30,7 @@ Bu ekranda <mark style="color:red;">**100.000 altın**</mark> karşılığında 
 
 Altınla gelen arınma hızlıdır, ancak ruhun bedelini cüzdan öder.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/auVwZdXS0TlBrOrZd1ejel4ZnmWhnlte0mOlMGVB.png)
+<figure><img src="../.gitbook/assets/kill-dusurme_02_bedel-odeyerek-arinma.png" alt=""><figcaption></figcaption></figure>
 
 ## Görevlerle Arınma
 
@@ -42,13 +42,13 @@ Bu görevlerde sizden, belirli mezarlıklarda bulunan lanetli yaratıkları temi
 
 Görev aldığınızda çantanıza Tome of Redemption isimli bir kitap düşer:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0C0dfSg31XSt4HiDEC8WhWKHFtvFExnrwnG5jMVo.png)
+<figure><img src="../.gitbook/assets/kill-dusurme_03_gorevlerle-arinma.png" alt=""><figcaption></figcaption></figure>
 
 Bu eşyaya çift tıkladığınızda:
 
 Görevin içeriğini, arınmanız için gereken yaratık sayısını ve ilerleme durumunu görebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/KbVsPOpnGj0PQ3uRT7TBtJkZDlzEAC84wzKFmNIw.png)
+<figure><img src="../.gitbook/assets/kill-dusurme_04_gorevlerle-arinma.png" alt=""><figcaption></figcaption></figure>
 
 Ancak dikkat edin…
 
@@ -60,9 +60,9 @@ Binekleriniz ve summon yaratıklarınız yardımıyla alınan kill’ler geçers
 
 Görevi tamamladığınızda, görevi herhangi bir şehirdeki Priest'e teslim ederek kill sayınızı 1 azaltabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/doh4ZkDeZSMFfv2L1cknoZwamo4GEyygd6ZgQRVb.png)
+<figure><img src="../.gitbook/assets/kill-dusurme_05_gorevlerle-arinma.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/QVzsk89rcMjPwvAOJ9PWQUoBlw9VYtUojrkH3hGn.png)
+<figure><img src="../.gitbook/assets/kill-dusurme_06_gorevlerle-arinma.png" alt=""><figcaption></figcaption></figure>
 
 Eğer görevi iptal ederseniz, <mark style="color:red;">**1 saat**</mark> boyunca yeni bir arınma görevi alamazsınız.
 

@@ -12,16 +12,16 @@ Her şehir, coğrafi konumu ve yerel üretim alışkanlıklarına göre belirli 
 
 Bu nedenle yalnızca o şehrin kabul ettiği mal türlerini ticaret kargosuna ekleyebilirsiniz.
 
-| Şehir          | Ticaret Türü             | Ticaret Edilebilen Eşyalar                                                           |
-| -------------- | ------------------------ | ------------------------------------------------------------------------------------ |
-| **Vesper**     | Blacksmith (Metal)       | _Ringmail_ ve _Chainmail_ set parçaları                                              |
-| **Skara Brae** | Farming (Tarım)          | Hasat edilmiş meyve ve sebzeler                                                      |
-| **Ocllo**      | Fishing (Balıkçılık)     | Normal ve özel balıklar ile çiğ veya pişmiş balık dilimleri                          |
-| **Moonglow**   | Scroll (Büyü Kağıtları)  | Büyü parşömenleri                                                                    |
-| **Magincia**   | Cloth (Kumaş & Tekstil)  | Kumaş ile üretilmiş tekstil ürünleri                                                 |
-| **Jhelom**     | Leather (Deri)           | Sistemin kabul ettiği deri zırhlar ve ayakkabılar                                    |
-| **Britain**    | Food & Drink (Yiyecek)   | Yemek ve içecek ürünleri _(<mark style="color:red;">**şu anda aktif değil**</mark>)_ |
-| **Trinsic**    | Potion (İksir & Alchemy) | İksirler                                                                             |
+| Şehir          | Ticaret Türü             | Ticaret Edilebilen Eşyalar                                  |
+| -------------- | ------------------------ | ----------------------------------------------------------- |
+| **Vesper**     | Blacksmith (Metal)       | _Ringmail_ ve _Chainmail_ set parçaları                     |
+| **Skara Brae** | Farming (Tarım)          | Hasat edilmiş meyve ve sebzeler                             |
+| **Ocllo**      | Fishing (Balıkçılık)     | Normal ve özel balıklar ile çiğ veya pişmiş balık dilimleri |
+| **Moonglow**   | Scroll (Büyü Kağıtları)  | Büyü parşömenleri                                           |
+| **Magincia**   | Cloth (Kumaş & Tekstil)  | Kumaş ile üretilmiş tekstil ürünleri                        |
+| **Jhelom**     | Leather (Deri)           | Sistemin kabul ettiği deri zırhlar ve ayakkabılar           |
+| **Britain**    | Food & Drink (Yiyecek)   | Yemek ve içecek ürünleri                                    |
+| **Trinsic**    | Potion (İksir & Alchemy) | İksirler                                                    |
 
 ## Ticarete Başlama
 
@@ -29,7 +29,7 @@ Deniz ticaretine başlamak için şehir limanlarında yer alan Sea Trader vendor
 
 Vendor’a çift tıkladığınızda sizi kaptan karşılayacak ve ticaret sürecini yönetebileceğiniz bir dialog arayüzü açılacaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PxrYNH3VXeXycOyMuwB4Fv8ttgonZ8Mvj3SpqepR.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_01_ticarete-baslama.png" alt=""><figcaption></figcaption></figure>
 
 Bu arayüzde üç sekme yer almaktadır:
 
@@ -51,7 +51,7 @@ Bu yazıda, o şehirde hangi eşyaların ticaretinin yapılabileceği açıkça 
 
 Örneğin: “Vesper şehrinde metal işçiliği ürünlerinin ticareti yapılabilir. Ringmail ve Chainmail set parçaları bu bölgede talep görmektedir.”
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Nf3z2fa8ep1M6IMzE4OoQCU6zULPyHhFTIpDh6k0.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_02_ticaret-yap.png" alt=""><figcaption></figcaption></figure>
 
 ### Kontrat Alma
 
@@ -63,7 +63,7 @@ Trade Crate (Ticaret Sandığı)
 
 Bu iki eşya, deniz ticaretinin temel taşlarıdır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/6aWGMnP3eeXpWlHJYXeICkEqOAs8teC9uIFLzbqM.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_03_kontrat-alma.png" alt=""><figcaption></figcaption></figure>
 
 ### Trade Crate
 
@@ -77,9 +77,9 @@ Ekleyebileceğiniz eşyalar, bulunduğunuz şehrin ticaret türüne uygun olmal�
 
 Kurmuş olduğunuz Trade Crate hareket ettirilemez. Geminizden kaldırmak için Ticaret Kontratını tamamen iptal etmeniz gerekmektedir
 
-<figure><img src="../.gitbook/assets/image (348).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/deniz-ticareti_04_trade-crate.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lfRFoxgW3k2ykRsrn3742W4UB4yDTu5zJrQwHso9.png)
+<figure><img src="../.gitbook/assets/image (348).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (347).png" alt=""><figcaption></figcaption></figure>
 
@@ -167,13 +167,13 @@ Teslimat başarıyla gerçekleştiğinde tüm sunucuya duyurulan bir bildirim me
 
 <mark style="color:red;">**Ticareti teslim ettiğinizde o şehrin ticaretini yaptığınız eşyaya ihtiyaç miktarı azalacaktır, bu da şehre sonradan yapılan ticaretlerdeki kazanç miktarını etkilemektedir.**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/rXSZy1lfV2cXPgaBiM608FHCrzN97yJoVje72OOG.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_05_ticaretin-teslim-edilmesi.png" alt=""><figcaption></figcaption></figure>
 
 ## Fiyatlar
 
 Deniz ticaretinde kazancınızı maksimize etmenin yolu, şehirlerin ihtiyaçlarını doğru takip etmekten geçer. Bu sekmede iki temel işlem yapabilirsiniz:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/hXN9xyikcrjluPPJ6V6opxuZL7diRHRKBnYKp6sC.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_06_fiyatlar.png" alt=""><figcaption></figcaption></figure>
 
 ### Şehir İhtiyaçlarını Görüntüleme
 
@@ -183,7 +183,9 @@ Her gün şehirlerin stok miktarları rastgele bir saatte otomatik olarak yenile
 
 Stok miktarı azaldıkça, şehrin o ürüne biçtiği ödül bedeli de düşer. Bu nedenle doğru zamanda doğru şehre ticaret yapmak oldukça önemlidir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fLMKOfgy6xft6nmJpnUAQcBw3EhYmtZHpADtsm9v.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_07_sehir-ihtiyaclarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
+
+
 
 Farklı şehirlerin stok durumlarını görmek için İleri ve Geri butonlarını kullanabilirsiniz.
 
@@ -192,12 +194,6 @@ Ayrıca Filtre butonuna tıklayarak sadece belirlediğiniz başlangıç ve tesli
 En altta yer alan Tümünü Seç butonu ile tek tek seçmeden tüm şehirleri görüntüleyebilirsiniz
 
 Filtrelerinizi belirledikten sonra <mark style="color:red;">**“Filtreyi Uygula”**</mark> butonuna basarak sonuçları görüntüleyebilirsiniz.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/KbGigqyNg3qLnHFOQqsCLamO8uy0asDqDcRrakLH.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/KiKfCYBhKnKuPxHxXOOITS4O2iuZJY485rPEzyox.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Pex5KduWA7L3hKpVgJo8dRAd5SOUN4JwH7gZgj17.png)
 
 <figure><img src="../.gitbook/assets/ticaret 3.gif" alt=""><figcaption></figcaption></figure>
 
@@ -213,12 +209,6 @@ Ardından, ticarete ekleyeceğiniz kontrat değerini girip <mark style="color:re
 
 Unutmayın: Bu kazanç anlıktır ve teslimat yaptığınız andaki şehir stoklarına bağlı olarak değişiklik gösterebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/y1zSckoTaRezaA751fUUODhrvGHD3tvQhv66JLQ2.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/BvpY8ABSjYYwtNEtpLvTjqb31wkGyzCV3XED52y0.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/6eCsDTFZ88MxvbXol5yUU0hZYV8YtH0KPUtamZQj.png)
-
 <figure><img src="../.gitbook/assets/ticaret 4.gif" alt=""><figcaption></figcaption></figure>
 
 ## Ticaretlerim
@@ -227,7 +217,7 @@ Yaptığınız tüm ticaretlerin kaydını burada bulabilirsiniz.
 
 Bu sekme, geçmişte gerçekleştirdiğiniz ticaretleri takip etmenizi ve her birinin detaylarını incelemenizi sağlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/9yPYBO8uCEvhWq9bl206gYfiVSoDkvKVyxOiSUgq.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_14_ticaretlerim.png" alt=""><figcaption></figcaption></figure>
 
 Ana ekranda solda yer alan ticaret detayları butonuna tıkladığınızda, seçtiğiniz ticarete ait detaylı bilgilere ulaşabilirsiniz.
 
@@ -247,12 +237,12 @@ Detay ekranında şunlar yer alır:
 
 • Elde edilen kazanç
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/7eXQj28JnDxWhTNbLrDdl4BJ00TmUWBIDBFor8ox.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_15_ticaretlerim.png" alt=""><figcaption></figcaption></figure>
 
 Ayrıca sol üstte bulunan liste butonuna tıklayarak tüm ticaretlerinizi toplu bir şekilde, liste görünümünde görüntüleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/hTTYU3trfFSXWkZeo34C0c50oBx3AzumMkzckUVD.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_16_ticaretlerim.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/eia3YzlW34h59fvoJRlHk3B5iqm1ptN9i2hCILls.png)
+<figure><img src="../.gitbook/assets/deniz-ticareti_17_ticaretlerim.png" alt=""><figcaption></figcaption></figure>
 
 Ticaret sistemi Nimloth ekonomisinin kalbidir. Akıllıca rotalar seçin, kârınızı artırın ve şehirlerin kaderini siz belirleyin!
