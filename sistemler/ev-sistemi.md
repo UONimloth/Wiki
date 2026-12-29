@@ -20,17 +20,17 @@ Eğer ev kurulum uygun değilse, hatalı noktalar deedler aracılığıyla görs
 
 İlk ev kurulum örneğinde ev, başka bir oyuncuya ait ev ile olan uzaklık kontrolünü(3 kare) sağlarken tarla ile olan 2 karelik uzaklık kontrolünü sağlayamamaktadır. Bu sebeple tarla üzerine gelen 23 nokta işaretlenmiş ve oyuncuya gösterilmektedir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/dOhcTBtAMImwprmTJvktfsw4QDfGJWdy47AxQENq.png)
+<figure><img src="../.gitbook/assets/ev_01_ornek-1.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/F9g3hkGsKiVjh17iKiXPQAFSSVAMcrxKDrJWMMvA.png)
+<figure><img src="../.gitbook/assets/ev_02_ornek-1.png" alt=""><figcaption></figcaption></figure>
 
 ### Örnek 2
 
 Bu kurulum örneğinde ev, başka bir oyuncuya ait ev ile olan uzaklık kontrolünü(3 kare) sağlayamamakta, ayrıca tarla ile olan 2 karelik uzaklık kontrolünü sağlayamamaktadır. Bu sebeple ev kontrolü sebebi ile 8 noktadan, tarla kontrolü sebebi ile ise 11 noktadan ev kurulum hatası almaktadır
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Fkbem0e9EvFePbcjF3h3suDsdVbFQtTIwd7ox18G.png)
+<figure><img src="../.gitbook/assets/ev_03_ornek-2.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/IUplsggGRc5Ccg2eCGAatHxBZ5jM24wEdpC9IIT7.png)
+<figure><img src="../.gitbook/assets/ev_04_ornek-2.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Evler sistem tarafından onaylanmış olsa dahi, yetkililer hatalı veya uygunsuz konumlandırılmış evleri tespit edip kaldırma hakkına sahiptir. Bu nedenle ev kurulumunda dikkatli olunması önerilir.**</mark>
 
@@ -40,9 +40,9 @@ Ev başarıyla kurulduğunda, oyuncuya evle ilgili kullanılabilecek komutları 
 
 Bu komutlara ev içerisinde <mark style="color:red;">**"komutlar"**</mark> yazarak da ulaşabilirsiniz
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/2FASS2LKfEIx65iTS7s4XMVeNFVIXrmILJZuX6ro.png)
+<figure><img src="../.gitbook/assets/ev_05_basarili-kurulum.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/NnzYrz7OuMRJ8ar6fDRRWH719MyEkyHOHx6sMkYR.png)
+<figure><img src="../.gitbook/assets/ev_06_basarili-kurulum.png" alt=""><figcaption></figcaption></figure>
 
 ## Ev Bilgi Arayüzü (Ev Tabelası)
 
@@ -50,11 +50,11 @@ Ev başarıyla kurulduktan sonra, ev tabelasına tek tıklayarak evinizin genel 
 
 Tabelaya tek tıkladığınızda evin genel durumunu görebilirsiniz
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/w3p532NQvNcmb1Oaw8qro03rYHgIE3r3N03DR8YP.png)
+<figure><img src="../.gitbook/assets/ev_07_ev-bilgi-arayuzu.png" alt=""><figcaption></figcaption></figure>
 
 Tabelaya çift tıkladığınızda, eğer o eve sahip, ortak veya dost iseniz, karşınıza bir ev yönetim dialogu çıkacaktır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jKRmfU3Jb5vb0HdAMgdioRXDQBk0RwrVcbdIgzQe.png)
+<figure><img src="../.gitbook/assets/ev_08_ev-bilgi-arayuzu.png" alt=""><figcaption></figcaption></figure>
 
 Bu ekranda:
 
@@ -102,11 +102,11 @@ Evlere ait detaylı bilgilere oyun içerisindeki <mark style="color:red;">**Hous
 
 Eğer evin sahibi sizseniz, evin isminin yanında bir isim düzenleme butonu bulunur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/0HyCdhCat6Z2Zc6fvqoiD6n1zSuyczFZ8Ikl9Th5.png)
+<figure><img src="../.gitbook/assets/ev_09_evin-adini-degistirme.png" alt=""><figcaption></figcaption></figure>
 
 Bu butona tıkladığınızda karşınıza yeni bir ekran çıkacaktır. Bu ekranda evin yeni ismini yazıp <mark style="color:red;">**Onayla**</mark> butonuna basarak evin ismini değiştirebilirsiniz
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/peTYPHtvE6Zev2ArzNN86UJtBpRqLBKPsDZN1iKR.png)
+<figure><img src="../.gitbook/assets/ev_10_evin-adini-degistirme.png" alt=""><figcaption></figcaption></figure>
 
 ### Ev Yenileme
 
@@ -122,9 +122,9 @@ Evin yenileme işlemini ev sahibi, evin dostları veya ortakları yapabilir.
 
 Ancak yenileme işlemi sahibi dışında biri tarafından yapıldığında, ev sahibine, evi kimin, ne zaman ve ne kadarlık bir ücretle yenilediğine dair bir bilgilendirme mesajı gönderilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3zEdeyJ4d9msFBBQ5QRVFIZPxMCeKPQ25GGBPNsa.png)
+<figure><img src="../.gitbook/assets/ev_11_ev-yenileme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/IHO0bVZqXx08CbyVZSv4PAKLah1g33n74t7qbuIJ.png)
+<figure><img src="../.gitbook/assets/ev_12_ev-yenileme.png" alt=""><figcaption></figcaption></figure>
 
 ## Dost ve Ortak Yönetimi
 
@@ -132,7 +132,7 @@ Evinizle ilgili sosyal yönetimleri, <mark style="color:red;">**"Dost/Ortak"**</
 
 Bu sekmede, evin dost ve ortaklarını görüntüleyebilirsiniz. Görüntüleme anında çevrimiçi olan oyuncuların isimleri Yeşil, çevrimdışı olan oyuncuların isimleri ise Kırmızı olarak gözükecektir
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vtX5gVSIpMiNmW6VSlb9cUN3YeqG3R4OC525wmsf.png)
+<figure><img src="../.gitbook/assets/ev_13_dost-ve-ortak-yonetimi.png" alt=""><figcaption></figcaption></figure>
 
 Bu sekme ev sahibi, ortak ve dostlar için farklı yetkiler bulunmaktadır.
 
@@ -152,7 +152,9 @@ Eklenecek oyuncu seçildiğinde, karşı tarafın ekranında bir onay penceresi 
 
 Oyuncu bu pencereyi <mark style="color:red;">**onayladığında**</mark> evinize dost veya ortak olarak eklenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ldDJAWeq7tnak5N4bDSkNuNKRiwvAq15FDAZ2Z4X.png) ![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wBLyFiTmuENpiuZ3PqMItHYyApucRvHdKFEs8YG5.png)
+<figure><img src="../.gitbook/assets/ev_14_dost-ortak-ekleme.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/ev_15_dost-ortak-ekleme.png" alt=""><figcaption></figcaption></figure>
 
 ### Dost/Ortak Çıkartma
 
@@ -160,7 +162,7 @@ Eğer yetkiniz mevcutsa, oyuncuların adının yanında yer alan <mark style="co
 
 İşlem tamamlanmadan önce bir onay ekranı karşınıza çıkacaktır. Onay sonrası seçilen oyuncu evin Dost/Ortak listesinden çıkartılacaktır
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/COk61AV8YFPO2BXBaSR409ovc8tGywXJdl2xu1iA.png)
+<figure><img src="../.gitbook/assets/ev_16_dost-ortak-cikartma.png" alt=""><figcaption></figcaption></figure>
 
 ## Ayarlar
 
@@ -222,10 +224,6 @@ Menüdeki 14 rengi <mark style="color:red;">**50.000 altın**</mark> karşılı�
 
 Renkleri deneyin, tarzınızı belirleyin ve Nimloth dünyasında evinizi fark edilir kılın
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/bMWxljebkIx1lwzUk829n2MGb2nfL45zWSJKjc2I.png)
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Ra2nAV7OkW45sBIq8xpSR5KJnrPdx4KlVw8uelmn.png)
-
 <figure><img src="../.gitbook/assets/dye.gif" alt=""><figcaption></figcaption></figure>
 
 ### Anahtarlar
@@ -238,7 +236,7 @@ Yeni bir anahtar oluşturmak için <mark style="color:red;">**50.000 altın**</m
 
 Eğer güvenliği tamamen sıfırlamak ve tüm mevcut anahtarları devre dışı bırakmak istiyorsanız, <mark style="color:red;">**250.000 altın**</mark> karşılığında eve ait tüm anahtarları silebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/OaZ2uF7tUKKVJWxm4TctHWh1zOYaochGPUR9HpuQ.png)
+<figure><img src="../.gitbook/assets/ev_19_anahtarlar.png" alt=""><figcaption></figcaption></figure>
 
 ### Vendorlar
 
@@ -252,9 +250,9 @@ Ancak unutmayın, <mark style="color:red;">**Son Satışlar**</mark> yalnızca [
 
 Dilerseniz vendorlarınızı buradan Kontrat haline getirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/zI3zQmzKOFikrQGXqb0qodp75BvExIrSr1QPwkbJ.png)
+<figure><img src="../.gitbook/assets/ev_20_vendorlar.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/aM6lM6iMcSw9PQEXvz18jOJiEPBjohdBsfS00Ld1.png)
+<figure><img src="../.gitbook/assets/ev_21_vendorlar.png" alt=""><figcaption></figcaption></figure>
 
 ### Evi Transfer Et
 
@@ -272,7 +270,7 @@ Transferin gerçekleşebilmesi için:
 
 • Evde <mark style="color:red;">**strongbox**</mark> veya <mark style="color:red;">**vendor**</mark> bulunmamalıdır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Mi2em6U0axytY5vOWrcVciCEUAnFb5lOPTjsaoo6.png)
+<figure><img src="../.gitbook/assets/ev_22_evi-transfer-et.png" alt=""><figcaption></figcaption></figure>
 
 ### Kapıları Linkle
 
@@ -309,7 +307,7 @@ Ayrıca premium üyeler, evlerinde yanan bir “Satılık” tabelasına da sahi
 
 Evinizi satıştan çekebilirsiniz. Ancak satışa çıkarırken ödediğiniz 50.000 altın iade edilmez.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lCHHpPtw73bQz55C56ksz6H2z7DiC6wBTWYqnog1.png)
+<figure><img src="../.gitbook/assets/ev_23_evi-satisa-cikart.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (339).png" alt=""><figcaption></figcaption></figure>
 
@@ -331,9 +329,9 @@ Satış işlemi tamamlandığında, evi satan oyuncuya satışın gerçekleşti�
 
 Bu mesajda evin kime ve ne kadar ücret karşılığında satıldığı bilgileri yer alır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jqHzpNX4fzoMlo79CC6femJT43pA3iCXEjG80xEC.png)
+<figure><img src="../.gitbook/assets/ev_24_ev-satin-alma.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1nXq9iYs1iF8cx2d2eTkruFmQogG5Bu3R9LHTP1g.png)
+<figure><img src="../.gitbook/assets/ev_25_ev-satin-alma.png" alt=""><figcaption></figcaption></figure>
 
 ### Ev Tabelası ve Kalan Günler
 
