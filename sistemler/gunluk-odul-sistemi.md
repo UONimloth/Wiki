@@ -122,6 +122,6 @@ Ay bittiğinde <mark style="color:red;">**alınmamış ödüller kaybolur**</mar
 
 ### Online Ödül ile Farkı <a href="#user-content-online-odul-ile-farki" id="user-content-online-odul-ile-farki"></a>
 
-<a href="https://nimloth-uo.gitbook.io/wiki/sistemler/online-odul-sistemi" target="_blank"><mark style="color:red;">**Online Ödül**</mark></a> ayrı bir sistemdir ve aynen devam eder. Online kaldığınız süre **ikisinde birden** sayılır: bir yandan saatlik ödülünüzü alırken bir yandan takvimde ilerlersiniz.
+<a href="https://nimloth-uo.gitbook.io/wiki/sistemler/online-odul-sistemi" target="_blank"><mark style="color:red;">**Online Ödül**</mark></a> ayrı bir sistemdir ve aynen devam eder. Online kaldığınız süre <mark style="color:red;">**ikisinde birden**</mark> sayılır: bir yandan saatlik ödülünüzü alırken bir yandan takvimde ilerlersiniz.
 
 Her gün biraz oynayın, takvim sizi ödüllendirsin! 🎁
