@@ -60,7 +60,7 @@ Blueprintleri Nimloth dünyasında birçok farklı yolla elde edebilirsiniz:
 
 • [<mark style="color:red;">**Donate sistemi**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/donate) üzerinden ödül olarak
 
-• [<mark style="color:red;">**Fenerci Jack**</mark>](https://nimloth-uo.gitbook.io/wiki/genel-bilgi/fenerci-jack)
+• [<mark style="color:red;">**Fenerci Jack**</mark>](https://nimloth-uo.gitbook.io/wiki/genel-bilgi/donemsel-etkinlikler/fenerci-jack)
 
 Her biri farklı türde blueprintler kazanmanızı sağlar.
 
@@ -134,8 +134,6 @@ Blueprint eklemek için <mark style="color:red;">**"+"**</mark> butonuna tıklay
 
 <figure><img src="../.gitbook/assets/zTC7EAszpr7wY4qRgPgFe7hRWb6vANFgrMqHp2vd.png" alt=""><figcaption></figcaption></figure>
 
-
-
 ### Blueprint Çıkartma
 
 Eklenen Blueprintler gerektiğinde çıkarılabilir.
@@ -169,8 +167,8 @@ Alchemy yeteneği için <mark style="color:red;">**89 adet**</mark> Blueprint bu
 | Golem Dye (7 Adet)       | Dungeon Chest (Level 2 - 3), Blueprint Vendor |
 | House Dye (7 Adet)       | Dungeon Chest (Level 2 - 3), Blueprint Vendor |
 | Beard Dye (14 Adet)      | Dungeon Chest (Level 2 - 3), Blueprint Vendor |
-| Salve Potion             | Blueprint Trader, Blueprint Vendor            |
-| Vaccine Potion           | Blueprint Trader, Blueprint Vendor            |
+| Salve Potion             | Blueprint Vendor                              |
+| Vaccine Potion           | Blueprint Vendor                              |
 | Black Cat Statuette      | Fenerci Jack                                  |
 | Crystal Ball ( 2 Adet )  | Fenerci Jack                                  |
 | Crystal Skull ( 5 Adet ) | Fenerci Jack                                  |
@@ -219,8 +217,8 @@ Carpentery yeteneği için <mark style="color:red;">**57 adet**</mark> Blueprint
 | Armoire (Maple, Cherry)                                                                         | Blueprint Combiner, Blueprint Vendor                  |
 | Cabinet (Short, Tall)                                                                           | Blueprint Combiner, Blueprint Vendor                  |
 | Decorative Weapons (3 Adet)                                                                     | Blueprint Combiner, Blueprint Vendor                  |
-| Fishing Pole (Oak, Yew)                                                                         | Blueprint Trader, Blueprint Vendor                    |
-| Yew Lute                                                                                        | Blueprint Trader, Blueprint Vendor                    |
+| Fishing Pole (Oak, Yew)                                                                         | Blueprint Vendor                                      |
+| Yew Lute                                                                                        | Blueprint Vendor                                      |
 
 ## Tailoring
 
@@ -262,7 +260,7 @@ Tinkering yeteneği için <mark style="color:red;">**67 adet**</mark> Blueprint 
 | Ter-Mur Candelabra                                                                      | Blueprint Combiner, Blueprint Vendor      |
 | Tower Lantern                                                                           | Blueprint Combiner, Blueprint Vendor      |
 | Valentines Table                                                                        | Blueprint Combiner, Blueprint Vendor      |
-| Golden Tools (Hatchet, Pickaxe, Sickle)                                                 | Blueprint Trader, Blueprint Vendor        |
+| Golden Tools (Hatchet, Pickaxe, Sickle)                                                 | Blueprint Vendor                          |
 | Golem                                                                                   | Craft Mastery (Level 6), Blueprint Vendor |
 | Stained Glass Lamp                                                                      | Blueprint Combiner, Blueprint Vendor      |
 | Bracelet of Vitality                                                                    | Craft Görevleri                           |
@@ -292,14 +290,14 @@ Shipcraft kategorisinde <mark style="color:red;">**55 adet**</mark> Blueprint bu
 
 Housecraft kategorisinde <mark style="color:red;">**18 adet**</mark> Blueprint bulunmaktadır
 
-| Eşya                                                                                                         | Elde Edildiği Yer                  |
-| ------------------------------------------------------------------------------------------------------------ | ---------------------------------- |
-| Large Marble House with Terrace                                                                              | Donate                             |
-| Wood and Plaster Manor with Courtyard                                                                        | Donate                             |
-| Stone Manor with Courtyard                                                                                   | Donate                             |
-| Small Marble House with Patio                                                                                | Donate                             |
-| Medium Wood Cabin                                                                                            | Donate                             |
-| Medium Log Cabin                                                                                             | Donate                             |
-| Small Cottage (Wood and Plaster, Stone, Wood and Stone, Stone and Plaster, Wooden, Timber, Shingle, Granite) | Blueprint Trader, Blueprint Vendor |
-| Small Sandstone Workshop                                                                                     | Blueprint Trader, Blueprint Vendor |
-| Large House with Patio (Wood and Plaster, Wooden, Stone)                                                     | Blueprint Trader, Blueprint Vendor |
+| Eşya                                                                                                         | Elde Edildiği Yer |
+| ------------------------------------------------------------------------------------------------------------ | ----------------- |
+| Large Marble House with Terrace                                                                              | Donate            |
+| Wood and Plaster Manor with Courtyard                                                                        | Donate            |
+| Stone Manor with Courtyard                                                                                   | Donate            |
+| Small Marble House with Patio                                                                                | Donate            |
+| Medium Wood Cabin                                                                                            | Donate            |
+| Medium Log Cabin                                                                                             | Donate            |
+| Small Cottage (Wood and Plaster, Stone, Wood and Stone, Stone and Plaster, Wooden, Timber, Shingle, Granite) | Blueprint Vendor  |
+| Small Sandstone Workshop                                                                                     | Blueprint Vendor  |
+| Large House with Patio (Wood and Plaster, Wooden, Stone)                                                     | Blueprint Vendor  |

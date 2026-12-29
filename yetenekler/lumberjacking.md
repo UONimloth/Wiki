@@ -22,7 +22,7 @@ Silver Hatchet'tan daha dayanıklıdır ve odun toplarken <mark style="color:red
 
 ### Tree Grove Sistemi
 
-Normal odunculuğun yanı sıra, haritada belli bölgelerde bulunan [<mark style="color:red;">**Tree Grove**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/tree-grove)'leri de kesebilirsiniz.
+Normal odunculuğun yanı sıra, haritada belli bölgelerde bulunan [<mark style="color:red;">**Tree Grove**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/tree-grove-sistemi)'leri de kesebilirsiniz.
 
 Tree Grove'lar, Yew ve Oak log elde etmenizi sağlayan özel bir ağaçlık noktalardır.
 
