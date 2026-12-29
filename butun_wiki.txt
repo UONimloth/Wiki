@@ -14202,7 +14202,7 @@ Her Tier seviyesi, hafta sonundaki sıralamaya farklı miktarda puan kazandırı
 | Tier 5 |        15 Puan |
 | Tier 4 |        25 Puan |
 | Tier 3 |        40 Puan |
-| Tier 2 |        66 Puan |
+| Tier 2 |        60 Puan |
 | Tier 1 |       100 Puan |
 
 ## Cumartesi Görevi - Zul’Thar
@@ -14221,7 +14221,7 @@ Bu nedenle gün içerisinde yaptığınız öldürmeler ile ekrandaki toplam pua
 
 Kazanacağınız puanlar görev yaratıklarının Tier dağılımına ve sayısına bağlı olarak değişiklik gösterebilir.
 
-Gün içerisinde görev kapsamında belirlenen tüm yaratıkları öldürdüğünüzde, günlük toplam <mark style="color:red;">**1.000 ile 2.000 puan**</mark> arasında puan kazanabilirsiniz.
+Gün içerisinde görev kapsamında belirlenen tüm yaratıkları öldürdüğünüzde, günlük toplam <mark style="color:red;">**1.000 ile 1.500 puan**</mark> arasında puan kazanabilirsiniz.
 
 Gün sonunda kazandığınız toplam puanın <mark style="color:red;">**%25'i**</mark>, size [<mark style="color:red;">**Hunter Mastery XP**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) olarak verilir.
 
