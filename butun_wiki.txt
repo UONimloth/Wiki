@@ -14008,9 +14008,9 @@ Bir günü tamamladığınızda size mesaj gelir. Ekrandaki <mark style="color:r
 | 4      | 80.000 altın                                                                                         |
 | 5      | 5 Nimloth Puanı                                                                                      |
 | 6      | 90.000 altın                                                                                         |
-| **7**  | **Rastgele Ostard**                                                                                  |
+| **7**  | <mark style="color:red;">**Rastgele Ostard**</mark>                                                  |
 | 8      | 100.000 altın                                                                                        |
-| 9      | Rastgele Blueprint                                                                                   |
+| 9      | <mark style="color:red;">**Seçmeli Blueprint**</mark>                                                |
 | 10     | Mastery XP Booster                                                                                   |
 | 11     | Wizard Robe                                                                                          |
 | 12     | 10 Nimloth Puanı                                                                                     |
@@ -14024,7 +14024,7 @@ Bir günü tamamladığınızda size mesaj gelir. Ekrandaki <mark style="color:r
 | 20     | 4 saatlik Season XP Boost                                                                            |
 | **21** | <mark style="color:red;">**Shire**</mark> ya da <mark style="color:red;">**Mustang**</mark>          |
 | 22     | 130.000 altın                                                                                        |
-| 23     | Rastgele Blueprint                                                                                   |
+| 23     | <mark style="color:red;">**Seçmeli Blueprint**</mark>                                                |
 | 24     | Mastery XP Booster                                                                                   |
 | 25     | Faster Casting Robe                                                                                  |
 | 26     | 25 Nimloth Puanı                                                                                     |
@@ -14040,7 +14040,9 @@ Takvimin tamamında toplam <mark style="color:red;">**760.000 altın**</mark> ve
 
 <mark style="color:red;">**Mastery XP Booster**</mark> – Ödülü alırken Craft, Gatherer, Hunter ya da Tamer sınıflarından birini seçersiniz. Kullandıktan sonra <mark style="color:red;">**30 dakika**</mark> boyunca o sınıfın görevlerinden <mark style="color:red;">**%25 daha fazla**</mark> Mastery XP kazandırır.
 
-<mark style="color:red;">**Rastgele Blueprint**</mark> – <a href="https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi" target="_blank"><mark style="color:red;">**Blueprint**</mark></a> Vendor'daki takas listesinden rastgele bir Blueprint'tir. Donate'e ve sezona özel Blueprint'ler çıkmaz.
+<mark style="color:red;">**Seçmeli Blueprint**</mark> – Çift tıkladığınızda Alchemy, Blacksmith, Carpenter, Tailor, Tinker, ShipCraft ya da HouseCraft kategorilerinden birini seçersiniz ve o kategoriden <mark style="color:red;">**henüz öğrenmediğiniz**</mark> rastgele bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) alırsınız. Donate'e, sezona ve etkinliklere özel Blueprint'ler çıkmaz.
+
+<figure><img src="../.gitbook/assets/image (559).png" alt=""><figcaption></figcaption></figure>
 
 <a href="https://nimloth-uo.gitbook.io/wiki/esyalar/robelar/wizard-robe" target="_blank"><mark style="color:red;">**Wizard Robe**</mark></a> – Yalnızca gereksinimlerini karşılayan karakterler giyebilir.
 
