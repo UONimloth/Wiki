@@ -32,7 +32,7 @@ Bunun için, listede yer alan Blueprintin yanındaki <mark style="color:red;">**
 
 6 adet blueprint eklendikten sonra <mark style="color:red;">**"Birleştir"**</mark> butonuna tıklayarak yeni bir Blueprint elde edebilirsiniz.
 
-Sistem tüm Blueprintleri değerlendirir ve oyuncuya <mark style="color:red;">**39 adet**</mark> Blueprintten birini rastgele olarak verir.
+Sistem tüm Blueprintleri değerlendirir ve oyuncuya <mark style="color:red;">**40 adet**</mark> Blueprintten birini rastgele olarak verir.
 
 Bu işlem Blueprintlerin geri dönüşümünü sağlar ve oyuncuların farklı üretim tarifleri elde etmesine yardımcı olur.
 

@@ -36,7 +36,7 @@ Eşyayı kullandıktan sonra kendinizi hedef aldığınızda, karakterinizin 2 k
 
 Bu yöntem, özellikle yoğun ekim alanlarında büyük kolaylık sağlar.
 
-Watering Can ile yapılan sulamalarda <mark style="color:red;">**başarısızlık ihtimali yoktur**</mark>.
+Watering Can ile kendinizi seçerek yaptığınız sulamalarda <mark style="color:red;">**başarısızlık ihtimali yoktur**</mark>.
 
 Şartlar sağlandığı sürece her sulama işlemi kesin olarak başarılı olur.
 

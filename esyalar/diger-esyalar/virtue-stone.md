@@ -6,7 +6,7 @@ Virtue Stone, çeşitli sistemlerde kullanılan değerli bir materyaldir. Özell
 
 ## Kullanım Alanları
 
-Virtue Stone, oyun içerisinde üç farklı sistemde kullanılmaktadır:
+Virtue Stone, oyun içerisinde beş farklı sistemde kullanılmaktadır:
 
 [<mark style="color:red;">**Magical Silah Tamiri**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/esya-tamir-sistemi)
 
@@ -19,6 +19,14 @@ Virtue Stone, oyun içerisinde üç farklı sistemde kullanılmaktadır:
 [<mark style="color:red;">**Weapon Combiner**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/diger-esyalar/weapon-combiner)
 
 • 6 adet magical silahı Weapon Combiner ile birleştirerek +15 seviyesinde bir magical silah elde etme şansınızı deneyebilirsiniz. Birleştirme işlemini gerçekleştirmek için 20 adet Virtue Stone gerekmektedir.
+
+[<mark style="color:red;">**Takı Üretimi**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/takilar)
+
+• Bracelet of Clarity, Bracelet of Endurance, Bracelet of Vitality, Earrings of Warding, Necklace of Spellchant ve Night Eye üretirken her takı için 10 adet Virtue Stone gerekmektedir.
+
+<mark style="color:red;">**Silver ve Golden alet tamiri**</mark>
+
+Silver ve Golden Pickaxe, Sickle ve Hatchet tamirinde, aletin kendi malzemesine ek olarak hasar oranına göre 1 ile 10 adet arasında Virtue Stone gerekmektedir.
 
 ## Virtue Stone Elde Etme
 
