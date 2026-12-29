@@ -10,6 +10,6 @@ Tespit mesafesi, Detecting Hidden yetenek seviyenize bağlı olarak artar. Yeten
 
 ## Bekleme Süresi
 
-Detecting Hidden yeteneği her <mark style="color:red;">**15 saniyede bir**</mark> kullanılabilir.
+Detecting Hidden yeteneği her <mark style="color:red;">**14 saniyede bir**</mark> kullanılabilir.
 
 Doğru zamanda kullanıldığında, gizlenmeye güvenen rakipleri ortaya çıkararak önemli bir avantaj sağlayabilirsiniz.

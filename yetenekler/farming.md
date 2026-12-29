@@ -98,7 +98,7 @@ Olgunlaştığında ise son görünümüne kavuşur ve mamülleri belirgin hale 
 
 <mark style="color:red;">**Büyüme Aşaması (1 Saat)**</mark>: Ağacın kök salmaya başladığı aşamadır ve bu süreçte ürün vermez.
 
-Bu aşamada gübreleme yapılması önerilmez.
+Bu aşamada gübreleme <mark style="color:red;">**yapılamaz**</mark>.
 
 <figure><img src="../.gitbook/assets/Gdvq6nfaub1yyb2gTAkz0MJAqtdPgTTPa42p7Jpr.png" alt=""><figcaption></figcaption></figure>
 

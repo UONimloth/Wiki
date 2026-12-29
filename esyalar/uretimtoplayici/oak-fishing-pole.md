@@ -30,7 +30,7 @@ Oak Fishing Pole, Carpentery yeteneğine sahip oyuncular tarafından üretilebil
 
 • 98.4 Carpentry
 
-• 5 Craft Mastery XP
+• 25 Craft Mastery XP
 
 Ayrıca üretim için bir [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi) gerekmektedir.
 

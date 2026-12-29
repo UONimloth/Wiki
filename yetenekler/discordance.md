@@ -6,7 +6,7 @@ Bu yetenek, özellikle grup savaşlarında veya güçlü yaratıklara karşı ta
 
 ## Yetenek Mekaniği
 
-Discordance, oyuncunun yetenek seviyesi ile orantılı olarak hedef yaratığın tüm <mark style="color:red;">**Strength**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Dexterity**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Intelligence**</mark> ve <mark style="color:red;">**Skill**</mark> değerlerini azaltır.
+Discordance, oyuncunun yetenek seviyesi ile orantılı olarak hedef yaratığın tüm <mark style="color:red;">**Health**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Dexterity**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Intelligence**</mark> ve <mark style="color:red;">**Skill**</mark> değerlerini azaltır.
 
 Yetenek seviyesi arttıkça etkisi de güçlenir:
 

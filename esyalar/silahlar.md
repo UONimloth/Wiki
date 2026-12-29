@@ -11,7 +11,7 @@
 | Bow                        | 8,12      | 36  | 2,10  | Çift El  | Perfect Shot |
 | Crossbow                   | 10,14     | 30  | 2,10  | Çift El  | Dismount     |
 | Heavy Crossbow             | 12,16     | 26  | 2,8   | Çift El  | Dismount     |
-| Elven Bow                  | 14,18     | 50  | 2,14  | Çift El  | Perfect Shot |
+| Elven Bow                  | 14,18     | 50  | 2,15  | Çift El  | Perfect Shot |
 | Exceptional Bow            | 10,14     | 36  | 2,10  | Çift El  | Perfect Shot |
 | Exceptional Crossbow       | 12,16     | 30  | 2,8   | Çift El  | Dismount     |
 | Exceptional Heavy Crossbow | 14,18     | 26  | 2,8   | Çift El  | Dismount     |
@@ -29,7 +29,7 @@
 | Silah Adı   | Baz Hasar | Hız | Range     | Kullanım | Bonuslar  |
 | ----------- | --------- | --- | --------- | -------- | --------- |
 | Black Staff | 12,16     | 28  | Çift Kare | Çift El  | Dismount  |
-| Club        | 9,13      | 40  | Tek Kare  | Tek El   | Stam Shot |
+| Club        | 9,13      | 42  | Tek Kare  | Tek El   | Stam Shot |
 | Hammer Pick | 12,16     | 28  | Çift Kare | Çift El  | Stam Shot |
 | Maul        | 11,15     | 32  | Tek Kare  | Tek El   | Stam Shot |
 | Mace        | 10,14     | 36  | Tek Kare  | Tek El   | Stam Shot |
@@ -82,7 +82,7 @@ Yew Bow, <mark style="color:red;">**Bowcrafting**</mark> yeteneğine sahip karak
 
 • 98.1 Bowcrafting
 
-• 10 Craft Mastery XP gerekmektedir.
+• 25 Craft Mastery XP gerekmektedir.
 
 Ayrıca üretim için bir Blueprint zorunludur.
 

@@ -26,7 +26,7 @@ Bu hasar azaltımı, karakterinizin <mark style="color:red;">**Armor**</mark> de
 
 ## Hunter Mastery Etkileşimi
 
-[<mark style="color:red;">**Hunter Mastery**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) <mark style="color:red;">**Seviye 3**</mark> tamamlandığında Parrying'nin sağladığı hasar azaltımı önemli ölçüde artar.
+[<mark style="color:red;">**Hunter Mastery 3. seviyeye**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/hunter-mastery-sistemi) ulaştığınızda Parrying'nin sağladığı hasar azaltımı önemli ölçüde artar.
 
 Bu sayede özellikle yüksek Armor değerine sahip karakterler, güçlü yaratıklara ve boss'lara karşı çok daha etkili şekilde tanklayabilir.
 

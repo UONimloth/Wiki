@@ -76,7 +76,7 @@ Ancak dikkat edin: Eğer taranan gemi <mark style="color:red;">**Cloak bonusunu 
 
 ## Üretim
 
-Sailorman’s Spyglass, Blacksmith yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
+Sailor’s Spyglass, Blacksmith yeteneğine sahip oyuncular tarafından üretilebilmektedir. Üretim için gerekenler şu şekildedir:
 
 • 1 [<mark style="color:red;">**Sand**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/sand)
 
