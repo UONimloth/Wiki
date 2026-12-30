@@ -32,7 +32,7 @@ Günlük Power Hour saatlerini öğrenmek için oyun içerisindeki Help Menüsü
 
 Takvim ekranı üzerinden her güne ait planlanmış Power Hour saatlerini görüntüleyebilir, gelişim sürecinizi bu zaman dilimlerine göre planlayabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/J4ikHELAPitUJRkoA4ZdWdjaCdsjy8Z2sRQYwuwY.gif)
+<figure><img src="../.gitbook/assets/power-hour_01_power-hour-saatlerini-nasil-goruntuleyebilirsiniz.gif" alt=""><figcaption></figcaption></figure>
 
 | Yetenek                | Baz Skill Gain | PH Skill Gain |
 | ---------------------- | -------------- | ------------- |

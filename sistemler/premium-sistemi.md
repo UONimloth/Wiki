@@ -300,9 +300,9 @@ Pratik ve hızlı kullanımı sayesinde en yoğun anlarda bile hazırlıklı kal
 
 Backpack altında yer alan soldaki butona tıklayarak çanta düzenini kaydedebilir, sağdaki buton ile de çanta düzeninizi geri getirebilirsiniz
 
-<figure><img src="../.gitbook/assets/d7Qx2EEmA3FLlMSBx0YBO5dGxrdgOuf9UvVb90qR (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/premium_16_canta-duzenleme.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/AH3mzRjWei3HbmdvNAWZTJVQeyEo9s2V9wYhL6GO (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/premium_17_canta-duzenleme.png" alt=""><figcaption></figcaption></figure>
 
 Ayrıca BackpackLayout makrosu yardımı ile bu işlemleri macro tuşuna atayabilir, süreci daha da hızlandırabilirsiniz
 

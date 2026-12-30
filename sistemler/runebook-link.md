@@ -14,7 +14,7 @@ Bu sayede, birden fazla runebook’u tek tek güncellemek yerine yalnızca ana k
 
 Runebook Linker üzerine çift tıkladığınızda, sizden linklemek istediğiniz runebook’u seçmeniz istenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/14Jiqo6SsiqtTcetjsMD6afSh4HQ8UErH8SD3vuV.png)
+<figure><img src="../.gitbook/assets/runebook-link_01_nasil-kullanilir.png" alt=""><figcaption></figcaption></figure>
 
 Kitabı seçtiğiniz anda seçilen runebook ana kitap olarak belirlenir ve bu kitaba bağlı yeni bir runebook oluşturulur.
 
@@ -22,13 +22,13 @@ Oluşturulan linklenmiş kitap doğrudan çantanıza eklenir.
 
 Kopyalanmış veya daha önce linklenmiş runebook’lar ana kitap olarak seçilemez. Bir ana kitaba en fazla <mark style="color:red;">**80 runebook**</mark> bağlayabilirsiniz. İşlem tamamlandığında <mark style="color:red;">**Runebook Linker**</mark> tüketilir ve yeni kitap çantanıza eklenir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/KJDjhLwc7Im86Q4iLVIXaaQjxNEZ1jPNOH3VGj11.gif)
+<figure><img src="../.gitbook/assets/runebook-link_02_nasil-kullanilir.gif" alt=""><figcaption></figcaption></figure>
 
 ## Nasıl Elde Edilir?
 
 Runebook linkleme işlemini gerçekleştirebilmek için Runebook Linker isimli özel bir eşya gerekmektedir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ZbsZOHhrLb37T6KYJxozeXwynU6WuMaCmqBCSNfz.png)
+<figure><img src="../.gitbook/assets/runebook-link_03_nasil-elde-edilir.png" alt=""><figcaption></figcaption></figure>
 
 Bu eşyayı aşağıdaki kaynaklardan elde edebilirsiniz:
 
@@ -58,7 +58,7 @@ Ana (master) runebook’a tıkladığınızda, kitabın ortasında yer alan buto
 
 Bu butonun üzerinde yer alan sayı, ilgili runebook’un toplam kaç kez linklendiğini gösterir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xRYeZZjUfEK7Jtc8dwxIXGBRg78SggXt71UsjaKk.png)
+<figure><img src="../.gitbook/assets/runebook-link_04_link-yonetimi.png" alt=""><figcaption></figcaption></figure>
 
 ## Link Yönetim Ekranı
 
@@ -72,4 +72,4 @@ Bu ekran üzerinden aşağıdaki işlemleri gerçekleştirebilirsiniz:
 
 Sağ tarafta bulunan <mark style="color:red;">**Çıkart**</mark> butonuna bastığınızda, ilgili runebook bağlantısıyla birlikte silinir. <mark style="color:red;">**İşlem onay ekranı olmadan gerçekleşir ve geri alınamaz.**</mark>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lPiH8TwBRq9uAMqTkuviWpsGfS2j2XetUAk2X34X.png)
+<figure><img src="../.gitbook/assets/runebook-link_05_link-yonetim-ekrani.png" alt=""><figcaption></figcaption></figure>
