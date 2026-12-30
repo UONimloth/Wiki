@@ -18,9 +18,9 @@ Bu özel tamir ocağını kullanabilmek için aşağıdaki şartların sağlanma
 
 Aule’s Anvil’e çift tıklayıp çantanızdaki hasarlı eşyayı seçerek tamir işlemini gerçekleştirebilirsiniz. Tamir sırasında Aule’s Anvil’in hemen yanında bulunmanız gerekir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/k2vVIL0849m6Q4CV1QPGlrlPGbNBgkl4uhbZcpN5.png)
+<figure><img src="../.gitbook/assets/esya-tamir_01_tamir-nerede-yapilir.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LbNYZsVWpoDnvFihwAE2vmqrbhgtL5wwBDFBIpUP.png)
+<figure><img src="../.gitbook/assets/esya-tamir_02_tamir-nerede-yapilir.png" alt=""><figcaption></figcaption></figure>
 
 ## Tamir Sınırları ve Takip
 
@@ -28,11 +28,11 @@ Her silah ve set parçası <mark style="color:red;">**en fazla 3 kez tamir edile
 
 Bir eşyanın kaç defa tamir edildiğini öğrenmek için Arms Lore yeteneği ile eşya üzerinde kontrol yapabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/lZ3F96CsnMu79zUVp9Y4pB107mzr8KUwYkeGyc0o.png)
+<figure><img src="../.gitbook/assets/esya-tamir_03_tamir-sinirlari-ve-takip.png" alt=""><figcaption></figcaption></figure>
 
 Eğer eşya 3 defa tamir edilmişse ve tekrar tamir edilmeye çalışılıyorsa, daha fazla tamir edilemeyeceğine dair bir bilgi mesajı verir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sfEfUJ8nQnDaAoMJcfzcKtihnjh26VJWb4Nn8FI6.png)
+<figure><img src="../.gitbook/assets/esya-tamir_04_tamir-sinirlari-ve-takip.png" alt=""><figcaption></figcaption></figure>
 
 Not: Tamir hiçbir şekilde başarısız olmaz ve işlem her zaman başarılı şekilde sonuçlanır.
 
@@ -46,13 +46,13 @@ Metal zırhların tamiri için, eşyanın üretiminde kullanılan türde ingot g
 
 Hasar oranı arttıkça tamir maliyeti de artar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UXof7McZTXiLFbkGLmWIBonoh8bOquiQ3yaTW4dB.png)
+<figure><img src="../.gitbook/assets/esya-tamir_05_metal-zirh-tamiri.png" alt=""><figcaption></figcaption></figure>
 
 Eğer çantanızda yeterli malzemeniz varsa zırhın dayanıklılığı mevcut maksimum değerine kadar onarılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/uDqbEkzDD1M85aVGGcBEOGEiiWkgLTP72Mi32nMU.png)
+<figure><img src="../.gitbook/assets/esya-tamir_06_metal-zirh-tamiri.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/vwCGmrhXbnn8IIkWG1cFCy3YmZ56mBIAcxPkqwq3.png)
+<figure><img src="../.gitbook/assets/esya-tamir_07_metal-zirh-tamiri.png" alt=""><figcaption></figcaption></figure>
 
 ## Magical Silahların Tamiri
 
@@ -80,9 +80,9 @@ Magical silahları erittiğinizde:
 
 Virtue Stone elde edersiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/QAn1OfqmHDvoh0HZF0rTrP0EmqTqcreCI9SxFVuD.png)
+<figure><img src="../.gitbook/assets/esya-tamir_08_virtue-stone-elde-etme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EpQGPjgdakhGoVCK8fbIGqvYXs2wMkfd8zCASOET.png)
+<figure><img src="../.gitbook/assets/esya-tamir_09_virtue-stone-elde-etme.png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Not: Tamir edilmiş silahlardan elde edilen Virtue Stone miktarı, normalden %50 düşüktür.**</mark>
 
@@ -104,6 +104,6 @@ Silahın tamiri için gereken Virtue Stone miktarı, eksilen dayanıklılık pua
 
 Tamir için gereken Virtue Stone miktarı, silah üzerinde ArmsLore kullanılarak görüntülenebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/eRjqzl2T3NSBh7n5sTURlQALK0nG1iOVlX7p6PbU.png)
+<figure><img src="../.gitbook/assets/esya-tamir_10_gerekli-virtue-stone-miktarinin-hesaplanmasi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/6ldxpMPjB9jPv60uiMqpJyq2NpJ6NZOiaWigTsEY.png)
+<figure><img src="../.gitbook/assets/esya-tamir_11_gerekli-virtue-stone-miktarinin-hesaplanmasi.png" alt=""><figcaption></figcaption></figure>

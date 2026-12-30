@@ -18,9 +18,9 @@ Eğer bankanızda yeterli miktarda altın varsa, ev otomatik olarak yenilenir ve
 
 Eviniz yenilendiğinde eğer online iseniz mesaj, değilseniz evinizin otomatik olarak yenilendiğine dair bir bildirim alırsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/nWPCD4MVtdAeIxzEWm5CWHWSGNM0uO3cbnbqLyu9.png)
+<figure><img src="../.gitbook/assets/premium_01_otomatik-ev-yenileme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/HlioLQolJ0ubDfhIHa6UPeNyce2YTukI9YIz8BJa.png)
+<figure><img src="../.gitbook/assets/premium_02_otomatik-ev-yenileme.png" alt=""><figcaption></figcaption></figure>
 
 ### Profile Üzerinden Ev Takibi
 
@@ -28,7 +28,7 @@ Premium oyuncular, Profile menüsü üzerinden sahibi, ortağı veya dostu oldu�
 
 Bunun yanı sıra eğer çantanızda boş rune marker varsa solda bulunan mavi butona tıklayarak eve ait koordinatın olduğu bir Rune Marker elde edebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/k12VV3iFdl5NrSSoFzPEKb92tESCKFG0uQ6Xyp1B.png)
+<figure><img src="../.gitbook/assets/premium_03_profile-uzerinden-ev-takibi.png" alt=""><figcaption></figcaption></figure>
 
 ### Ev Satış Tabelası
 
@@ -36,7 +36,7 @@ Premium bir oyuncu evini satışa çıkardığında, evin üzerinde <mark style=
 
 Bu sayede satılık evler diğer oyuncular tarafından kolayca fark edilebilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/LmB0gq6SJwNnf4KXufYAQHLbdPixT202C2vKcBic.png)
+<figure><img src="../.gitbook/assets/premium_04_ev-satis-tabelasi.png" alt=""><figcaption></figcaption></figure>
 
 ### House Keyring ile Ev İşaretleme
 
@@ -56,7 +56,7 @@ Vendorunuzda bir satış olduğunda eğer online iseniz vendorunuzdan yapılan s
 
 Premium oyuncularda satış bilgisi ayrıca bildirim sistemine kaydedilir. Böylece oyunda olmadığınız sırada gerçekleşen satışları da bildirimlerinizden takip edebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Phexr8e4NV6sE2aO6YQcGmqrtsfYoykF0HVcZQ59.png)
+<figure><img src="../.gitbook/assets/premium_05_satis-bildirimleri (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Son 10 Satışın Görüntülenmesi
 
@@ -74,7 +74,7 @@ Bu ekran üzerinden:
 
 Böylece vendorunuzun performansını değerlendirebilir, en çok satan ürünleri belirleyebilir ve stok kontrolünü daha kolay şekilde sağlayabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1pmaNn3gYnEmBXeyURSyVLFWWeJnAqynpVSoeFgp.png)
+<figure><img src="../.gitbook/assets/premium_06_son-10-satisin-goruntulenmesi (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Vendordan Para Tahsilatı
 
@@ -108,7 +108,7 @@ Premium kullanıcıların Craft görev ekranında bir toggle bulunur. Bu özelli
 
 Bu sistem özellikle yüksek hacimli üretim yapan oyuncular için ciddi bir zaman kazancı sağlamaktadır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/iLC2gBMaxyuSjrAENK8LqpjSnIsrSrNlN0M2OWkA.png)
+<figure><img src="../.gitbook/assets/premium_07_otomatik-uretilen-esyalari-ekleme.png" alt=""><figcaption></figcaption></figure>
 
 ## Farming Sistemi Geliştirmeleri
 
@@ -144,7 +144,7 @@ Ekili tüm ürünlerin listesi
 
 Bu özellik sayesinde çiftlik yönetimi çok daha sistematik hale gelir, ürün takibi kolaylaşır, verimlilik ve mamül üretimi ciddi şekilde artar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pdSZ1hLGKsUWpz6ZnAIhjDrx1ufHcV1xTcF7ZDVZ.png)
+<figure><img src="../.gitbook/assets/premium_08_farmer-s-handbook.png" alt=""><figcaption></figcaption></figure>
 
 ## Reg Kristali Geliştirmeleri
 
@@ -164,7 +164,7 @@ Reg kristaline tek tıklandığında, bir dialog ekranı açılır ve aşağıda
 
 Bu özellik sayesinde Premium oyuncular regleri düzenli şekilde konumlandırabilirler.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jUPzn0CbtnNVaJkEuAPwrSOQ19J4KG2VgeOlqn8b.png)
+<figure><img src="../.gitbook/assets/premium_09_reg-kristali-gelistirmeleri.png" alt=""><figcaption></figcaption></figure>
 
 ## Duyuru Bildirimleri Yönetimi
 
@@ -208,7 +208,7 @@ Bu sekme üzerinden sunucuda bulunan ve sahip olduğunuz Blueprintleri görünt�
 
 Bu özellik, blueprint toplama ve geliştirme sürecinde büyük bir kolaylık sağlar ve oyuncuların planlama yapmasını mümkün kılar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pRwsAgFrdNfeYjcPNFLbDcqxYlZnS3CnSe1apJTJ.png)
+<figure><img src="../.gitbook/assets/premium_10_blueprint-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
 ## Banka Hesap Sistemi Eklentisi
 
@@ -220,7 +220,7 @@ Böylece oyuncular, tek tıklama ile hızlı ve güvenli bir şekilde altın akt
 
 Bu özellik özellikle ticaretle ilgilenen, aktif guild yaşamına sahip veya çok karakterli oyunculara büyük hız ve kullanım rahatlığı sağlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/jrXmG2K5xL35ATBd429kwcJY5OcktGRMNjBhRWDR.png)
+<figure><img src="../.gitbook/assets/premium_11_banka-hesap-sistemi-eklentisi.png" alt=""><figcaption></figcaption></figure>
 
 ## Eşya Transfer Sistemi Eklentisi
 
@@ -232,7 +232,7 @@ Böylece oyuncular, tek tıklama ile hızlı ve güvenli bir şekilde eşya akta
 
 Bu özellik, aile ve guild içi eşya transferini kolaylaştırır, yanlış kişiye gönderim riskini azaltır ve transfer sürecini ciddi şekilde hızlandırır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/t3XeN5JJ7KrhwKcI7pyLpv7rSU0xfCExwieUyS82.png)
+<figure><img src="../.gitbook/assets/premium_12_esya-transfer-sistemi-eklentisi.png" alt=""><figcaption></figcaption></figure>
 
 ## Achievement Sistemi Eklentisi
 
@@ -246,7 +246,7 @@ Premium oyuncular aynı anda en fazla 3 Achievement’ı aktif olarak takip edeb
 
 Help menüsündeki Başarımlar sekmesinde, her Achievement’ın yanında bulunan mavi takip butonuna tıklayarak ilgili Achievement’ı takibe alabilirler.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/I1F0G64EMxpkPpS2HTsT6BanC5BZxfZY1RxypWYJ.png)
+<figure><img src="../.gitbook/assets/premium_13_basarim-takip-ozelligi.png" alt=""><figcaption></figcaption></figure>
 
 Takip edilen başarımlar için ekranda bir takip paneli görünür.
 
@@ -258,7 +258,7 @@ Takip paneli kapatılırsa, oyuncu .achi komutunu yazarak paneli tekrar açabili
 
 Bu özellik, sistemde yer alan yüzlerce başarımı yönetmeyi çok daha pratik ve keyifli hâle getirir; oyuncular hedeflerine odaklanırken zaman kazanır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/JfVNMLN5F0wfHWsEQrWWVGL4wk8J3cJu525hNhcW.png)
+<figure><img src="../.gitbook/assets/premium_14_basarim-takip-ozelligi.png" alt=""><figcaption></figcaption></figure>
 
 ### Achievement Takip Önerileri
 
@@ -288,7 +288,7 @@ Bir Ostard Egg olgunlaştığında oyuncuya otomatik bir bildirim gönderilir ve
 
 Bu bildirim sayesinde oyuncular yumurtayı zamanında toplama ve emeklerinin boşa gitmesini engelleme şansı elde ederler.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/JzpVydiDs2TPE5RgTLkdZJEtsrJKkCWOLJQneD2Z.png)
+<figure><img src="../.gitbook/assets/premium_15_ostard-egg-bilgilendirmesi.png" alt=""><figcaption></figcaption></figure>
 
 ## Çanta Düzenleme
 
@@ -300,13 +300,13 @@ Pratik ve hızlı kullanımı sayesinde en yoğun anlarda bile hazırlıklı kal
 
 Backpack altında yer alan soldaki butona tıklayarak çanta düzenini kaydedebilir, sağdaki buton ile de çanta düzeninizi geri getirebilirsiniz
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4aCdOAoqk9XwlFCP8aoDEiQybRtQ4l383QfRExXt.png)
+<figure><img src="../.gitbook/assets/d7Qx2EEmA3FLlMSBx0YBO5dGxrdgOuf9UvVb90qR (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/1bPhY6iP2JP7r60Ye1teT3FUSxarKVq7sbVq4InN.png)
+<figure><img src="../.gitbook/assets/AH3mzRjWei3HbmdvNAWZTJVQeyEo9s2V9wYhL6GO (1).png" alt=""><figcaption></figcaption></figure>
 
 Ayrıca BackpackLayout makrosu yardımı ile bu işlemleri macro tuşuna atayabilir, süreci daha da hızlandırabilirsiniz
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UV1OxWBSMQozT3fWBTjQkX9zaCVnXo4eYuNE6t0G.png)
+<figure><img src="../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>
 
 ## Sipariş Sistemi Eklentisi
 

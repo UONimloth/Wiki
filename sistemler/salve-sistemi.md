@@ -12,9 +12,9 @@ Lumberjacking yeteneğiniz en az <mark style="color:red;">**90.0**</mark> olduğ
 
 Böylece Ağaç Özü Jar haline gelir ve salve üretiminin ilk adımı tamamlanmış olur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/joZnAjJIXSuc9KkTXotDnFCnhT7kmq1mZed1ViQX.png)
+<figure><img src="../.gitbook/assets/salve_01_baslangic-asamasi.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ELTi2Ro8KO11VlbhCXX5owzign0Xn8Yyw5gEfRis.png)
+<figure><img src="../.gitbook/assets/salve_02_baslangic-asamasi.png" alt=""><figcaption></figcaption></figure>
 
 ## Salve Üretimi
 
@@ -22,7 +22,7 @@ Bandajlara Salve uygulayabilmek için öncelikle Alchemy yeteneğiniz ile Salve 
 
 Salve Potion üretimi için ilgili [<mark style="color:red;">**Blueprint**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/blueprint-sistemi)<mark style="color:red;">**’i öğrenmiş olmanız gerekir**</mark>. Blueprint Vendor’ın Trade sekmesinde <mark style="color:red;">**5 Blueprint ve 50.000 gold**</mark> karşılığında yapılan rastgele takastan Salve Potion Blueprint’i elde edebilirsiniz. Ayrıca Vendor’ın günlük satış listesine geldiğinde satın alabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/dE2KVecJhzujVgf0eOWnwTK0L4Y3zLNs60HUaS7N.png)
+<figure><img src="../.gitbook/assets/salve_03_salve-uretimi.png" alt=""><figcaption></figcaption></figure>
 
 Salve Potion Üretimi için 10 Ginseng, 10 Garlic, 1 Empty Bottle, 1 Full Salve Jar ve 98.1 Alchemy yeteneği gereklidir.
 
@@ -32,7 +32,7 @@ Salve Potion Üretimi için 10 Ginseng, 10 Garlic, 1 Empty Bottle, 1 Full Salve 
 
 Salve Potion üzerine tek tıklandığında, iksirin doluluk oranı oyuncuya gösterilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/mZcFNHxcQwmBHAndp91Z2I2uZoEsb4f1dJG8ARc1.png)
+<figure><img src="../.gitbook/assets/salve_04_salve-potion-kullanimi.png" alt=""><figcaption></figcaption></figure>
 
 Çift tıklandığında, oyuncuya bir hedef seçme penceresi çıkar ve bandaj seçmeleri istenir.
 
@@ -40,7 +40,7 @@ Bu işlem sırasında sistem, söz konusu Salve Potion’ın maksimum kaç adet 
 
 Salve uygulayacağınız bandajları, iksirin kalan kapasitesini aşmayacak şekilde ayırmalısınız. Tek işlemde en fazla <mark style="color:red;">**20 bandaj**</mark> ilaçlanabilir. İksir tamamen bittiğinde geriye boş şişe kalır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ojC9ShsmZmg0WrGgblzJrLGMYjjG5Go0KaioSF25.png)
+<figure><img src="../.gitbook/assets/image (591).png" alt=""><figcaption></figcaption></figure>
 
 • %100 doluluk oranına sahip bir Salve Potion ile toplam 20 adet bandaj salve’lenebilir.
 
@@ -48,7 +48,7 @@ Salve uygulayacağınız bandajları, iksirin kalan kapasitesini aşmayacak şek
 
 Salve uygulama işlemi başarıyla tamamlandığında oyuncunun bandajları Salve etkili hale gelir ve geliştirilmiş iyileştirme süreci başlamış olur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/q6RbdSPHfJemvtLQWufMl4ZjodXwGLECCFFoKNzu.png)
+<figure><img src="../.gitbook/assets/image (592).png" alt=""><figcaption></figcaption></figure>
 
 ## Salve Bandaj Kullanımı
 
