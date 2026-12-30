@@ -3812,7 +3812,7 @@ Earrings of Warding üretimi için gereken Blueprint'i Tinker vendorlardan alabi
 
 # Salve Potion
 
-<figure><img src="../../.gitbook/assets/mZcFNHxcQwmBHAndp91Z2I2uZoEsb4f1dJG8ARc1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/salve_04_salve-potion-kullanimi.png" alt=""><figcaption></figcaption></figure>
 
 Salve Potion, bandajlarınızı güçlendirerek iyileştirme sürecinizi daha etkili hale getirmenizi sağlayan özel bir iksirdir.
 
@@ -4391,7 +4391,7 @@ Nadir bulunan bir malzeme olduğu için, yüksek seviye robe üretimi planlayan 
 
 # Runebook Linker
 
-<figure><img src="../../.gitbook/assets/ZbsZOHhrLb37T6KYJxozeXwynU6WuMaCmqBCSNfz.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/runebook-link_03_nasil-elde-edilir.png" alt=""><figcaption></figcaption></figure>
 
 Runebook Linker, runebook’larınızı birbirine bağlamanızı sağlayan özel bir eşyadır. Bu eşya sayesinde bir runebook’u ana kitap olarak belirleyebilir ve diğer runebook’ları bu kitaba bağlayarak merkezi bir yapı oluşturabilirsiniz.
 
@@ -9194,15 +9194,15 @@ Hunter Mastery Sistemi, Sosaria’da avlandıkça ustalığınızı geliştirmen
 
 Master Hunter’a çift tıkladığınızda <mark style="color:red;">**Mastery**</mark> ve <mark style="color:red;">**Ödüller**</mark> olmak üzere iki sekme açılır.
 
-<figure><img src="../.gitbook/assets/hunter-mastery_01_master-hunter-menusu (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hunter-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery
 
 <mark style="color:red;">**Mastery**</mark> sekmesinde mevcut seviyenizi ve bir sonraki seviyeye geçmek için ne kadar XP gerektiğini görebilirsiniz. Yeterli XP biriktirdiğinizde <mark style="color:red;">**Seviye Atla**</mark> butonu aktif olur. Seviye atladıktan sonra artan XP’niz bir sonraki seviye için kalır.
 
-<figure><img src="../.gitbook/assets/hunter-mastery_02_mastery (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hunter-mastery_02_mastery.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/hunter-mastery_03_mastery (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hunter-mastery_03_mastery.png" alt=""><figcaption></figcaption></figure>
 
 ### Ödüller
 
@@ -9311,15 +9311,13 @@ dilediğiniz gibi özelleştirebilirsiniz.
 
 <figure><img src="../.gitbook/assets/duello_04_ozel-kurallar.png" alt=""><figcaption></figcaption></figure>
 
-
-
 ## Düello Daveti ve Giriş Ücreti
 
 Tüm ayarlarınızı yaptıktan sonra <mark style="color:red;">**Oyuncu Seç**</mark> butonuna tıklayarak düello yapmak istediğiniz oyuncuyu belirleyebilirsiniz.
 
 Seçilen oyuncunun karşısına, belirlediğiniz kuralları içeren bir onay penceresi çıkacaktır. Karşı oyuncu bu teklifi kabul ettiğinde düello başlatılır.
 
-<figure><img src="../.gitbook/assets/duello_05_duello-daveti-ve-giris-ucreti (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/duello_05_duello-daveti-ve-giris-ucreti.png" alt=""><figcaption></figcaption></figure>
 
 Düellonun başlayabilmesi için her iki oyuncunun da bankasında <mark style="color:red;">**25.000 altın**</mark> bulunması gerekmektedir. Düello başlatıldığında bu tutar her iki oyuncunun bankasından ayrı ayrı kesilir.
 
@@ -12316,7 +12314,7 @@ Vendorunuzda bir satış olduğunda eğer online iseniz vendorunuzdan yapılan s
 
 Premium oyuncularda satış bilgisi ayrıca bildirim sistemine kaydedilir. Böylece oyunda olmadığınız sırada gerçekleşen satışları da bildirimlerinizden takip edebilirsiniz.
 
-<figure><img src="../.gitbook/assets/premium_05_satis-bildirimleri (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/premium_05_satis-bildirimleri.png" alt=""><figcaption></figcaption></figure>
 
 ### Son 10 Satışın Görüntülenmesi
 
@@ -12334,7 +12332,7 @@ Bu ekran üzerinden:
 
 Böylece vendorunuzun performansını değerlendirebilir, en çok satan ürünleri belirleyebilir ve stok kontrolünü daha kolay şekilde sağlayabilirsiniz.
 
-<figure><img src="../.gitbook/assets/premium_06_son-10-satisin-goruntulenmesi (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/premium_06_son-10-satisin-goruntulenmesi.png" alt=""><figcaption></figcaption></figure>
 
 ### Vendordan Para Tahsilatı
 
@@ -12589,7 +12587,7 @@ Oyun içerisinde <mark style="color:red;">**.top10**</mark> komutunu kullanarak 
 
 Bu menü üzerinden farklı kategorilerdeki sıralamaları görüntüleyebilir, oyuncuların ve guild’lerin mevcut başarı durumlarını inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xVIcXSyCJ52cMXPUJaz1GDGK3jHP69LUvCvAf2s6.png)
+<figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
 ## Kategoriler
 
@@ -12617,7 +12615,7 @@ Tamamlanan başarımlar ve kazanılan achievement puanları doğrultusunda sıra
 
 ### **🎯 Etkinlik**
 
-Etkinlik kategorisinde, sunucudaki etkinliklere katılım sağlayan ve başarılı sonuçlar elde eden oyuncular listelenir.
+Etkinlik kategorisinde, sunucudaki [<mark style="color:red;">**etkinliklere**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/oto-etkinlik-sistemi) katılım sağlayan ve başarılı sonuçlar elde eden oyuncular listelenir.
 
 Katılım ve etkinlik kazanımları bu sıralamayı doğrudan etkiler.
 
@@ -12630,6 +12628,10 @@ Sıralama, batırılan gemi sayısına göre belirlenir ve deniz ticaret yollar�
 ### **⏳ Online**
 
 Sıralama, karakterinizin biriktirdiği [<mark style="color:red;">**Online Ödül Puanına**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/online-odul-sistemi) göre belirlenir. Premium oyuncuların günün beşinci saatinde kazandığı ek puan da sıralamaya dahil edilir.
+
+### **⏳ Görevler**
+
+
 
 ## Rekabet ve Prestij
 
@@ -12805,11 +12807,11 @@ Nimloth Puan kazanmanın başlıca yolları şunlardır:
 
 Oyuna giriş yaptınızda eğer o gün henüz ödül kazanmadıysanız bir bilgilendirme mesajı alırsınız ve online süreniz takip edilmeye başlanır.
 
-<figure><img src="../.gitbook/assets/WZ2ypEKEWZWeZWej9hJ5BFqIuLvxc1M7wPZwA6Jg.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/online-odul_01_nasil-calisir.png" alt=""><figcaption></figcaption></figure>
 
 Bir karakter, gün içinde tamamladığı ilk <mark style="color:red;">**5 saatin**</mark> her biri için <mark style="color:red;">**1 Nimloth Puanı**</mark> kazanır. Hesabınızda [<mark style="color:red;">**Premium**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi) aktifse, <mark style="color:red;">**5. saatin ödülü 2 puan**</mark> olarak verilir. Böylece karakter başına günlük toplam, her iki puan türü için de <mark style="color:red;">**5’ten 6’ya**</mark> çıkar.
 
-<figure><img src="../.gitbook/assets/LcVrvwhQOGc3brRRw2kLmiFZq3QjG6m35QkJSTLp.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/online-odul_02_nasil-calisir.png" alt=""><figcaption></figcaption></figure>
 
 Oyundan çıkış yaptığınızda 1 saatlik süreniz <mark style="color:red;">**sıfırlanmaz, oyuna tekrar girdiğinizde kaldığı yerden devam eder**</mark>**.**
 
@@ -12817,7 +12819,7 @@ Aynı hesaptaki her karakterin çevrimiçi süresi ayrı ayrı takip edilir. Kar
 
 Sistem hakkında daha detaylı bilgiye [<mark style="color:red;">**linkten**</mark> ](https://nimloth-uo.gitbook.io/wiki/sistemler/online-odul-sistemi)ulaşabilirsiniz.
 
-<figure><img src="../.gitbook/assets/HMGCXatD4vancgdXumaOZqrR22ZKs9SYSBS5fkzo.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/online-odul_03_kalan-sure-takibi.png" alt=""><figcaption></figcaption></figure>
 
 ### **Achievement Sistemi**
 
@@ -13719,7 +13721,7 @@ Sağ tarafta bulunan <mark style="color:red;">**Çıkart**</mark> butonuna bast�
 
 Oyunda öldüğünüzde karakterinizin üzerinde bir Ankh simgesi belirir. Bu simgeye tıkladığınızda karşınıza bir canlanma seçenekleri menüsü çıkar. Bu menüde toplam 6 farklı seçenek sunulur:
 
-<figure><img src="../.gitbook/assets/resurrect-options_01_resurrect-options (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/resurrect-options_01_resurrect-options.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -14800,7 +14802,7 @@ Her başarı türünün içerisinde, detay ekranına girdiğinizde ise 1. 2. ve 
 
 Bir seviyeyi tamamladığınızda, seviyenin tamamlandığına dair bir mesaj ve bilgilendirme alırsınız.
 
-<figure><img src="../.gitbook/assets/achievement_02_oduller-ve-odul-alma-yapisi (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/achievement_02_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/achievement_03_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
@@ -16290,7 +16292,7 @@ Paradarbe etkisi altındaki oyuncu, <mark style="color:red;">**2 saniye**</mark>
 
 Etkilenen oyuncunun üzerinde <mark style="color:red;">**“Paradarbe Alır”**</mark> ibaresi belirir.
 
-<figure><img src="../.gitbook/assets/bonuslar_08_paradarbe (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/bonuslar_08_paradarbe.png" alt=""><figcaption></figcaption></figure>
 
 ## Armor Ignore
 
