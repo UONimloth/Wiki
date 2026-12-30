@@ -12743,11 +12743,13 @@ Binekler ortaya çıktığında çevrelerinde onları koruyan yaratıklar da bel
 
 ## Random Mount Informer
 
+<figure><img src="../.gitbook/assets/image (595).png" alt=""><figcaption></figcaption></figure>
+
 Binek ortaya çıktığında, öldüğünde veya evcilleştirildiğinde anlık bir sistem duyurusu yapılmaz. Aktif binekler hakkında bilgi almak için Animal Trainer’dan <mark style="color:red;">**Random Mount Informer**</mark> satın alabilirsiniz.
 
 Bu durum, sistemin keşif ve takip odaklı yapısını korumak için özellikle tercih edilmiştir.
 
-Random spawn binekler hakkında bilgi alabilmek için Animal Trainer vendor üzerinden satılan Random Mount Informer isimli scroll’u kullanabilirsiniz.
+Random spawn binekler hakkında bilgi alabilmek için Random Mount Informer isimli scroll’u kullanabilirsiniz.
 
 Bu eşyayı kullanabilmek için <mark style="color:red;">**Tamer Mastery seviyesinin en az 11 olması**</mark> gerekmektedir.
 
@@ -12767,7 +12769,11 @@ Aktif olan binekler detaylı şekilde listelenir ve bineklere ait özellikler g�
 
 Bir binek ortaya çıktıktan <mark style="color:red;">**5 saat sonra**</mark> hâlâ hayattaysa ve evcilleştirilmemişse, adı ve bulunduğu bölge oyun içinde duyurulur. Binek evcilleştirilene veya ölene kadar duyuru <mark style="color:red;">**30 dakikada bir**</mark> tekrarlanır. Tam konum paylaşılmaz.
 
-Premium oyuncular bu duyuruları <mark style="color:red;">**Profile → Binek Mesajları**</mark> ayarından açıp kapatabilir.
+<figure><img src="../.gitbook/assets/image (596).png" alt=""><figcaption></figcaption></figure>
+
+Premium oyuncular bu duyuruları [<mark style="color:red;">**Profile**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/oyuncu-profili-sistemi) <mark style="color:red;">**→ Binek Mesajları**</mark> ayarından açıp kapatabilir.
+
+<figure><img src="../.gitbook/assets/image (597).png" alt=""><figcaption></figcaption></figure>
 
 ## Tamer Mastery XP Kazanımı
 
