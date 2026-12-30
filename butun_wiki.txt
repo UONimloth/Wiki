@@ -9194,25 +9194,23 @@ Hunter Mastery Sistemi, Sosaria’da avlandıkça ustalığınızı geliştirmen
 
 Master Hunter’a çift tıkladığınızda <mark style="color:red;">**Mastery**</mark> ve <mark style="color:red;">**Ödüller**</mark> olmak üzere iki sekme açılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wcUwtNrtbk3ahKDabgUYH3vCkeQ0gyhYaEPJTHMK.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_01_master-hunter-menusu (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery
 
 <mark style="color:red;">**Mastery**</mark> sekmesinde mevcut seviyenizi ve bir sonraki seviyeye geçmek için ne kadar XP gerektiğini görebilirsiniz. Yeterli XP biriktirdiğinizde <mark style="color:red;">**Seviye Atla**</mark> butonu aktif olur. Seviye atladıktan sonra artan XP’niz bir sonraki seviye için kalır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/suCtYca3tdrWxb3Lshc3DVH48ctY9D3s2hNYGhTU.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_02_mastery (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VaD8em0C31IWv13cN42cbSetY1suFww4fqkGiP9J.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_03_mastery (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Ödüller
 
 <mark style="color:red;">**Ödüller**</mark> sekmesinde ise hangi avantajları açtığınızı görebilirsiniz. Henüz açılmamış ödüllerin üzerinde kilit, kullanabildiğiniz ödüllerin üzerinde tik işareti bulunur. Ödüller, menüde yazan seviyeyi tamamladığınızda açılır. Örneğin <mark style="color:red;">**Lvl 2**</mark> ödülü, <mark style="color:red;">**2. seviyeyi tamamlayıp 3. seviyeye geçtiğinizde**</mark> aktif olur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SZrnEobi0cy2CI8CYfQlN0XzbifexdnlWLlabIsd.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_04_oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/5Rn2txJs7ZU82f4l4l01doxQNtnLLKdwsnJJCM6i.png)
-
-
+<figure><img src="../.gitbook/assets/hunter-mastery_05_oduller.png" alt=""><figcaption></figcaption></figure>
 
 ### Seviye Ödülleri
 
@@ -9244,15 +9242,13 @@ Ayrıca <mark style="color:red;">**Poison**</mark> büyüsünün etkisi, Evaluat
 
 Örnek vermek gerekirse 100 Magery yeteneğine sahip bir oyuncu 115 Magic Resistance yeteneğine sahip olan Platinum Dragona Energy Bolt büyüsü ile 26 yerine 19 hasar verebilmektedir. ( 7 hasar azaltımı magic resistance kaynaklıdır )
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pTSQzhtEdCSeZSHJjAByxsv3rkRfJIZ8Q8TLsKH3.png)
+Oyuncunun Eva+Ins yetenekleri 100 olması durumunda ise bu hasar 37 ye yükselecektir.
 
-Oyuncunun Eva+Ins yetenekleri 100 olması durumunda ise bu hasar 31 e yükselecektir.
+<figure><img src="../.gitbook/assets/image (598).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fE8WSdEbEZOh4LyCYzNLlGTq6dIon5P8T6FqEpz3.png)
+Oyuncunun Hunter Mastery seviyesi 17 den yüksekse bu hasar 65 e yükselecektir.
 
-Oyuncunun Hunter Mastery seviyesi 17 den yüksekse bu hasar 52 ye yükselecektir.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ouQRrGCIRCBb8N92t6TClZ1AhPekZFDFw6HYfls1.png)
+<figure><img src="../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 Oluşan 21 hasarlık fark oyuncunun ek Eva+Ins bonusu ve yaratığın Magic Resistance yeteneğini kullanamaması kaynaklıdır
 
@@ -9285,11 +9281,11 @@ Düello sistemini kullanabilmek için, Sosaria’da bulunan Moongate’leri kull
 
 Düello alanına binek ile içeriye giremeyeceğinizi unutmayınız. Düellolar tamamen eşit şartlar altında gerçekleşeceği için tüm oyuncular arenaya yaya olarak katılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/NszGIItij5Jw9pHiKdZwpr2LDn0ljasEJ6XC1zmR.png)
+<figure><img src="../.gitbook/assets/duello_01_duello-alanina-giris.png" alt=""><figcaption></figcaption></figure>
 
 Alana giriş yaptıktan sonra karşınıza çıkan <mark style="color:red;">**Duel Referee**</mark> ile etkileşime geçerek düello sürecini başlatabilirsiniz. Referee’ye tıkladığınızda karşınıza iki farklı seçenek çıkacaktır:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/RUmOEhYX3KLOm1SJ8dPzzr7prdHQlEZT4qqaiwom.png)
+<figure><img src="../.gitbook/assets/duello_02_duello-alanina-giris.png" alt=""><figcaption></figcaption></figure>
 
 ## PvP Kuralları
 
@@ -9297,7 +9293,7 @@ Standart PvP kurallarında her oyuncuya <mark style="color:red;">**her iksir tü
 
 Bu modda, isteğinize bağlı olarak loot durumunu aktif hale getirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SFhyb3uzKK0CZn1Mi9y4iKcgGqKuw0BEAicEPds9.png)
+<figure><img src="../.gitbook/assets/duello_03_pvp-kurallari.png" alt=""><figcaption></figcaption></figure>
 
 ## Özel Kurallar
 
@@ -9313,7 +9309,9 @@ Eğer düellonuzu tamamen kendi belirlediğiniz şartlarda yapmak isterseniz, bu
 
 dilediğiniz gibi özelleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kktgB9d9htQ9fZS2BWa6oFgtH8CUvYaTFIQ13dsx.png)
+<figure><img src="../.gitbook/assets/duello_04_ozel-kurallar.png" alt=""><figcaption></figcaption></figure>
+
+
 
 ## Düello Daveti ve Giriş Ücreti
 
@@ -9321,7 +9319,7 @@ Tüm ayarlarınızı yaptıktan sonra <mark style="color:red;">**Oyuncu Seç**</
 
 Seçilen oyuncunun karşısına, belirlediğiniz kuralları içeren bir onay penceresi çıkacaktır. Karşı oyuncu bu teklifi kabul ettiğinde düello başlatılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/bkuP6bNc70qGCfkl2S2kJhbXlCD05oAFcFspGx7o.png)
+<figure><img src="../.gitbook/assets/duello_05_duello-daveti-ve-giris-ucreti (1).png" alt=""><figcaption></figcaption></figure>
 
 Düellonun başlayabilmesi için her iki oyuncunun da bankasında <mark style="color:red;">**25.000 altın**</mark> bulunması gerekmektedir. Düello başlatıldığında bu tutar her iki oyuncunun bankasından ayrı ayrı kesilir.
 
@@ -9331,7 +9329,7 @@ Düello başlatıldığında, her iki oyuncunun çantasındaki <mark style="colo
 
 Düello başlamadan önce oyunculara <mark style="color:red;">**60 saniyelik**</mark> hazırlık süresi tanınır. Bu süre boyunca büyü atabilir, yeteneklerinizi kullanabilirsiniz; ancak hareket etmeniz mümkün değildir. Süre sona erdiğinde kısıtlamalar kaldırılır ve düello resmen başlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/IRB2KqETAj1WE3IBvReqJ2DlAALDdTFmmhD4hMRx.png)
+<figure><img src="../.gitbook/assets/duello_06_arena-hazirligi.png" alt=""><figcaption></figcaption></figure>
 
 ## Düello Sonucu ve Loot
 
@@ -9343,7 +9341,7 @@ Düello sona erdiğinde, sonuç tüm sunucuya duyuru olarak iletilir ve kazanan 
 
 Premium oyuncular bu duyuruları <mark style="color:red;">**Profile → Düello Mesajları**</mark> ayarından açıp kapatabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/MSUfruGBgCaZH6k2dXJPtNKRsUMvZFV0rn0buRDl.png)
+<figure><img src="../.gitbook/assets/duello_07_duello-sonucu-ve-loot.png" alt=""><figcaption></figcaption></figure>
 
 
 --- Dosya: ./sistemler/tamer-gorev-sistemi.md ---
@@ -11966,9 +11964,9 @@ Etkinlik her <mark style="color:red;">**Cumartesi saat 22:30’da**</mark> başl
 
 Zul’Thar ortaya çıktıktan sonra <mark style="color:red;">**3 saat**</mark> içinde öldürülmezse kaybolur ve etkinlik sona erer.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kR75tOML4heR0F689v0XucDDwhK9bwNfUJr6O9h0.gif)
+<figure><img src="../.gitbook/assets/world-boss_01_etkinlik-baslangici.gif" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pyTpsQpDXsLTVdmU7qaBdhRUKSjStOVKcOj9SFtE.png)
+<figure><img src="../.gitbook/assets/world-boss_02_etkinlik-baslangici.png" alt=""><figcaption></figcaption></figure>
 
 ## Zul’Thar ile Savaş
 
@@ -16557,7 +16555,7 @@ Görevleri tamamladıkça çeşitli ödüller ve karakterinizi güçlendirecek k
 
 Hunter görevi almak için belirli bir yetenek seviyesi veya sınıf gerekmez. <mark style="color:red;">**Hunter Mastery 21. seviyeye**</mark> ulaştığınızda yeni Hunter görevi alamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wcUwtNrtbk3ahKDabgUYH3vCkeQ0gyhYaEPJTHMK.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Detaylarını Görüntüleme
 
@@ -16567,9 +16565,9 @@ Master Hunter vendorundan görev aldığınızda, çantanıza <mark style="color
 
 • <mark style="color:red;">**Çift tıklayarak**</mark> detaylı görev menüsünü açabilir ve görev bilgilerini inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/11BeZqUhnX6EHtrUfewpws2uUoZLPSI6ZkW9wQH1.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_02_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PyFOh1xrgEtoXBVgfIVQWNvT1fve7yU6VV20BqH9.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_03_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev İlerlemesi
 
@@ -16583,9 +16581,9 @@ Hedef sayıya ulaştığınızda görev belgesindeki <mark style="color:red;">**
 
 Görev teslim edildikten sonra görev menüsünü tekrar açamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xMO7FBCwlwQXeFrIiWkQuSzYcdyFB552M88Jsu9y.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_04_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pYR7MqNotgQjZvd0wwJx4NEvSUeazp8cBXTaI8e8.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_05_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
 ## Bir Kerede Sadece Bir Görev
 
