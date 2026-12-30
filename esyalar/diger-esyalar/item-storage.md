@@ -10,6 +10,8 @@ Bu eşyayı Provisioner Vendor üzerinden <mark style="color:red;">**149.500 gol
 
 Satın aldıktan sonra bankadayken eşya üzerine çift tıklayarak Item Storage'ı karakterinize bağlayabilirsiniz.
 
+<figure><img src="../../.gitbook/assets/cG2F1WshIDYzGo6cABAR1KASgtTjhmT2FVsBIm5I.png" alt=""><figcaption></figcaption></figure>
+
 Bağlandıktan sonra Item Storage yalnızca size özel hale gelir ve başka oyuncular tarafından kullanılamaz.
 
 <mark style="color:red;">**Not: Item Storage yalnızca bankanızın en üst sırasında bulunduğunda kullanılabilir.**</mark>
