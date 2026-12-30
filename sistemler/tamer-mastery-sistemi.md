@@ -14,13 +14,13 @@ Tamer Mastery XP kazanmanın üç yolu vardır:
 
 Master Tamer vendorlar, Sosaria’nın çeşitli bölgelerinde bulunur ve Tamer görevleri ile Tamer Mastery ilerlemenizi takip etmenizi sağlar. Vendorlarla etkileşime geçmek için yalnızca vendor üzerine çift tıklamanız yeterlidir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/sVFKd1RgCVcEZOF9zaf81ofbTpwzwLAaEMGjndLc.png)
+<figure><img src="../.gitbook/assets/tamer-mastery_01_master-tamer-vendorlar.png" alt=""><figcaption></figcaption></figure>
 
 ## Master Tamer Menüsü
 
-<mark style="color:red;">**Master Tamer**</mark> NPC’sine çift tıkladığınızda <mark style="color:red;">**Mastery**</mark>, <mark style="color:red;">**Ödüller**</mark> ve <mark style="color:red;">**Takas**</mark> sekmelerini içeren menü açılır.
+<mark style="color:red;">**Master Tamer**</mark> NPC’sine çift tıkladığınızda <mark style="color:red;">**Mastery**</mark>, <mark style="color:red;">**Ödüller**</mark><mark style="color:red;">**,Takas**</mark> ve <mark style="color:red;">**XP Aktar**</mark> sekmelerini içeren menü açılır.
 
-<figure><img src="../.gitbook/assets/image (444).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (594).png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery
 
@@ -30,13 +30,13 @@ Mastery sekmesinde mevcut seviyenizi, biriktirdiğiniz XP’yi ve bir sonraki se
 
 ### **Ödüller**
 
-Ödüller sekmesinde hangi avantajların açıldığını görebilirsiniz. Kilit simgesi henüz açılmamış avantajları, tik işareti ise kullanıma açılmış avantajları gösterir.&#x20;
+Ödüller sekmesinde hangi avantajların açıldığını görebilirsiniz. Kilit simgesi henüz açılmamış avantajları, tik işareti ise kullanıma açılmış avantajları gösterir.
 
 Menüde yazan seviyeyi tamamlayıp bir üst seviyeye geçtiğinizde ilgili avantaj açılır. Örneğin <mark style="color:red;">**Lvl 2**</mark> ödülü, <mark style="color:red;">**3. seviyeye**</mark> geçtiğinizde etkinleşir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/h8fijwGk6Fm43NVF6hX058f8Mfvv3V7OMO9ne1gT.png)
+<figure><img src="../.gitbook/assets/tamer-mastery_02_oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wpNecNWeUIegKngIe6KEOqHT5WgHK6lQ4Vver9um.png)
+<figure><img src="../.gitbook/assets/tamer-mastery_03_oduller.png" alt=""><figcaption></figcaption></figure>
 
 ### Seviye Ödülleri
 

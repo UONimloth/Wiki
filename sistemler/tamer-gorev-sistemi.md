@@ -12,7 +12,7 @@ Vendor'a <mark style="color:red;">**"gorev"**</mark> yazarak o yeteneğe ait ras
 
 Her görev, rastgele belirlenen bir hayvan türünden <mark style="color:red;">**10–20 adet**</mark> rare hayvanı evcilleştirmenizi ister. <mark style="color:red;">**Tamer Mastery 21. seviyeye**</mark> ulaştığınızda yeni Tamer görevi alamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/gQSWgg03B25pH208iMKMxBF8FmulrIw4fX1gpiur.png)
+<figure><img src="../.gitbook/assets/tamer-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Detaylarını Görüntüleme
 
@@ -22,9 +22,9 @@ Her görev, rastgele belirlenen bir hayvan türünden <mark style="color:red;">*
 
 • <mark style="color:red;">**Çift tıklayarak**</mark> detaylı görev menüsünü açabilir ve görev bilgilerini inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/EdCIIZF1nzKEqZ8KlGTlblG12Uoi49G3B3TV1Bbg.png)
+<figure><img src="../.gitbook/assets/tamer-gorev_02_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/CdI8HSNtOASZSDSQeOoM1mXw7mdcAkYsLXqUiLeS.png)
+<figure><img src="../.gitbook/assets/tamer-gorev_03_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev İlerlemesi
 
@@ -38,7 +38,7 @@ Göreve uygun bir hayvanı başarıyla evcilleştirdiğinizde sayaç otomatik ol
 
 Görevinize uygun bir hayvan bulmak için Tracking listesindeki <mark style="color:red;">**turuncu isimleri**</mark>, Tamer Quest Deed’de yazan hayvan türüyle karşılaştırın.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/L0TppBf8VylScRI0W7M1Ed0B4pYIaVpnvq9Q0Gai.png)
+<figure><img src="../.gitbook/assets/tamer-gorev_04_rare-yaratiklar-nasil-anlasilir.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Teslimi ve Ödüller
 
@@ -46,9 +46,9 @@ Görevde istenen sayıya ulaştığınızda <mark style="color:red;">**Teslim Et
 
 Görev teslim edildikten sonra görev menüsünü tekrar açamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/2qNwCY5y9JGQgmX6MqNxZZ9Oxsf9izNGy8mSPZbh.png)
+<figure><img src="../.gitbook/assets/tamer-gorev_05_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xvX837JRfEgHYSY1UD3ts0wU0GeyFysZ2gAP2nP7.png)
+<figure><img src="../.gitbook/assets/tamer-gorev_06_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
 Görevi başarıyla tamamladığınızda şu ödülleri kazanırsınız:
 
