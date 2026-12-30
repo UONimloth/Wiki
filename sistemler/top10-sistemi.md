@@ -12,7 +12,7 @@ Oyun içerisinde <mark style="color:red;">**.top10**</mark> komutunu kullanarak 
 
 Bu menü üzerinden farklı kategorilerdeki sıralamaları görüntüleyebilir, oyuncuların ve guild’lerin mevcut başarı durumlarını inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xVIcXSyCJ52cMXPUJaz1GDGK3jHP69LUvCvAf2s6.png)
+<figure><img src="../.gitbook/assets/image (600).png" alt=""><figcaption></figcaption></figure>
 
 ## Kategoriler
 
@@ -40,7 +40,7 @@ Tamamlanan başarımlar ve kazanılan achievement puanları doğrultusunda sıra
 
 ### **🎯 Etkinlik**
 
-Etkinlik kategorisinde, sunucudaki etkinliklere katılım sağlayan ve başarılı sonuçlar elde eden oyuncular listelenir.
+Etkinlik kategorisinde, sunucudaki [<mark style="color:red;">**etkinliklere**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/oto-etkinlik-sistemi) katılım sağlayan ve başarılı sonuçlar elde eden oyuncular listelenir.
 
 Katılım ve etkinlik kazanımları bu sıralamayı doğrudan etkiler.
 
@@ -53,6 +53,10 @@ Sıralama, batırılan gemi sayısına göre belirlenir ve deniz ticaret yollar�
 ### **⏳ Online**
 
 Sıralama, karakterinizin biriktirdiği [<mark style="color:red;">**Online Ödül Puanına**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/online-odul-sistemi) göre belirlenir. Premium oyuncuların günün beşinci saatinde kazandığı ek puan da sıralamaya dahil edilir.
+
+### **⏳ Görevler**
+
+
 
 ## Rekabet ve Prestij
 

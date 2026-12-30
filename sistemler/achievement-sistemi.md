@@ -140,7 +140,7 @@ Her başarı türünün içerisinde, detay ekranına girdiğinizde ise 1. 2. ve 
 
 Bir seviyeyi tamamladığınızda, seviyenin tamamlandığına dair bir mesaj ve bilgilendirme alırsınız.
 
-<figure><img src="../.gitbook/assets/achievement_02_oduller-ve-odul-alma-yapisi (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/achievement_02_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/achievement_03_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 

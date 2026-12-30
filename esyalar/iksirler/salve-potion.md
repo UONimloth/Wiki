@@ -1,6 +1,6 @@
 # Salve Potion
 
-<figure><img src="../../.gitbook/assets/mZcFNHxcQwmBHAndp91Z2I2uZoEsb4f1dJG8ARc1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/salve_04_salve-potion-kullanimi.png" alt=""><figcaption></figcaption></figure>
 
 Salve Potion, bandajlarınızı güçlendirerek iyileştirme sürecinizi daha etkili hale getirmenizi sağlayan özel bir iksirdir.
 

@@ -1,6 +1,6 @@
 # Runebook Linker
 
-<figure><img src="../../.gitbook/assets/ZbsZOHhrLb37T6KYJxozeXwynU6WuMaCmqBCSNfz.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/runebook-link_03_nasil-elde-edilir.png" alt=""><figcaption></figcaption></figure>
 
 Runebook Linker, runebook’larınızı birbirine bağlamanızı sağlayan özel bir eşyadır. Bu eşya sayesinde bir runebook’u ana kitap olarak belirleyebilir ve diğer runebook’ları bu kitaba bağlayarak merkezi bir yapı oluşturabilirsiniz.
 

@@ -12,15 +12,15 @@ Hunter Mastery Sistemi, Sosaria’da avlandıkça ustalığınızı geliştirmen
 
 Master Hunter’a çift tıkladığınızda <mark style="color:red;">**Mastery**</mark> ve <mark style="color:red;">**Ödüller**</mark> olmak üzere iki sekme açılır.
 
-<figure><img src="../.gitbook/assets/hunter-mastery_01_master-hunter-menusu (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hunter-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery
 
 <mark style="color:red;">**Mastery**</mark> sekmesinde mevcut seviyenizi ve bir sonraki seviyeye geçmek için ne kadar XP gerektiğini görebilirsiniz. Yeterli XP biriktirdiğinizde <mark style="color:red;">**Seviye Atla**</mark> butonu aktif olur. Seviye atladıktan sonra artan XP’niz bir sonraki seviye için kalır.
 
-<figure><img src="../.gitbook/assets/hunter-mastery_02_mastery (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hunter-mastery_02_mastery.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/hunter-mastery_03_mastery (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/hunter-mastery_03_mastery.png" alt=""><figcaption></figcaption></figure>
 
 ### Ödüller
 

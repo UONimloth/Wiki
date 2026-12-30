@@ -44,15 +44,13 @@ dilediğiniz gibi özelleştirebilirsiniz.
 
 <figure><img src="../.gitbook/assets/duello_04_ozel-kurallar.png" alt=""><figcaption></figcaption></figure>
 
-
-
 ## Düello Daveti ve Giriş Ücreti
 
 Tüm ayarlarınızı yaptıktan sonra <mark style="color:red;">**Oyuncu Seç**</mark> butonuna tıklayarak düello yapmak istediğiniz oyuncuyu belirleyebilirsiniz.
 
 Seçilen oyuncunun karşısına, belirlediğiniz kuralları içeren bir onay penceresi çıkacaktır. Karşı oyuncu bu teklifi kabul ettiğinde düello başlatılır.
 
-<figure><img src="../.gitbook/assets/duello_05_duello-daveti-ve-giris-ucreti (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/duello_05_duello-daveti-ve-giris-ucreti.png" alt=""><figcaption></figcaption></figure>
 
 Düellonun başlayabilmesi için her iki oyuncunun da bankasında <mark style="color:red;">**25.000 altın**</mark> bulunması gerekmektedir. Düello başlatıldığında bu tutar her iki oyuncunun bankasından ayrı ayrı kesilir.
 

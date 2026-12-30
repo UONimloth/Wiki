@@ -18,11 +18,11 @@ Nimloth Puan kazanmanın başlıca yolları şunlardır:
 
 Oyuna giriş yaptınızda eğer o gün henüz ödül kazanmadıysanız bir bilgilendirme mesajı alırsınız ve online süreniz takip edilmeye başlanır.
 
-<figure><img src="../.gitbook/assets/WZ2ypEKEWZWeZWej9hJ5BFqIuLvxc1M7wPZwA6Jg.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/online-odul_01_nasil-calisir.png" alt=""><figcaption></figcaption></figure>
 
 Bir karakter, gün içinde tamamladığı ilk <mark style="color:red;">**5 saatin**</mark> her biri için <mark style="color:red;">**1 Nimloth Puanı**</mark> kazanır. Hesabınızda [<mark style="color:red;">**Premium**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/premium-sistemi) aktifse, <mark style="color:red;">**5. saatin ödülü 2 puan**</mark> olarak verilir. Böylece karakter başına günlük toplam, her iki puan türü için de <mark style="color:red;">**5’ten 6’ya**</mark> çıkar.
 
-<figure><img src="../.gitbook/assets/LcVrvwhQOGc3brRRw2kLmiFZq3QjG6m35QkJSTLp.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/online-odul_02_nasil-calisir.png" alt=""><figcaption></figcaption></figure>
 
 Oyundan çıkış yaptığınızda 1 saatlik süreniz <mark style="color:red;">**sıfırlanmaz, oyuna tekrar girdiğinizde kaldığı yerden devam eder**</mark>**.**
 
@@ -30,7 +30,7 @@ Aynı hesaptaki her karakterin çevrimiçi süresi ayrı ayrı takip edilir. Kar
 
 Sistem hakkında daha detaylı bilgiye [<mark style="color:red;">**linkten**</mark> ](https://nimloth-uo.gitbook.io/wiki/sistemler/online-odul-sistemi)ulaşabilirsiniz.
 
-<figure><img src="../.gitbook/assets/HMGCXatD4vancgdXumaOZqrR22ZKs9SYSBS5fkzo.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/online-odul_03_kalan-sure-takibi.png" alt=""><figcaption></figcaption></figure>
 
 ### **Achievement Sistemi**
 

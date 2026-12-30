@@ -98,7 +98,7 @@ Paradarbe etkisi altındaki oyuncu, <mark style="color:red;">**2 saniye**</mark>
 
 Etkilenen oyuncunun üzerinde <mark style="color:red;">**“Paradarbe Alır”**</mark> ibaresi belirir.
 
-<figure><img src="../.gitbook/assets/bonuslar_08_paradarbe (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/bonuslar_08_paradarbe.png" alt=""><figcaption></figcaption></figure>
 
 ## Armor Ignore
 

@@ -56,7 +56,7 @@ Vendorunuzda bir satış olduğunda eğer online iseniz vendorunuzdan yapılan s
 
 Premium oyuncularda satış bilgisi ayrıca bildirim sistemine kaydedilir. Böylece oyunda olmadığınız sırada gerçekleşen satışları da bildirimlerinizden takip edebilirsiniz.
 
-<figure><img src="../.gitbook/assets/premium_05_satis-bildirimleri (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/premium_05_satis-bildirimleri.png" alt=""><figcaption></figcaption></figure>
 
 ### Son 10 Satışın Görüntülenmesi
 
@@ -74,7 +74,7 @@ Bu ekran üzerinden:
 
 Böylece vendorunuzun performansını değerlendirebilir, en çok satan ürünleri belirleyebilir ve stok kontrolünü daha kolay şekilde sağlayabilirsiniz.
 
-<figure><img src="../.gitbook/assets/premium_06_son-10-satisin-goruntulenmesi (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/premium_06_son-10-satisin-goruntulenmesi.png" alt=""><figcaption></figcaption></figure>
 
 ### Vendordan Para Tahsilatı
 
