@@ -4282,6 +4282,8 @@ Bu eşyayı Provisioner Vendor üzerinden <mark style="color:red;">**149.500 gol
 
 Satın aldıktan sonra bankadayken eşya üzerine çift tıklayarak Item Storage'ı karakterinize bağlayabilirsiniz.
 
+<figure><img src="../../.gitbook/assets/cG2F1WshIDYzGo6cABAR1KASgtTjhmT2FVsBIm5I.png" alt=""><figcaption></figcaption></figure>
+
 Bağlandıktan sonra Item Storage yalnızca size özel hale gelir ve başka oyuncular tarafından kullanılamaz.
 
 <mark style="color:red;">**Not: Item Storage yalnızca bankanızın en üst sırasında bulunduğunda kullanılabilir.**</mark>
@@ -14762,17 +14764,17 @@ Achievement sisteminde ilerledikçe, ana ekranda her bir Achievement için o sev
 
 Her başarı türünün içerisinde, detay ekranına girdiğinizde ise 1. 2. ve 3. seviyeler için ayrı ilerleme durumunuzu takip edebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/uuLlS2xYV0907FkjALHUDYaZ4yoVIVhsbp4yDdoD.png)
+<figure><img src="../.gitbook/assets/achievement_01_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
 Bir seviyeyi tamamladığınızda, seviyenin tamamlandığına dair bir mesaj ve bilgilendirme alırsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/86b90FZg2Nr2wcmJ322LVKRTSMNMLjLlEs8zLrQV.png)
+<figure><img src="../.gitbook/assets/achievement_02_oduller-ve-odul-alma-yapisi (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/RB2RtvOT4VfzbEMXek2EHGv1UZIQI1m5DrzQwkr2.png)
+<figure><img src="../.gitbook/assets/achievement_03_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
 Ayrıca Achievement menüsünü açtığınızda o Achievement'ın rengi sarıdan yeşile dönecektir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/qyY0XNn2c6F1iTQT3UbEszJKb1zws8QYT5eLksVD.png)
+<figure><img src="../.gitbook/assets/achievement_04_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
 Detay sayfasına girdiğinizde ise o seviyeye ait <mark style="color:red;">**“Ödül Al”**</mark> butonu aktif hale gelir.
 
@@ -14784,7 +14786,7 @@ Tamamladığınız seviyeye göre Nimloth Puanı ve Achievement Puanı kazanırs
 
 Ödülü aldığınızda kazandığınız Achievement ve Nimloth puanı bilgisi mesaj olarak gösterilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ER9aoJcfsFCkPHdrM6oOk5AY55zpdt92EVk36upk.png)
+<figure><img src="../.gitbook/assets/achievement_05_oduller-ve-odul-alma-yapisi.png" alt=""><figcaption></figcaption></figure>
 
 Her seviyenin verdiği Nimloth ve Achievement puanları farklıdır.
 
@@ -14816,7 +14818,7 @@ Kazandığınız ünvanları [<mark style="color:red;">**Profile**</mark>](https
 
 Achievement menüsündeki filtreleme butonuyla başarımlarınızı durumlarına, yeteneklerine veya alt kategorilerine göre daraltabilir ve sıralama düzenini değiştirebilirsiniz. Bu seçenekleri birlikte kullanabilirsiniz. Seçimlerinizi yaptıktan sonra <mark style="color:red;">**“Filtreyi Uygula”**</mark> butonuna tıklayın.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Ovym5IFS5MmP2dk7Vyoe93xP0p5CoxDjnFOWggpu.png)
+<figure><img src="../.gitbook/assets/achievement_06_filtreleme-ve-siralama-ozellikleri.png" alt=""><figcaption></figcaption></figure>
 
 ### **Sıralama**
 
