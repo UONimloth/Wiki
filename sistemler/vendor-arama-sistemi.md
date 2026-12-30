@@ -6,7 +6,7 @@ Bu sistemin amacı, Nimloth dünyasında kurulan player vendor’lar üzerindeki
 
 Şehirlerde bulunan ilan panoları aracılığıyla Vendor Arama sistemini kullanabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Iy0FewRrzN3m4zP1zBjIcS62fKViXhiNzH4twCdg.png)
+<figure><img src="../.gitbook/assets/vendor-arama_01_vendor-arama-sistemi.png" alt=""><figcaption></figcaption></figure>
 
 İlan panosuna tıkladığınızda, Nimloth üzerinde satışta olan tüm eşyaların listesine erişebilirsiniz.
 
@@ -22,7 +22,7 @@ Bu kategoriler sayesinde aradığınız eşyaya çok daha hızlı ulaşabilirsin
 
 İstediğiniz kategoriyi seçerek listeyi filtreleyebilir ve yalnızca ilgilendiğiniz eşyaları görüntüleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/UYR712ZnfABphGP0cuP73hSDh3peMAmHMAHlSVSO.png)
+<figure><img src="../.gitbook/assets/vendor-arama_02_vendor-arama-sistemi.png" alt=""><figcaption></figcaption></figure>
 
 ## Kategoriler
 
@@ -52,7 +52,7 @@ Vendor Arama sistemi içerisinde yer alan eşyalar, aradığınızı daha kolay 
 
 Bu kategoriler sayesinde listeyi ihtiyacınıza göre daraltabilirsiniz. Dilediğiniz sekmeyi seçerek yalnızca o kategoriye ait eşyaları görüntüleyebilir ve aradığınız ürüne çok daha hızlı ulaşabilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/WLUbroNVdkZQRoGkTyHx6deUOiQcNei5pwV1XZ7P.gif)
+<figure><img src="../.gitbook/assets/vendor-arama_03_kategoriler.gif" alt=""><figcaption></figcaption></figure>
 
 ## Sıralama Seçenekleri
 
@@ -84,7 +84,7 @@ Bir sıralama seçeneği aktif edildiğinde, yaptığınız sıralamayı göster
 
 Aynı sıralama butonuna tekrar tıkladığınızda, liste varsayılan sıralama düzenine geri döner.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fcL2xmdvWxboeJi698knmxRGaEcNaYUu90usQgqB.gif)
+<figure><img src="../.gitbook/assets/vendor-arama_04_siralama-secenekleri.gif" alt=""><figcaption></figcaption></figure>
 
 ## Arama
 
@@ -106,7 +106,7 @@ Arama butonuna tekrar tıkladığınızda, daha önce filtreleme için kullandı
 
 Kategori değiştirildiğinde (sol menüde yer alan sekmeler aracılığıyla), mevcut arama filtresi sıfırlanır. Ancak yaptığınız sıralama tercihi korunur ve liste aynı sıralama düzeniyle gösterilmeye devam eder.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/Cyt4mwTaWMBcsSzrINpGCMsQgEVbOpdslGsKH93E.gif)
+<figure><img src="../.gitbook/assets/vendor-arama_05_arama.gif" alt=""><figcaption></figcaption></figure>
 
 ## İlan Detay Ekranı
 
@@ -128,11 +128,11 @@ Bunlara ek olarak, ilan edilen eşyanın türüne göre farklı ek bilgiler de g
 
 Eğer eşya bir silah veya tek parça zırh ise, <mark style="color:red;">**yıpranma yüzdesini ve kaç kez tamir edildiğini**</mark> inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/OEmKsjcBnSyQVmBtykEEwVftlXlsVIjjiwZqHfHT.png)
+<figure><img src="../.gitbook/assets/vendor-arama_06_ilan-detay-ekrani.png" alt=""><figcaption></figcaption></figure>
 
 Giyeceklerde de yıpranma yüzdesi gösterilir. [<mark style="color:red;">**Faster Casting Robe**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/robelar/faster-casting-robe) üzerine büyü işlenmişse, eklenen büyülerin adlarını aynı ekranda görebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/4aVXngug52MUmYuPR2kQRQTTlKHydEa53xBuYs61.png)
+<figure><img src="../.gitbook/assets/vendor-arama_07_ilan-detay-ekrani.png" alt=""><figcaption></figcaption></figure>
 
 Boya ilanlarında <mark style="color:red;">**renk seviyesi**</mark>, Craft ve Gatherer XP belgelerinde ise <mark style="color:red;">**XP miktarı**</mark> görüntülenir. İçeriği görüntülenebilen dolu çanta ve kutularda <mark style="color:red;">**İçerik**</mark> butonuna tıklayarak içindeki eşyaları inceleyebilirsiniz.
 
@@ -144,4 +144,4 @@ Aynı zamanda, world map üzerinde vendorun konumu bir işaret (marker) ile gös
 
 Bu sayede, aradığınız eşyaya en hızlı şekilde ulaşabilir ve vendor konumuna kolayca erişebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/3jmgDJClmfJOlP9Vd6KcGCfTtWzSsNAteJgi7TuS.gif)
+<figure><img src="../.gitbook/assets/vendor-arama_08_ilan-detay-ekrani.gif" alt=""><figcaption></figcaption></figure>
