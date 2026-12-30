@@ -18,7 +18,7 @@ Görevleri tamamladıkça çeşitli ödüller ve karakterinizi güçlendirecek k
 
 Hunter görevi almak için belirli bir yetenek seviyesi veya sınıf gerekmez. <mark style="color:red;">**Hunter Mastery 21. seviyeye**</mark> ulaştığınızda yeni Hunter görevi alamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wcUwtNrtbk3ahKDabgUYH3vCkeQ0gyhYaEPJTHMK.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_01_gorev-alma.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev Detaylarını Görüntüleme
 
@@ -28,9 +28,9 @@ Master Hunter vendorundan görev aldığınızda, çantanıza <mark style="color
 
 • <mark style="color:red;">**Çift tıklayarak**</mark> detaylı görev menüsünü açabilir ve görev bilgilerini inceleyebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/11BeZqUhnX6EHtrUfewpws2uUoZLPSI6ZkW9wQH1.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_02_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/PyFOh1xrgEtoXBVgfIVQWNvT1fve7yU6VV20BqH9.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_03_gorev-detaylarini-goruntuleme.png" alt=""><figcaption></figcaption></figure>
 
 ## Görev İlerlemesi
 
@@ -44,9 +44,9 @@ Hedef sayıya ulaştığınızda görev belgesindeki <mark style="color:red;">**
 
 Görev teslim edildikten sonra görev menüsünü tekrar açamazsınız.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/xMO7FBCwlwQXeFrIiWkQuSzYcdyFB552M88Jsu9y.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_04_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pYR7MqNotgQjZvd0wwJx4NEvSUeazp8cBXTaI8e8.png)
+<figure><img src="../.gitbook/assets/hunter-gorev_05_gorev-teslimi-ve-oduller.png" alt=""><figcaption></figcaption></figure>
 
 ## Bir Kerede Sadece Bir Görev
 

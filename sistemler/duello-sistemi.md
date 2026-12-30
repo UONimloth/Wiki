@@ -14,11 +14,11 @@ Düello sistemini kullanabilmek için, Sosaria’da bulunan Moongate’leri kull
 
 Düello alanına binek ile içeriye giremeyeceğinizi unutmayınız. Düellolar tamamen eşit şartlar altında gerçekleşeceği için tüm oyuncular arenaya yaya olarak katılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/NszGIItij5Jw9pHiKdZwpr2LDn0ljasEJ6XC1zmR.png)
+<figure><img src="../.gitbook/assets/duello_01_duello-alanina-giris.png" alt=""><figcaption></figcaption></figure>
 
 Alana giriş yaptıktan sonra karşınıza çıkan <mark style="color:red;">**Duel Referee**</mark> ile etkileşime geçerek düello sürecini başlatabilirsiniz. Referee’ye tıkladığınızda karşınıza iki farklı seçenek çıkacaktır:
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/RUmOEhYX3KLOm1SJ8dPzzr7prdHQlEZT4qqaiwom.png)
+<figure><img src="../.gitbook/assets/duello_02_duello-alanina-giris.png" alt=""><figcaption></figcaption></figure>
 
 ## PvP Kuralları
 
@@ -26,7 +26,7 @@ Standart PvP kurallarında her oyuncuya <mark style="color:red;">**her iksir tü
 
 Bu modda, isteğinize bağlı olarak loot durumunu aktif hale getirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SFhyb3uzKK0CZn1Mi9y4iKcgGqKuw0BEAicEPds9.png)
+<figure><img src="../.gitbook/assets/duello_03_pvp-kurallari.png" alt=""><figcaption></figcaption></figure>
 
 ## Özel Kurallar
 
@@ -42,7 +42,9 @@ Eğer düellonuzu tamamen kendi belirlediğiniz şartlarda yapmak isterseniz, bu
 
 dilediğiniz gibi özelleştirebilirsiniz.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kktgB9d9htQ9fZS2BWa6oFgtH8CUvYaTFIQ13dsx.png)
+<figure><img src="../.gitbook/assets/duello_04_ozel-kurallar.png" alt=""><figcaption></figcaption></figure>
+
+
 
 ## Düello Daveti ve Giriş Ücreti
 
@@ -50,7 +52,7 @@ Tüm ayarlarınızı yaptıktan sonra <mark style="color:red;">**Oyuncu Seç**</
 
 Seçilen oyuncunun karşısına, belirlediğiniz kuralları içeren bir onay penceresi çıkacaktır. Karşı oyuncu bu teklifi kabul ettiğinde düello başlatılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/bkuP6bNc70qGCfkl2S2kJhbXlCD05oAFcFspGx7o.png)
+<figure><img src="../.gitbook/assets/duello_05_duello-daveti-ve-giris-ucreti (1).png" alt=""><figcaption></figcaption></figure>
 
 Düellonun başlayabilmesi için her iki oyuncunun da bankasında <mark style="color:red;">**25.000 altın**</mark> bulunması gerekmektedir. Düello başlatıldığında bu tutar her iki oyuncunun bankasından ayrı ayrı kesilir.
 
@@ -60,7 +62,7 @@ Düello başlatıldığında, her iki oyuncunun çantasındaki <mark style="colo
 
 Düello başlamadan önce oyunculara <mark style="color:red;">**60 saniyelik**</mark> hazırlık süresi tanınır. Bu süre boyunca büyü atabilir, yeteneklerinizi kullanabilirsiniz; ancak hareket etmeniz mümkün değildir. Süre sona erdiğinde kısıtlamalar kaldırılır ve düello resmen başlar.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/IRB2KqETAj1WE3IBvReqJ2DlAALDdTFmmhD4hMRx.png)
+<figure><img src="../.gitbook/assets/duello_06_arena-hazirligi.png" alt=""><figcaption></figcaption></figure>
 
 ## Düello Sonucu ve Loot
 
@@ -72,4 +74,4 @@ Düello sona erdiğinde, sonuç tüm sunucuya duyuru olarak iletilir ve kazanan 
 
 Premium oyuncular bu duyuruları <mark style="color:red;">**Profile → Düello Mesajları**</mark> ayarından açıp kapatabilir.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/MSUfruGBgCaZH6k2dXJPtNKRsUMvZFV0rn0buRDl.png)
+<figure><img src="../.gitbook/assets/duello_07_duello-sonucu-ve-loot.png" alt=""><figcaption></figcaption></figure>

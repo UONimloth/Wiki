@@ -12,25 +12,23 @@ Hunter Mastery Sistemi, Sosaria’da avlandıkça ustalığınızı geliştirmen
 
 Master Hunter’a çift tıkladığınızda <mark style="color:red;">**Mastery**</mark> ve <mark style="color:red;">**Ödüller**</mark> olmak üzere iki sekme açılır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/wcUwtNrtbk3ahKDabgUYH3vCkeQ0gyhYaEPJTHMK.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_01_master-hunter-menusu (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Mastery
 
 <mark style="color:red;">**Mastery**</mark> sekmesinde mevcut seviyenizi ve bir sonraki seviyeye geçmek için ne kadar XP gerektiğini görebilirsiniz. Yeterli XP biriktirdiğinizde <mark style="color:red;">**Seviye Atla**</mark> butonu aktif olur. Seviye atladıktan sonra artan XP’niz bir sonraki seviye için kalır.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/suCtYca3tdrWxb3Lshc3DVH48ctY9D3s2hNYGhTU.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_02_mastery (1).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/VaD8em0C31IWv13cN42cbSetY1suFww4fqkGiP9J.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_03_mastery (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Ödüller
 
 <mark style="color:red;">**Ödüller**</mark> sekmesinde ise hangi avantajları açtığınızı görebilirsiniz. Henüz açılmamış ödüllerin üzerinde kilit, kullanabildiğiniz ödüllerin üzerinde tik işareti bulunur. Ödüller, menüde yazan seviyeyi tamamladığınızda açılır. Örneğin <mark style="color:red;">**Lvl 2**</mark> ödülü, <mark style="color:red;">**2. seviyeyi tamamlayıp 3. seviyeye geçtiğinizde**</mark> aktif olur.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/SZrnEobi0cy2CI8CYfQlN0XzbifexdnlWLlabIsd.png)
+<figure><img src="../.gitbook/assets/hunter-mastery_04_oduller.png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/5Rn2txJs7ZU82f4l4l01doxQNtnLLKdwsnJJCM6i.png)
-
-
+<figure><img src="../.gitbook/assets/hunter-mastery_05_oduller.png" alt=""><figcaption></figcaption></figure>
 
 ### Seviye Ödülleri
 
@@ -62,15 +60,13 @@ Ayrıca <mark style="color:red;">**Poison**</mark> büyüsünün etkisi, Evaluat
 
 Örnek vermek gerekirse 100 Magery yeteneğine sahip bir oyuncu 115 Magic Resistance yeteneğine sahip olan Platinum Dragona Energy Bolt büyüsü ile 26 yerine 19 hasar verebilmektedir. ( 7 hasar azaltımı magic resistance kaynaklıdır )
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pTSQzhtEdCSeZSHJjAByxsv3rkRfJIZ8Q8TLsKH3.png)
+Oyuncunun Eva+Ins yetenekleri 100 olması durumunda ise bu hasar 37 ye yükselecektir.
 
-Oyuncunun Eva+Ins yetenekleri 100 olması durumunda ise bu hasar 31 e yükselecektir.
+<figure><img src="../.gitbook/assets/image (598).png" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/fE8WSdEbEZOh4LyCYzNLlGTq6dIon5P8T6FqEpz3.png)
+Oyuncunun Hunter Mastery seviyesi 17 den yüksekse bu hasar 65 e yükselecektir.
 
-Oyuncunun Hunter Mastery seviyesi 17 den yüksekse bu hasar 52 ye yükselecektir.
-
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/ouQRrGCIRCBb8N92t6TClZ1AhPekZFDFw6HYfls1.png)
+<figure><img src="../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 Oluşan 21 hasarlık fark oyuncunun ek Eva+Ins bonusu ve yaratığın Magic Resistance yeteneğini kullanamaması kaynaklıdır
 

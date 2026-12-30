@@ -8,9 +8,9 @@ Etkinlik her <mark style="color:red;">**Cumartesi saat 22:30’da**</mark> başl
 
 Zul’Thar ortaya çıktıktan sonra <mark style="color:red;">**3 saat**</mark> içinde öldürülmezse kaybolur ve etkinlik sona erer.
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/kR75tOML4heR0F689v0XucDDwhK9bwNfUJr6O9h0.gif)
+<figure><img src="../.gitbook/assets/world-boss_01_etkinlik-baslangici.gif" alt=""><figcaption></figcaption></figure>
 
-![](https://uo-nimloth.net/tenancy/assets/wiki/posts/attachments/pyTpsQpDXsLTVdmU7qaBdhRUKSjStOVKcOj9SFtE.png)
+<figure><img src="../.gitbook/assets/world-boss_02_etkinlik-baslangici.png" alt=""><figcaption></figcaption></figure>
 
 ## Zul’Thar ile Savaş
 
