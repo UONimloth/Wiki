@@ -220,7 +220,7 @@ War Zone’da öldürdüğünüz oyuncular, Kill puanınıza ve PvP Achievement�
 
 MvP olmanın ve Last Stand’de takım arkadaşlarınızı canlandırmanın da kendine ait Achievement’ları bulunmaktadır.
 
-Ayrıca aktif bir sezon varsa, katıldığınız savaşlardan [<mark style="color:red;">**Season XP**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/sezon-sistemi) kazanırsınız:
+Katıldığınız savaşlardan [<mark style="color:red;">**Season XP**</mark>](https://nimloth-uo.gitbook.io/wiki/sistemler/sezon-sistemi) kazanırsınız:
 
 • Savaşa katılan her oyuncu: <mark style="color:red;">**100 XP**</mark>
 
