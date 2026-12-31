@@ -101,9 +101,15 @@ Bu seçim yapıldığında, karşı guilde bir bildirim gönderilir.
 
 <figure><img src="../.gitbook/assets/image (610).png" alt=""><figcaption></figcaption></figure>
 
-Karşı guild, kendi guild taşı üzerinden War Zone sekmesine girerek etkinliğe ait ayarları görüntüleyebilir ve bu ayarlara göre etkinliği kabul veya reddedebilir
+Karşı guild, kendi guild taşı üzerinden War Zone sekmesine girerek etkinliğe ait ayarları görüntüleyebilir ve bu ayarlara göre etkinliği kabul veya reddedebilir.
 
 <figure><img src="../.gitbook/assets/image (611).png" alt=""><figcaption></figcaption></figure>
+
+Oyuncu listesi tamamlandığında <mark style="color:red;">**Savaşa Başla**</mark> butonu görünür. İki guild de bu butona tıkladığında savaş başlar.
+
+Davetin gönderilmesinden savaşın başlamasına kadar toplam <mark style="color:red;">**5 dakika**</mark> süreniz bulunmaktadır. Oyuncu seçimi de bu süreye dahildir. Süre dolduğunda davet otomatik olarak iptal edilir.
+
+<mark style="color:red;">**Not: Sunucuda aynı anda yalnızca bir War Zone savaşı yapılabilir.**</mark>
 
 ## Savaşın Başlaması <a href="#user-content-savasin-baslamasi" id="user-content-savasin-baslamasi"></a>
 
