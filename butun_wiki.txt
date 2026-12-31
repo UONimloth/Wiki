@@ -9329,7 +9329,7 @@ Düello başladığında, belirlenen miktar her iki oyuncunun bankasından ayrı
 
 Düelloda kazanan çıkmazsa, bahisler iki oyuncuya da iade edilir.
 
-### Düello Daveti <a href="#user-content-duello-daveti" id="user-content-duello-daveti"></a>
+## Düello Daveti <a href="#user-content-duello-daveti" id="user-content-duello-daveti"></a>
 
 Tüm ayarlarınızı yaptıktan sonra <mark style="color:red;">**Oyuncu Seç**</mark> butonuna tıklayarak, Duel Zone’da bulunan ve düello yapmak istediğiniz oyuncuyu belirleyebilirsiniz.
 
