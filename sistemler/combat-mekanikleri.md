@@ -1,231 +1,199 @@
 # Combat Mekanikleri
 
-## Combat Mekanikleri
+Bir vuruşun neden 12, bir diğerinin neden 26 hasar verdiğini hiç merak ettiniz mi?
 
-Combat sistemi, Nimloth’ta en üzerinde durulan ve tüm ayrıntıları hesaplanarak tasarlanmış bir yapıdır.
+Combat sistemi, Nimloth’ta en çok üzerinde durulan ve tüm ayrıntıları hesaplanarak tasarlanmış bir yapıdır. Rastgelelik minimumda tutulmuş, matematiksel doğruluk ve oyuncu becerisi ön plana çıkarılmıştır.
 
-Rastgelelik minimumda tutulmuş, matematiksel doğruluk ve oyuncu becerisi ön planda olacak şekilde dizayn edilmiştir.
+Bu sayfada isabet şansından kritik vuruşlara, armor hesabından zehir kullanımına kadar bir vuruşun nasıl hesaplandığını adım adım bulabilirsiniz.
 
-Bu sayfa, silah hasar hesaplamasından kritik vuruş mekaniklerine kadar tüm detayları içermektedir.
+Hesaplamayı takip edebilmeniz için, sayfa boyunca aynı örneği kullanacağız: <mark style="color:red;">**100 Swordsmanship ve 100 Tactics yeteneğine sahip, +15 Katana kullanan bir oyuncu.**</mark>
 
-## Silah Hasarı Hesaplaması
+## İsabet Şansı <a href="#user-content-isabet-sansi" id="user-content-isabet-sansi"></a>
 
-Hasar hesaplama süreci birkaç aşamada gerçekleşir. İlk adım silahın baz hasar değerinin belirlenmesidir.
+Bir vuruşun hasar verebilmesi için önce hedefe isabet etmesi gerekir. İsabet şansınızı, kullandığınız silahın yeteneği ve Tactics yeteneğiniz birlikte belirler:
 
-Örneğin Katana için baz hasar aralığı <mark style="color:red;">**9-13**</mark>’dir.
+<mark style="color:red;">**İsabet Şansı = %25 + (Silah Yeteneği / 2) + (Tactics / 4)**</mark>
 
-Örnek bir değer üzerinden ilerleyecek olursak <mark style="color:red;">**10**</mark> üzerinden örnek verebiliriz.
+Silah yeteneği, elinizdeki silaha göre değişir. Örneğin Katana için Swordsmanship, yaylar için Archery kullanılır. Elinizde silah yoksa Wrestling yeteneğiniz dikkate alınır.
 
-Hasar hesaplamasında kullanılan değişkenler şu şekildedir:
+| Silah Yeteneği | Tactics | İsabet Şansı |
+| -------------- | ------- | ------------ |
+| 0              | 0       | %25          |
+| 0              | 100     | %50          |
+| 50             | 100     | %75          |
+| 100            | 0       | %75          |
+| 100            | 100     | **%100**     |
 
-<mark style="color:red;">**Silahın baz hasarı ->**</mark> Örnekte katana için 10 alınacaktır.
+Tablodan da görebileceğiniz gibi, silah yeteneğini ve Tactics’i 100’e ulaştıran bir oyuncu hiçbir vuruşunu ıskalamaz.
 
-<mark style="color:red;">**Combat yeteneği ->**</mark> Katana için Swordsmanship kullaınlacak. Yetenek 100 ise katsayı 1, yetenek 90 ise katsayı 0.9 alınır.
+Rakibinizin yetenekleri isabet şansınızı değiştirmez.
 
-<mark style="color:red;">**Tactics yeteneği ->**</mark> Yetenek 100 ise katsayı 1, yetenek 90 ise katsayı 0.9 alınır.
+## Silah Hasarı Hesaplaması <a href="#user-content-silah-hasari-hesaplamasi" id="user-content-silah-hasari-hesaplamasi"></a>
 
-## İlk Hasar Katsayısı Hesaplama
+Vuruş isabet ettiğinde ilk olarak silahın baz hasarı belirlenir. Her silahın kendine ait bir hasar aralığı vardır ve her vuruşta bu aralıktan rastgele bir değer seçilir. Tüm silahların hasar aralıklarını <a href="https://nimloth-uo.gitbook.io/wiki/esyalar/silahlar" target="_blank"><mark style="color:red;">**Silahlar**</mark></a> sayfasında bulabilirsiniz.
 
-Oyuncunun <mark style="color:red;">**Swordsmanship yeteneğinin ve Tactics yeteneğinin 100**</mark>, silahın <mark style="color:red;">**Katana ve hasarın 10**</mark> olduğu üzerinden gidersek;
+Katana için bu aralık <mark style="color:red;">**9 - 13**</mark>’tür. Örneğimizde baz hasarın <mark style="color:red;">**10**</mark> geldiğini varsayalım.
 
-İlk katsayımız: <mark style="color:red;">**10 \* (1 + 1) / 2 = 10**</mark> olacaktır
+Baz hasar, silah yeteneğinizin ve Tactics yeteneğinizin ortalaması ile çarpılır. Yeteneğiniz 100 ise katsayı 1, 90 ise 0,9 olarak alınır.
 
-Bu değer critical hesaplanmadan önceki temel hasardır.
+<mark style="color:red;">**Temel Hasar = Baz Hasar × (Silah Yeteneği Katsayısı + Tactics Katsayısı) / 2**</mark>
 
-Temel hasar, silahın baz hasarı ile Combat ve Tactics yeteneklerinden elde edilen ortalama katsayının çarpılmasıyla hesaplanır.
+Örneğimizde iki yetenek de 100 olduğu için:
 
-## Critical Vuruş Mekaniği
+10 × (1 + 1) / 2 = <mark style="color:red;">**10 temel hasar**</mark>
 
-Eğer saldırılan oyuncunun <mark style="color:red;">**armor değeri 25’in altındaysa, critical katsayısı 2**</mark> olarak alınır.
+## Critical Vuruş <a href="#user-content-critical-vurus" id="user-content-critical-vurus"></a>
 
-Armor değeri <mark style="color:red;">**25 ve üzerindeyse**</mark> critical şansı şu şekilde belirlenir:
+Temel hasar belirlendikten sonra, vuruşun Critical olup olmadığına bakılır. Burada rakibinizin armor değeri büyük önem taşır.
 
-Anatomy / 200 + <-1,1> → 4,6 arası
+Rakip oyuncunun armor değeri <mark style="color:red;">**25’in altındaysa**</mark>, vuruşlarınızın tamamı Critical olur ve hasarınız doğrudan <mark style="color:red;">**2 katına**</mark> çıkar.
 
-Armslore / 200 + <-1,1> → 4,6 arası
+Rakibinizin armor değeri <mark style="color:red;">**25 ve üzerindeyse**</mark>, Critical şansınızı <mark style="color:red;">**Anatomy ve Armslore**</mark> yetenekleriniz belirler. İki yetenek de 100 olduğunda, ortalama <mark style="color:red;">**6 ile 10 vuruşta bir**</mark> Critical vurursunuz. Bu yetenekleriniz hiç yoksa bu oran 16 ile 20 vuruşta bire kadar düşer.
 
-Toplamdan 18 çıkartılır.
+## Critical Hasarı <a href="#user-content-critical-hasari" id="user-content-critical-hasari"></a>
 
-Her iki birlikte değerlendirildiğinde:
+Critical vuruşun hasarını <mark style="color:red;">**Tactics ve Lumberjacking**</mark> yetenekleriniz artırır:
 
-10 vuruşta 1 ile 6 vuruşta 1 arası critical tetiklenir.
+| Yetenekler                       | Hasar Katsayısı |
+| -------------------------------- | --------------- |
+| 100 Tactics                      | 1,2 – 1,3       |
+| 100 Tactics ve 100 Lumberjacking | 1,4 – 1,6       |
 
-<mark style="color:red;">**Not: Yetenekler 100(hesaplamada 1000) olarak alınmıştır.**</mark>
+Örneğimizdeki oyuncunun Lumberjacking yeteneği olmadığını varsayarsak, 10 olan temel hasar Critical vuruşta <mark style="color:red;">**12 - 13**</mark> olur.
 
-## Critical Vuruş Hasar Katsayısı
+### Magical Silah Katsayısı <a href="#user-content-magical-silah-katsayisi" id="user-content-magical-silah-katsayisi"></a>
 
-Kritik vuruşun hasar artışını <mark style="color:red;">**Tactics**</mark> ve <mark style="color:red;">**Lumberjacking**</mark> belirler. Her yeteneğin katkısı ayrı hesaplanır ve temel katsayıya eklenir.
+Bir sonraki aşamada, silahınızın magical seviyesi hasara eklenir:
 
-Yalnızca 100 Tactics bulunduğunda kritik hasar katsayısı <mark style="color:red;">**1,2–1,3**</mark>, hem Tactics hem Lumberjacking 100 olduğunda <mark style="color:red;">**1,4–1,6**</mark> arasında olur.
+| Silah Seviyesi | Hasar Katsayısı |
+| -------------- | --------------- |
+| +3             | 1,2             |
+| +6             | 1,4             |
+| +9             | 1,6             |
+| +12            | 1,8             |
+| +15            | 2,0             |
 
-Hedef oyuncunun armor değeri 25’in altındaysa bu hesap yerine doğrudan <mark style="color:red;">**2 kat hasar katsayısı**</mark> kullanılır.
+Örneğimizdeki Katana +15 olduğu için:
 
-Örneğin sadece 100 Tactics olduğunu varsayarsak:
+• Normal vuruş: 10 × 2,0 = <mark style="color:red;">**20 hasar**</mark>
 
-Silahın hasarı 10 → 12 - 13 aralığında bir değer olur.
+• Critical vuruş: 12 – 13 × 2,0 = <mark style="color:red;">**24 - 26 hasar**</mark>
 
-## Magical Silah Katsayısı
+## Armor’a Göre Hasar Azaltımı <a href="#user-content-armora-gore-hasar-azaltimi" id="user-content-armora-gore-hasar-azaltimi"></a>
 
-Critical hasar hesaplamasının ardından bir sonraki aşama, silahın magical (+) değerine göre hasar çarpanının uygulanmasıdır.
+Son aşamada, rakibinizin armor değeri bu hasarın bir kısmını engeller. Armor değeri ne kadar yüksekse alınan hasar o kadar azalır.
 
-Magical seviye ve hasar katsayıları:
+Engellenen hasar, armor değerinin <mark style="color:red;">**onda biri**</mark> kadardır. Armor değeri 24 veya altındaysa hiçbir hasar engellenmez.
 
-<mark style="color:red;">•</mark> <mark style="color:red;">**+3 Silahlar için: 1.2**</mark>
+Örneğin 85 armor değerine sahip bir oyuncu, her vuruşta 8 hasar engeller:
 
-<mark style="color:red;">•</mark> <mark style="color:red;">**+6 Silahlar için: 1.4**</mark>
+• Normal vuruş: 20 - 8 = <mark style="color:red;">**12 hasar**</mark>
 
-<mark style="color:red;">•</mark> <mark style="color:red;">**+9 Silahlar için: 1.6**</mark>
+• Critical vuruş: 24 - 26 yerine <mark style="color:red;">**16 – 18 hasar**</mark>
 
-<mark style="color:red;">•</mark> <mark style="color:red;">**+12 Silahlar için: 1.8**</mark>
+Armor değeri gelen hasarın tamamını engelleyecek kadar yüksek olsa bile, vuruş en az <mark style="color:red;">**1 - 2 hasar**</mark> verir.
 
-<mark style="color:red;">•</mark> <mark style="color:red;">**+15 Silahlar için: 2.0**</mark>
+## Savaşçıların Armor Avantajı <a href="#user-content-savascilarin-armor-avantaji" id="user-content-savascilarin-armor-avantaji"></a>
 
-Örneğimizdeki katananın <mark style="color:red;">**+15**</mark> olduğunu varsayarsak:
+Magery yeteneği <mark style="color:red;">**30.0’ın altında**</mark> olan ve en az <mark style="color:red;">**70 armor**</mark> değerine ulaşan oyuncularda, engellenen hasar <mark style="color:red;">**1,8 katına**</mark> çıkar.
 
-Critical gelmediğinde elde edilen hasar: <mark style="color:red;">**10 Baz hasar \* 2.0 dan 20**</mark> olacaktır.
+Yani 85 armor değerine sahip bir savaşçı, 8 yerine <mark style="color:red;">**14 hasar**</mark> engeller.
 
-Critical vurduğunda, Critical katsayısından sonra (12-13 arası örneğinde):
+## Parrying ve Kalkan Kullanımı <a href="#user-content-parrying-ve-kalkan-kullanimi" id="user-content-parrying-ve-kalkan-kullanimi"></a>
 
-• 12 \* 2.0 = 24
+Kalkan kullanıyorsanız ve Parrying yeteneğiniz <mark style="color:red;">**90.0’ın üzerindeyse**</mark>, armor’unuz çok daha etkili çalışır.
 
-• 13 \* 2.0 = 26
+Her vuruşta yaklaşık <mark style="color:red;">**%30 – 35 ihtimalle**</mark> Parry gerçekleşir ve engellediğiniz hasar <mark style="color:red;">**2 katına**</mark> çıkar. Parry gerçekleşmeyen vuruşlarda da kalkanınız sizi korumaya devam eder, engellenen hasar <mark style="color:red;">**1,6 katı**</mark> olarak hesaplanır.
 
-Bu durumda sonuç:
+85 armor değerine sahip bir oyuncunun engellediği hasarı aşağıdaki tabloda karşılaştırabilirsiniz:
 
-Critical olmadan → <mark style="color:red;">**20**</mark>
+| Durum                                      | Engellenen Hasar | +15 Katana’dan Alınan Hasar |
+| ------------------------------------------ | ---------------- | --------------------------- |
+| Kalkansız                                  | 8                | 12                          |
+| Kalkanlı, Parry gerçekleşmedi              | 13               | 7                           |
+| Kalkansız savaşçı (Magery 30.0’ın altında) | 14               | 6                           |
+| Kalkanlı, Parry gerçekleşti                | 16               | 4                           |
 
-Critical ile → <mark style="color:red;">**24 - 26**</mark> arası bir hasar değeridir.
+<mark style="color:red;">**Not: Bu bölümdeki değerler oyuncular arasındaki savaşlar için geçerlidir.**</mark>
 
-## Armor’a Göre Hasar Azaltımı
+## Reactive Armor Etkisi <a href="#user-content-reactive-armor-etkisi" id="user-content-reactive-armor-etkisi"></a>
 
-Son aşamada vurulan hasar hedefin armor değerine göre azaltılır.
+Reactive Armor büyüsü aktifken sizi iki farklı şekilde korur.
 
-Armor ne kadar yüksek ise alınan hasar o kadar azalır.
+### Hasarı Yansıtma <a href="#user-content-hasari-yansitma" id="user-content-hasari-yansitma"></a>
 
-Azalacak hasarın armora göre oranı 1/10 olarak düzenlenmiştir.
+Size saldıran oyuncu, her vuruşunda kendisi de <mark style="color:red;">**1 - 2 hasar**</mark> alır. Saldıran oyuncunun elinde silah yoksa bu hasar <mark style="color:red;">**0 - 1**</mark> olur.
 
-Armor değeri 24 veya altındaysa bu hesaplamadan hasar azaltımı sağlanmaz.
+Yansıtılan hasar, saldıranın armor değerinden etkilenmez.
 
-Örneğin rakibin armor değeri 85 ise:
+### Alınan Hasarı Azaltma <a href="#user-content-alinan-hasari-azaltma" id="user-content-alinan-hasari-azaltma"></a>
 
-+15 Katana ile Critical vurulmadığında elde edilen 20 hasar → 12’ye düşecektir.
+Reactive Armor’un ikinci ve daha güçlü etkisi, gelen hasarı armor hesabından önce <mark style="color:red;">**%30 oranında**</mark> azaltmasıdır.
 
-Critical vurulduğunda elde edilen 24-26 hasar → 16-18 aralığına düşecektir.
+Örneğin +15 Katana ile gelen 20 hasarı, Reactive Armor aktif ve armor değeri 53 olan bir oyuncu üzerinde hesaplayalım:
 
-## Parry Yeteneği ve Kalkan Kullanımı
+• Reactive Armor hasarı %30 azaltır: 20 → <mark style="color:red;">**14**</mark>
 
-Kalkan kullanırken Parrying yeteneğiniz <mark style="color:red;">**90.0’ın üzerindeyse**</mark> ek savunma kazanırsınız. Başarılı parry gerçekleştiğinde armor üzerinden hesaplanan hasar azaltımı <mark style="color:red;">**2 katına**</mark> çıkar. Parry gerçekleşmeyen vuruşlarda da bu azaltım <mark style="color:red;">**1,6 kat**</mark> olarak uygulanır.
+• Armor 5 hasar engeller: 14 – 5 = <mark style="color:red;">**9 hasar**</mark>
 
-Örneğin:
+Büyünün temel süresi <mark style="color:red;">**3 dakikadır**</mark>. Büyüyü yapan oyuncunun Inscription ve Evaluating Intelligence yetenekleri bu süreyi uzatır, iki yetenek de 100 olduğunda süre yaklaşık <mark style="color:red;">**4 dakikaya**</mark> çıkar.
 
-Armor değeri 85 olan bir oyuncunu normal şartlarda 8 hasar azaltır.
+## Silahsız Dövüş <a href="#user-content-silahsiz-dovus" id="user-content-silahsiz-dovus"></a>
 
-Parry bonusu devreye girdiğinde azaltılan hasar miktar 8 yerine 16 olur.
+Silah kullanmadığınızda hasarınızı Wrestling ve Tactics yetenekleriniz belirler. İki yetenek de 100 olduğunda her vuruşunuz armor hesabından önce <mark style="color:red;">**4 - 5 hasar**</mark> verir.
 
-Bu sayede oyuncunun aldığı hasar önemli ölçüde düşer ve tank rolündeki karakterlerde kritik öneme sahiptir.
+Hasar düşük olsa da, bu dövüş tarzının asıl gücü Stun ve Disarm bonuslarından gelir. Silahlara ve silahsız dövüşe ait tüm özel etkileri <a href="https://nimloth-uo.gitbook.io/wiki/sistemler/bonuslar" target="_blank"><mark style="color:red;">**Bonuslar**</mark></a> sayfasında inceleyebilirsiniz.
 
-## Reactive Armor Etkisi
+## Silaha Zehir Sürme <a href="#user-content-silaha-zehir-surme" id="user-content-silaha-zehir-surme"></a>
 
-Reactive Armor büyüsü aktifken iki farklı mekanizma çalışmaktadır:
+Silahınıza zehir sürerek hem PvP’de hem de PvM’de önemli bir avantaj elde edebilirsiniz. Ancak bu sistemin bazı kuralları ve gereksinimleri vardır.
 
-### Hasarı Saldırana Yansıtma
+### Gereken Poisoning Yeteneği <a href="#user-content-gereken-poisoning-yetenegi" id="user-content-gereken-poisoning-yetenegi"></a>
 
-Hasar alan oyuncu bir büyü kalkanına sahiptir ve saldıran oyuncuya <mark style="color:red;">**1–2 arası**</mark> hasar geri yansıtılır.
-
-Bu hasar ek bir hesaplamaya tabi değildir ve saf hasar olarak vurulur.
-
-### Alınan Hasarı Azaltma
-
-Reactive Armor’un ikinci ve daha güçlü etkisi, gelen hasarın armor hesaplamasından önce <mark style="color:red;">**%30 oranında**</mark> indirilmesidir.
-
-Örnek olarak saldırılan silahı +15 Katana olarak varsayalım ve Critical vurmadığı hasarı alalım.
-
-Bu durumda armor hesaplaması öncesinde baz hasar miktarımız 20'dir
-
-Reactive Armor etkisi sonrası bu hasar %30 oranında azalacak ve 14 olarak hesaplanacaktır.
-
-Ardından armor defansı devreye girer.
-
-Oyuncunun armor değerinin 53 olduğunu varsayacak olursak 5 hasar armor tarafından bloklanır
-
-Son durumda 14-5 den alınacak hasar 9 olacaktır.
-
-<mark style="color:red;">**Not: Reactive Armor büyüsünün etki süresi, büyüyü atan oyuncunun Magery, Inscription ve Evaluating Intel yeteneklerine göre değişiklik göstermektedir.**</mark>
-
-## Silaha Zehir Sürme
-
-Nimloth dünyasında silahlara zehir sürerek PvP ve PvM’de avantaj elde edebilirsiniz.
-
-Zehir, rakibe her başarılı vuruşta ek hasar verir veya statü etkisi uygular. Ancak bu sistemin bazı kuralları ve gereksinimleri vardır.
-
-### Çift El Silahlar ve Zehir Sürme Şartları
-
-Uygun çift el silahlara zehir sürebilmek için <mark style="color:red;">**Magery en fazla 25.0**</mark><mark style="color:red;">,</mark> <mark style="color:red;">**Evaluating Intelligence ise 0**</mark> olmalıdır. Bu koşulları sağlamayan bir karakter zehirli çift el silah kuşandığında silahın zehri kaldırılır.
-
-Tek el silahlarda böyle bir kısıtlama yoktur.
-
-### Zehir Seviyeleri ve Gereken Poisoning Yeteneği
-
-Silaha uygulanacak poison seviyesi, oyuncunun Poisoning yeteneği ile orantılıdır.
+Sürebileceğiniz zehrin seviyesi, Poisoning yeteneğinize bağlıdır:
 
 | Zehir Tipi     | Gerekli Poisoning |
 | -------------- | ----------------- |
-| Deadly Poison  | 80.0              |
-| Greater Poison | 70.0              |
-| Poison Potion  | 50.0              |
 | Lesser Poison  | 30.0              |
+| Poison Potion  | 50.0              |
+| Greater Poison | 70.0              |
+| Deadly Poison  | 80.0              |
 
-### Magical Silahlara Poison Sürme
+### Magical Silahlar <a href="#user-content-magical-silahlar" id="user-content-magical-silahlar"></a>
 
-Magical silahlara zehir sürebilmek için ekstra olarak Armslore yeteneği gerekmektedir.
+Magical silahlara zehir sürebilmek için ek olarak Armslore yeteneğine ihtiyacınız vardır:
 
 | Silah Seviyesi | Gerekli Armslore |
 | -------------- | ---------------- |
-| +15 Silahlar   | 60.0             |
-| +12 Silahlar   | 50.0             |
-| +9 Silahlar    | 40.0             |
-| +6 Silahlar    | 20.0             |
+| +6             | 20.0             |
+| +9             | 40.0             |
+| +12            | 50.0             |
+| +15            | 60.0             |
 
-+3 ve magical olmayan silahlar için ek Armslore gereksinimi bulunmamaktadır.
++3 ve magical olmayan silahlar için Armslore gerekmez. Magical olmayan silahlara ise yalnızca <mark style="color:red;">**Lesser Poison**</mark> sürülebilir.
 
-Magical olmayan silahlara yalnızca <mark style="color:red;">**Lesser Poison**</mark> sürülebilir.
+### Çift El Silahlar <a href="#user-content-cift-el-silahlar" id="user-content-cift-el-silahlar"></a>
 
-Not: Axe türü ve MF silahlarına(War Axe hariç) zehir sürülemez.
+Çift el bir silaha zehir sürebilmek için Magery yeteneğiniz <mark style="color:red;">**en fazla 25.0**</mark>, Evaluating Intelligence yeteneğiniz ise <mark style="color:red;">**0**</mark> olmalıdır.
 
-## Oil Cloth Kullanımı
+Bu şartları sağlamayan bir karakter zehirli bir çift el silah kuşandığında, silahın üzerindeki zehir silinir. Tek el silahlarda böyle bir kısıtlama yoktur.
 
-[<mark style="color:red;">**Oil Cloth**</mark>](https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/oil-cloth), silahların üzerindeki zehri temizlemek için kullanılan özel bir eşyadır.
+<mark style="color:red;">**Not: Yaylara, Axe türü silahlara ve Mace Fighting silahlarına (War Axe hariç) zehir sürülemez.**</mark>
 
-Bu eşya sayesinde kendi silahınızdaki zehri silebildiğiniz gibi, başka bir oyuncunun elindeki silahın zehrini de temizleyebilirsiniz.
+### Oil Cloth Kullanımı <a href="#user-content-oil-cloth-kullanimi" id="user-content-oil-cloth-kullanimi"></a>
 
-Oil Cloth,kendi çantanızdaki veya elinizdeki zehirli silahlarda kullanılabilir. Başka oyuncularda ise silahın oyuncunun elinde olması gerekir.
+<a href="https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/oil-cloth" target="_blank"><mark style="color:red;">**Oil Cloth**</mark></a>, silahların üzerindeki zehri temizlemek için kullanılan özel bir eşyadır. Kendi silahınızdaki zehri silebileceğiniz gibi, bir başka oyuncunun elindeki silahı da temizleyebilirsiniz.
 
-Başarılı temizleme işleminde <mark style="color:red;">**1 Oil Cloth tüketilir**</mark>. Yeni bir temizleme işlemi başlatmak için <mark style="color:red;">**5 saniye**</mark> beklenir. İki saniyelik işlem sırasında hasar alırsanız temizleme iptal olur.
+Çantanızdaki Oil Cloth’a çift tıklayıp zehirli silahı seçtiğinizde, <mark style="color:red;">**2 saniyelik**</mark> bir işlem süresi başlar. Bu sürenin sonunda silahın üzerindeki zehir tamamen temizlenir ve 1 adet Oil Cloth harcanır.
 
-### Kullanım Şartları ve Mekanik
+İşlem sırasında hasar alırsanız temizleme iptal olur. Yeni bir temizleme başlatmak için **5 saniye** beklemeniz gerekir.
 
-• Oil Cloth, çantanızda olduğunda kullanılabilir.
+### Başka Bir Oyuncunun Silahını Temizleme <a href="#user-content-baska-bir-oyuncunun-silahini-temizleme" id="user-content-baska-bir-oyuncunun-silahini-temizleme"></a>
 
-• Oil Cloth uygulandığında 2 saniyelik bir işlem süresi başlar.
+Rakibinizin silahındaki zehri silmek, savaşın gidişatını değiştirebilir. Bunun için:
 
-• İşlem tamamlandığında, hedeflenen silahın üzerindeki tüm zehir tamamen temizlenir.
+• Silah, oyuncunun elinde olmalıdır.
 
-### Kendi Silahınızdaki Zehri Silme
+• Hem işlemi başlattığınızda hem de 2 saniyenin sonunda oyuncuya en fazla <mark style="color:red;">**2 kare**</mark> uzakta olmalı ve onu görebiliyor olmalısınız.
 
-• Elinizde tuttuğunuz silaha Oil Cloth uygularsanız 2 saniye sonra silahın üzerindeki zehir temizlenir.
-
-• Bu işlem için herhangi ek bir gereksinim yoktur.
-
-### Başkalarının Silahındaki Zehri Silme
-
-Oil Cloth aynı zamanda başka bir oyuncunun elindeki silahın üzerindeki zehri silmek için de kullanılabilir.
-
-Bunun için:
-
-• Oil Cloth uygulandığı anda hedef oyuncu 2 kare mesafeden fazla uzakta olmamalı,
-
-• İşlemin tamamlanacağı 2 saniye sonunda da hedef oyuncu görünür durumda ve 2 kare mesafede olmalıdır.
-
-Eğer bu koşullar sağlanırsa, hedef oyuncunun silahındaki zehir başarıyla temizlenir.
-
-Temizleme işlemi başarıyla gerçekleştiğinde, hedef oyuncuya silahındaki zehrin temizlendiğine dair bilgilendirme mesajı gönderilir.
+Temizleme başarılı olduğunda, o oyuncuya silahındaki zehrin silindiğini bildiren bir mesaj gönderilir.
