@@ -42,7 +42,7 @@ Baz hasar, silah yeteneğinizin ve Tactics yeteneğinizin ortalaması ile çarp�
 
 10 × (1 + 1) / 2 = <mark style="color:red;">**10 temel hasar**</mark>
 
-## Critical Vuruş <a href="#user-content-critical-vurus" id="user-content-critical-vurus"></a>
+### Critical Vuruş <a href="#user-content-critical-vurus" id="user-content-critical-vurus"></a>
 
 Temel hasar belirlendikten sonra, vuruşun Critical olup olmadığına bakılır. Burada rakibinizin armor değeri büyük önem taşır.
 
@@ -50,7 +50,7 @@ Rakip oyuncunun armor değeri <mark style="color:red;">**25’in altındaysa**</
 
 Rakibinizin armor değeri <mark style="color:red;">**25 ve üzerindeyse**</mark>, Critical şansınızı <mark style="color:red;">**Anatomy ve Armslore**</mark> yetenekleriniz belirler. İki yetenek de 100 olduğunda, ortalama <mark style="color:red;">**6 ile 10 vuruşta bir**</mark> Critical vurursunuz. Bu yetenekleriniz hiç yoksa bu oran 16 ile 20 vuruşta bire kadar düşer.
 
-## Critical Hasarı <a href="#user-content-critical-hasari" id="user-content-critical-hasari"></a>
+#### Critical Hasarı <a href="#user-content-critical-hasari" id="user-content-critical-hasari"></a>
 
 Critical vuruşun hasarını <mark style="color:red;">**Tactics ve Lumberjacking**</mark> yetenekleriniz artırır:
 
@@ -79,7 +79,7 @@ Bir sonraki aşamada, silahınızın magical seviyesi hasara eklenir:
 
 • Critical vuruş: 12 – 13 × 2,0 = <mark style="color:red;">**24 - 26 hasar**</mark>
 
-## Armor’a Göre Hasar Azaltımı <a href="#user-content-armora-gore-hasar-azaltimi" id="user-content-armora-gore-hasar-azaltimi"></a>
+### Armor’a Göre Hasar Azaltımı <a href="#user-content-armora-gore-hasar-azaltimi" id="user-content-armora-gore-hasar-azaltimi"></a>
 
 Son aşamada, rakibinizin armor değeri bu hasarın bir kısmını engeller. Armor değeri ne kadar yüksekse alınan hasar o kadar azalır.
 
@@ -93,13 +93,13 @@ Engellenen hasar, armor değerinin <mark style="color:red;">**onda biri**</mark>
 
 Armor değeri gelen hasarın tamamını engelleyecek kadar yüksek olsa bile, vuruş en az <mark style="color:red;">**1 - 2 hasar**</mark> verir.
 
-## Savaşçıların Armor Avantajı <a href="#user-content-savascilarin-armor-avantaji" id="user-content-savascilarin-armor-avantaji"></a>
+### Savaşçıların Armor Avantajı <a href="#user-content-savascilarin-armor-avantaji" id="user-content-savascilarin-armor-avantaji"></a>
 
 Magery yeteneği <mark style="color:red;">**30.0’ın altında**</mark> olan ve en az <mark style="color:red;">**70 armor**</mark> değerine ulaşan oyuncularda, engellenen hasar <mark style="color:red;">**1,8 katına**</mark> çıkar.
 
 Yani 85 armor değerine sahip bir savaşçı, 8 yerine <mark style="color:red;">**14 hasar**</mark> engeller.
 
-## Parrying ve Kalkan Kullanımı <a href="#user-content-parrying-ve-kalkan-kullanimi" id="user-content-parrying-ve-kalkan-kullanimi"></a>
+### Parrying ve Kalkan Kullanımı <a href="#user-content-parrying-ve-kalkan-kullanimi" id="user-content-parrying-ve-kalkan-kullanimi"></a>
 
 Kalkan kullanıyorsanız ve Parrying yeteneğiniz <mark style="color:red;">**90.0’ın üzerindeyse**</mark>, armor’unuz çok daha etkili çalışır.
 
@@ -116,17 +116,17 @@ Her vuruşta yaklaşık <mark style="color:red;">**%30 – 35 ihtimalle**</mark>
 
 <mark style="color:red;">**Not: Bu bölümdeki değerler oyuncular arasındaki savaşlar için geçerlidir.**</mark>
 
-## Reactive Armor Etkisi <a href="#user-content-reactive-armor-etkisi" id="user-content-reactive-armor-etkisi"></a>
+### Reactive Armor Etkisi <a href="#user-content-reactive-armor-etkisi" id="user-content-reactive-armor-etkisi"></a>
 
 Reactive Armor büyüsü aktifken sizi iki farklı şekilde korur.
 
-### Hasarı Yansıtma <a href="#user-content-hasari-yansitma" id="user-content-hasari-yansitma"></a>
+#### Hasarı Yansıtma <a href="#user-content-hasari-yansitma" id="user-content-hasari-yansitma"></a>
 
 Size saldıran oyuncu, her vuruşunda kendisi de <mark style="color:red;">**1 - 2 hasar**</mark> alır. Saldıran oyuncunun elinde silah yoksa bu hasar <mark style="color:red;">**0 - 1**</mark> olur.
 
 Yansıtılan hasar, saldıranın armor değerinden etkilenmez.
 
-### Alınan Hasarı Azaltma <a href="#user-content-alinan-hasari-azaltma" id="user-content-alinan-hasari-azaltma"></a>
+#### Alınan Hasarı Azaltma <a href="#user-content-alinan-hasari-azaltma" id="user-content-alinan-hasari-azaltma"></a>
 
 Reactive Armor’un ikinci ve daha güçlü etkisi, gelen hasarı armor hesabından önce <mark style="color:red;">**%30 oranında**</mark> azaltmasıdır.
 
@@ -180,7 +180,7 @@ Bu şartları sağlamayan bir karakter zehirli bir çift el silah kuşandığın
 
 <mark style="color:red;">**Not: Yaylara, Axe türü silahlara ve Mace Fighting silahlarına (War Axe hariç) zehir sürülemez.**</mark>
 
-### Oil Cloth Kullanımı <a href="#user-content-oil-cloth-kullanimi" id="user-content-oil-cloth-kullanimi"></a>
+## Oil Cloth Kullanımı <a href="#user-content-oil-cloth-kullanimi" id="user-content-oil-cloth-kullanimi"></a>
 
 <a href="https://nimloth-uo.gitbook.io/wiki/esyalar/uretimtoplayici/oil-cloth" target="_blank"><mark style="color:red;">**Oil Cloth**</mark></a>, silahların üzerindeki zehri temizlemek için kullanılan özel bir eşyadır. Kendi silahınızdaki zehri silebileceğiniz gibi, bir başka oyuncunun elindeki silahı da temizleyebilirsiniz.
 
